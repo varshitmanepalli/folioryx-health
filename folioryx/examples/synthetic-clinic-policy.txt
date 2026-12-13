@@ -1,0 +1,14 @@
+Example outpatient clinic
+Document intake and routing policy
+
+Purpose
+This fictional policy shows how an outpatient clinic might route incoming documents. It contains no patient information.
+
+Intake and routing
+The intake team records the document type, source, and date received. Referral letters go to the scheduling queue. Coverage letters go to the billing queue. General correspondence goes to the records queue.
+
+Incomplete documents
+If a page is missing or unreadable, the intake team requests a replacement copy and marks the item as awaiting clarification.
+
+Review
+The records lead reviews the routing list whenever a clinic team changes its intake requirements.
