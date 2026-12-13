@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Folioryx Health</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='workspace.css') }}">
+  <script src="{{ url_for('static', filename='workspace.js') }}" defer></script>
+</head>
+<body>
+  <header class="masthead">
+    <div class="frame masthead-inner">
+      <a class="brand" href="{{ url_for('index') }}" aria-label="Folioryx Health home">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span>Folioryx <span class="brand-edition">Health</span></span>
+      </a>
+    </div>
+  </header>
+
+  <main class="frame">
+    <div class="intro">
+      <h1>Healthcare document workspace</h1>
+      <p>Open a document and review its extracted text.</p>
+    </div>
+
+    <div class="workspace">
+      <section class="panel upload" aria-labelledby="upload-title">
+        <h2 id="upload-title">Upload a document</h2>
+        <form action="{{ url_for('preview') }}" method="post" enctype="multipart/form-data">
+          <label class="picker">
+            <input type="file" name="document" id="document" accept=".pdf,.docx,.txt,.md"
+              aria-describedby="format-hint" required>
+            <span class="picker-label" id="picker-label" aria-live="polite">Choose a file</span>
+            <span id="format-hint">PDF, DOCX, TXT, or MD · up to 10 MiB</span>
+          </label>
+          <button type="submit">Preview document</button>
+        </form>
+        <form class="sample" action="{{ url_for('sample') }}" method="post">
+          <button class="secondary" type="submit">Try sample</button>
+        </form>
+        {% if error %}<p class="error" role="alert">{{ error }}</p>{% endif %}
+        <p class="help">Use synthetic or de-identified files in this prototype.</p>
+      </section>
+
+      <section class="panel preview" aria-labelledby="preview-title">
+        <div class="preview-heading">
+          <h2 id="preview-title">Extracted text</h2>
+          {% if document %}<p class="file-name">{{ document.name }}</p>{% endif %}
+        </div>
+        {% if document %}
+          <pre class="document-text" tabindex="0" aria-label="Extracted text preview">{{ document.text }}</pre>
+          {% if document.truncated %}<p class="help">Showing the first 20,000 characters.</p>{% endif %}
+        {% else %}
+          <div class="empty-preview">Document text will appear here.</div>
+        {% endif %}
+      </section>
+    </div>
+
+    <p class="model-status">Questions and summaries will become available when Folioryx Health Instruct is connected.</p>
+  </main>
+</body>
+</html>
