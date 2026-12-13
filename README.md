@@ -1,12 +1,16 @@
 # Folioryx Health
 
-Folioryx Health is a healthcare document workspace and the first project in the Folioryx model family. The local prototype extracts and previews text from PDF, DOCX, TXT, and Markdown files. Use the built-in synthetic sample to try it. Uploads are processed on the local machine and the app keeps no persistent copy. The prototype accepts files up to 10 MiB and PDFs up to 100 pages. Scanned pages need OCR, which is planned.
+Folioryx Health is a healthcare document intelligence workspace and the first project in the Folioryx model family. The goal is to let users upload healthcare documents, ask questions, request summaries, and extract fields, with page or section references when available.
 
-The Flask app keeps document extraction separate from the interface. The planned document pipeline will add OCR, retrieval over long documents, and source references for answers produced by **Folioryx Health Instruct**. The [Colab notebook](notebooks/folioryx-health-instruct.ipynb) defines the working layout for fine-tuning, evaluation, and export. Its planned Hugging Face model ID is `varshitmaester/folioryx-health-instruct`.
+## Architecture
+
+The current Flask prototype processes uploads locally and keeps no persistent copy. It previews text from PDFs with a text layer, DOCX, and UTF-8 TXT and Markdown. It supports files up to 10 MiB and PDFs up to 100 pages, with a 20,000-character preview.
+
+The planned document pipeline adds OCR for scans and retrieves relevant passages from long documents. **Folioryx Health Instruct** will use those passages to answer requests with source references. The [fine-tuning notebook](notebooks/folioryx-health-instruct.ipynb) tracks the goal, evaluation, and export plan. The base model is pending selection. After fine-tuning an open-source model in Google Colab, the plan is to export it for use in the app and publish it on Hugging Face as `varshitmaester/folioryx-health-instruct`.
 
 ## Run locally
 
-From the project directory in PowerShell with Python 3 installed:
+Use Python 3.10 or newer. Run these commands from the project directory in PowerShell.
 
 ```powershell
 python -m venv .venv
@@ -14,4 +18,4 @@ python -m venv .venv
 .\.venv\Scripts\python.exe -m flask --app folioryx run
 ```
 
-Open [the local workspace](http://127.0.0.1:5000) and select **Try sample** or upload a synthetic or de-identified document. To open the training scaffold, choose **File → Upload notebook** in [Google Colab](https://colab.research.google.com/) and select `notebooks/folioryx-health-instruct.ipynb`.
+Open [the local workspace](http://127.0.0.1:5000) and select **Try sample**, or upload a synthetic or de-identified document. To open the training notebook, use **File → Upload notebook** in [Google Colab](https://colab.research.google.com/) and select `notebooks/folioryx-health-instruct.ipynb`.
