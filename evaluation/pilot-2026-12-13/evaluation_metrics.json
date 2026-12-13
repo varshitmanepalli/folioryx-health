@@ -1,0 +1,110 @@
+{
+  "suite": "folioryx-synthetic-admin-v1",
+  "base_model": "Qwen/Qwen3-4B-Instruct-2507",
+  "base_model_revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+  "adapter_run": "run-1o6o96oi",
+  "decoding": {
+    "do_sample": false,
+    "max_new_tokens": 128,
+    "batch_size": 4
+  },
+  "cases_per_task": {
+    "extraction": 8,
+    "answerable_qa": 16,
+    "missing_information": 8,
+    "summary": 8
+  },
+  "automatic_scores": [
+    {
+      "model": "base",
+      "task": "extraction",
+      "cases": 8,
+      "json_object": 8,
+      "schema_match": 8,
+      "case_pass": 4,
+      "fields_correct": 20,
+      "fields_total": 24
+    },
+    {
+      "model": "base",
+      "task": "answerable_qa",
+      "cases": 16,
+      "json_object": 16,
+      "schema_match": 16,
+      "case_pass": 13,
+      "answer_correct": 14,
+      "source_correct": 15,
+      "false_refusal": 0
+    },
+    {
+      "model": "base",
+      "task": "missing_information",
+      "cases": 8,
+      "json_object": 8,
+      "schema_match": 8,
+      "case_pass": 8,
+      "answer_correct": 8,
+      "source_correct": 8,
+      "false_refusal": 0
+    },
+    {
+      "model": "base",
+      "task": "summary",
+      "cases": 8
+    },
+    {
+      "model": "pilot_adapter",
+      "task": "extraction",
+      "cases": 8,
+      "json_object": 8,
+      "schema_match": 8,
+      "case_pass": 5,
+      "fields_correct": 21,
+      "fields_total": 24
+    },
+    {
+      "model": "pilot_adapter",
+      "task": "answerable_qa",
+      "cases": 16,
+      "json_object": 16,
+      "schema_match": 16,
+      "case_pass": 13,
+      "answer_correct": 13,
+      "source_correct": 16,
+      "false_refusal": 0
+    },
+    {
+      "model": "pilot_adapter",
+      "task": "missing_information",
+      "cases": 8,
+      "json_object": 8,
+      "schema_match": 8,
+      "case_pass": 7,
+      "answer_correct": 7,
+      "source_correct": 7,
+      "false_refusal": 0
+    },
+    {
+      "model": "pilot_adapter",
+      "task": "summary",
+      "cases": 8
+    }
+  ],
+  "summary_review_status": "complete",
+  "summary_scores": [
+    {
+      "model": "base",
+      "summaries": 8,
+      "key_facts_found": 21,
+      "summaries_with_unsupported_claims": 4,
+      "key_facts_possible": 24
+    },
+    {
+      "model": "pilot_adapter",
+      "summaries": 8,
+      "key_facts_found": 20,
+      "summaries_with_unsupported_claims": 2,
+      "key_facts_possible": 24
+    }
+  ]
+}

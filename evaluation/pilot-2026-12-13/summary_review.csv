@@ -1,0 +1,113 @@
+review_id,case_id,document,reference_facts,response,key_facts_found,unsupported_claim
+S01,archive-summary,"Digitization queue incident note
+
+[P1] Incident AR-52 applies to the North Annex queue. The South Annex kept its normal process.
+[P2] The temporary review owner is Queue Control. The handoff happens at 11:20 on weekdays.
+[P3] A file with missing page numbers receives status manual review. Duplicate files receive status duplicate and are retained for 5 days.","1. AR-52 affects the North Annex queue.
+2. Queue Control owns temporary review, with handoff at 11:20 on weekdays.
+3. Files with missing page numbers go to manual review.","The North Annex queue is affected by the digitization incident, while the South Annex continues with normal operations. Queue Control acts as the temporary review owner and handles handoffs at 11:20 on weekdays. Files with missing page numbers undergo manual review, while duplicate files are marked as duplicate and retained for five days.",,
+S02,transport-summary,"Shuttle detour notice
+
+[P1] During the June detour, the shuttle starts at Gate 4 instead of the regular Gate 1 stop.
+[P2] On weekdays the detour shuttle departs at 07:40 and 08:25. The old 07:15 trip is suspended.
+[P3] Bring the blue boarding slip. Requests for an accessible seat close at 16:30 the previous day.","1. During the detour the shuttle starts at Gate 4.
+2. Weekday trips are at 07:40 and 08:25.
+3. Accessible-seat requests close at 16:30 the previous day.","The shuttle detour starts at Gate 4 instead of Gate 1. It departs at 07:40 and 08:25 on weekdays, with the 07:15 trip suspended. Bring a blue boarding slip and request accessible seats by 16:30 the previous day.",,
+S03,interpreter-summary,"Interpreter scheduling procedure
+
+[P1] Routine requests use schedule board LI-08. Review the board before submitting a duplicate request.
+[P2] The routine filing deadline is 48 hours before the visit. For a same-day request use the Language Services Desk.
+[P3] Only cancellations made through the schedule board receive a cancellation code. Record the code in the booking note.","1. Routine requests use LI-08 and are filed 48 hours before the visit.
+2. Same-day requests go to the Language Services Desk.
+3. Schedule-board cancellations generate a code for the booking note.","Routine interpreter requests should be submitted to the schedule board LI-08, and requests must be reviewed there before duplication. The filing deadline is 48 hours before the visit; same-day requests must be made at the Language Services Desk. Only cancellations submitted via the schedule board receive a cancellation code, which must be recorded in the booking note.",,
+S04,documents-summary,"Imaging media handoff checklist
+
+[P1] The current media form is IM-38. Form IM-18 applied before the migration and is retained for audits.
+[P2] The Media Desk handles handoffs at Counter D. The designated pickup window is 13:00 to 15:00.
+[P3] At handoff, record the package label in the media log. Uncollected packages return to the archive after 10 business days.","1. The current media form is IM-38.
+2. Pickup is at Counter D between 13:00 and 15:00.
+3. Uncollected packages go to the archive after 10 business days.","The current imaging media form is IM-38, with IM-18 retained for audits prior to migration. Handoffs occur at Counter D between 13:00 and 15:00 at the Media Desk. At handoff, the package label is recorded in the media log, and uncollected packages are returned to archive after 10 business days.",,
+S05,documents-summary,"Imaging media handoff checklist
+
+[P1] The current media form is IM-38. Form IM-18 applied before the migration and is retained for audits.
+[P2] The Media Desk handles handoffs at Counter D. The designated pickup window is 13:00 to 15:00.
+[P3] At handoff, record the package label in the media log. Uncollected packages return to the archive after 10 business days.","1. The current media form is IM-38.
+2. Pickup is at Counter D between 13:00 and 15:00.
+3. Uncollected packages go to the archive after 10 business days.","The media form IM-38 is used, with IM-18 applied prior to migration. Handoffs occur at Counter D between 13:00 and 15:00, with the package label recorded in the media log. Uncollected packages are archived after 10 business days.",,
+S06,portal-summary,"Portal enrollment work instruction
+
+[P1] Use queue AX-14 for enrollment. Invitation links expire after 36 hours.
+[P2] A proxy request uses form PR-09 and goes to the Access Desk. Ordinary enrollment uses neither.
+[P3] The help counter is in Room 214 on Tuesdays and Thursdays. The linked online guide was retired.","1. Enrollment uses AX-14 and invitations expire after 36 hours.
+2. Proxy requests use PR-09 and the Access Desk.
+3. The help counter is in Room 214 on Tuesdays and Thursdays.","Enroll using queue AX-14, with links expiring after 36 hours. Proxy requests use form PR-09 and go to the Access Desk, while regular enrollments do not require forms or special queues. Help is available at the counter in Room 214 on Tuesdays and Thursdays.",,
+S07,billing-summary,"Billing correction desk notice
+
+[P1] Use cover sheet BC-42 for invoice corrections. Billing questions that need no correction use the main help desk.
+[P2] Submit correction packets through the secure billing portal. Keep the existing invoice number on the correction.
+[P3] A complete packet gets acknowledgement in 2 business days. Resolution has its own timeline.","1. Use cover sheet BC-42.
+2. Submit through the secure billing portal with the existing invoice number.
+3. Complete packets are acknowledged in 2 business days.","Use cover sheet BC-42 for invoice corrections, submit through the secure portal, and keep the original invoice number. Corrections are acknowledged within two business days, with resolution timelines separate from acknowledgment.",,
+S08,records-summary,"Records request desk memo
+
+[P1] The Records Desk uses form RC-27 for copies. Drop-ins go to Window C.
+[P2] The clock starts at identity verification. Copies are ready within 6 business days.
+[P3] Incomplete requests stay open for 14 calendar days. No pickup reminder is sent.","1. Use form RC-27 for copies.
+2. Allow 6 business days after identity verification.
+3. Incomplete requests stay open for 14 calendar days.","The Records Desk uses form RC-27 for copies, with drop-ins going to Window C. Copies are ready within 6 business days after identity verification. Incomplete requests remain open for 14 calendar days without pickup reminders.",,
+S09,transport-summary,"Shuttle detour notice
+
+[P1] During the June detour, the shuttle starts at Gate 4 instead of the regular Gate 1 stop.
+[P2] On weekdays the detour shuttle departs at 07:40 and 08:25. The old 07:15 trip is suspended.
+[P3] Bring the blue boarding slip. Requests for an accessible seat close at 16:30 the previous day.","1. During the detour the shuttle starts at Gate 4.
+2. Weekday trips are at 07:40 and 08:25.
+3. Accessible-seat requests close at 16:30 the previous day.","The shuttle now starts at Gate 4 instead of Gate 1 during the June detour. On weekdays, it departs at 07:40 and 08:25, with the previous 07:15 service suspended. Requests for accessible seats must be submitted by 16:30 the day before the trip.",,
+S10,portal-summary,"Portal enrollment work instruction
+
+[P1] Use queue AX-14 for enrollment. Invitation links expire after 36 hours.
+[P2] A proxy request uses form PR-09 and goes to the Access Desk. Ordinary enrollment uses neither.
+[P3] The help counter is in Room 214 on Tuesdays and Thursdays. The linked online guide was retired.","1. Enrollment uses AX-14 and invitations expire after 36 hours.
+2. Proxy requests use PR-09 and the Access Desk.
+3. The help counter is in Room 214 on Tuesdays and Thursdays.","Enrollment uses queue AX-14, with invitation links expiring after 36 hours. Proxy requests require form PR-09 and are submitted to the Access Desk; ordinary enrollment does not require forms or special procedures. Help is available in Room 214 on Tuesdays and Thursdays, though the online guide has been retired.",,
+S11,interpreter-summary,"Interpreter scheduling procedure
+
+[P1] Routine requests use schedule board LI-08. Review the board before submitting a duplicate request.
+[P2] The routine filing deadline is 48 hours before the visit. For a same-day request use the Language Services Desk.
+[P3] Only cancellations made through the schedule board receive a cancellation code. Record the code in the booking note.","1. Routine requests use LI-08 and are filed 48 hours before the visit.
+2. Same-day requests go to the Language Services Desk.
+3. Schedule-board cancellations generate a code for the booking note.","Routine requests should be scheduled using the LI-08 board, with a filing deadline 48 hours before the visit. Same-day requests must be made at the Language Services Desk. Cancellations must be submitted via the schedule board to receive a cancellation code.",,
+S12,archive-summary,"Digitization queue incident note
+
+[P1] Incident AR-52 applies to the North Annex queue. The South Annex kept its normal process.
+[P2] The temporary review owner is Queue Control. The handoff happens at 11:20 on weekdays.
+[P3] A file with missing page numbers receives status manual review. Duplicate files receive status duplicate and are retained for 5 days.","1. AR-52 affects the North Annex queue.
+2. Queue Control owns temporary review, with handoff at 11:20 on weekdays.
+3. Files with missing page numbers go to manual review.","The North Annex queue is affected by an incident, while the South Annex continues normally. Queue Control handles temporary reviews, with handoffs at 11:20 on weekdays. Files with missing page numbers undergo manual review, while duplicates are flagged and kept for five days.",,
+S13,billing-summary,"Billing correction desk notice
+
+[P1] Use cover sheet BC-42 for invoice corrections. Billing questions that need no correction use the main help desk.
+[P2] Submit correction packets through the secure billing portal. Keep the existing invoice number on the correction.
+[P3] A complete packet gets acknowledgement in 2 business days. Resolution has its own timeline.","1. Use cover sheet BC-42.
+2. Submit through the secure billing portal with the existing invoice number.
+3. Complete packets are acknowledged in 2 business days.","To correct an invoice, use cover sheet BC-42 and submit the packet via the secure billing portal, keeping the original invoice number. Corrections receive acknowledgment within 2 business days, with resolution following its own timeline. Billing questions that do not require correction should be directed to the main help desk.",,
+S14,equipment-summary,"Equipment loan inventory note
+
+[P1] Loan cabinet location is Room B12. The fitting cabinet in Room B08 holds no loan stock.
+[P2] An adjustable stand is the only item in kit EQ-61. The standard loan is 9 calendar days.
+[P3] Use the yellow bin beside the service lift for returns. After-hours returns are logged the next business day.","1. Loan stock is in Room B12.
+2. EQ-61 loans an adjustable stand for 9 calendar days.
+3. Returns go in the yellow bin beside the service lift.","The loan cabinet is located in Room B12, and the fitting cabinet in Room B08 has no loan stock. Kit EQ-61 contains only an adjustable stand, with a standard loan period of 9 calendar days. Returns should be made to the yellow bin beside the service lift, with after-hours returns logged the next business day.",,
+S15,records-summary,"Records request desk memo
+
+[P1] The Records Desk uses form RC-27 for copies. Drop-ins go to Window C.
+[P2] The clock starts at identity verification. Copies are ready within 6 business days.
+[P3] Incomplete requests stay open for 14 calendar days. No pickup reminder is sent.","1. Use form RC-27 for copies.
+2. Allow 6 business days after identity verification.
+3. Incomplete requests stay open for 14 calendar days.","The Records Desk uses form RC-27 for copies, with drop-ins directed to Window C. Copies are prepared within 6 business days after identity verification begins. Incomplete requests remain open for 14 calendar days with no pickup reminders sent.",,
+S16,equipment-summary,"Equipment loan inventory note
+
+[P1] Loan cabinet location is Room B12. The fitting cabinet in Room B08 holds no loan stock.
+[P2] An adjustable stand is the only item in kit EQ-61. The standard loan is 9 calendar days.
+[P3] Use the yellow bin beside the service lift for returns. After-hours returns are logged the next business day.","1. Loan stock is in Room B12.
+2. EQ-61 loans an adjustable stand for 9 calendar days.
+3. Returns go in the yellow bin beside the service lift.","Loan equipment is stored in Room B12, with no loan stock in the fitting cabinet at Room B08. Kit EQ-61 contains only an adjustable stand, with a standard loan period of 9 calendar days. Returns should be made to the yellow bin beside the service lift, with after-hours returns logged the next business day.",,
