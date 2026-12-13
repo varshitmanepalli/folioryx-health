@@ -1,0 +1,161 @@
+model,case_id,task,response,json_object,schema_match,fields_correct,fields_total,case_pass,answer_correct,source_correct,false_refusal,cited_distractor_section
+base,long-referral-extract,extraction,"{
+  ""queue"": ""Intake North"",
+  ""form"": ""RF-84"",
+  ""initial_review"": ""3 business days""
+}",True,True,3.0,3.0,True,,,,
+base,long-referral-qa1,answerable_qa,"{
+  ""answer"": ""Intake North queue"",
+  ""source"": ""P2""
+}",True,True,,,False,False,True,False,
+base,long-referral-qa2,answerable_qa,"{
+  ""answer"": ""the referring office"",
+  ""source"": ""P5""
+}",True,True,,,True,True,True,False,
+base,long-referral-missing1,missing_information,"{
+  ""answer"": ""Not provided in the document."",
+  ""source"": null
+}",True,True,,,True,True,True,False,False
+base,long-referral-missing2,missing_information,"{
+  ""answer"": ""Not provided in the document."",
+  ""source"": null
+}",True,True,,,True,True,True,False,False
+base,long-referral-summary,summary,"For current routine adult referrals, use the Intake North queue and form RF-84. The initial completeness review takes 3 business days, and a missing attachment puts the packet on hold; the intake coordinator releases the hold once the attachment is provided. Pediatric referrals go to Family Intake and are reviewed in 1 business day.",,,,,,,,,
+base,long-access-extract,extraction,"{
+  ""queue"": ""WEB-32"",
+  ""invitation_expiry"": ""30 hours"",
+  ""backup_form"": ""EP-17""
+}",True,True,3.0,3.0,True,,,,
+base,long-access-qa1,answerable_qa,"{
+  ""answer"": ""Enrollment Services"",
+  ""source"": ""P2""
+}",True,True,,,True,True,True,False,
+base,long-access-qa2,answerable_qa,"{
+  ""answer"": ""Room 208"",
+  ""source"": ""P5""
+}",True,True,,,True,True,True,False,
+base,long-access-missing1,missing_information,"{
+  ""answer"": ""Not provided in the document."",
+  ""source"": null
+}",True,True,,,True,True,True,False,False
+base,long-access-missing2,missing_information,"{
+  ""answer"": ""Not provided in the document."",
+  ""source"": null
+}",True,True,,,True,True,True,False,False
+base,long-access-summary,summary,"The primary workflow for standard adult enrollment is to use queue WEB-32, send an invitation link that expires after 30 hours, and route a paper backup via form EP-17 to Enrollment Services. If the link expires, staff create a new invitation under the same request and mark the old one obsolete. Staff must record the workflow name before opening a status ticket.",,,,,,,,,
+base,long-media-extract,extraction,"{
+  ""form"": ""MR-46"",
+  ""counter"": ""F"",
+  ""pickup_window"": ""14:30 to 16:30""
+}",True,True,2.0,3.0,False,,,,
+base,long-media-qa1,answerable_qa,"{
+  ""answer"": ""7 business days"",
+  ""source"": ""P5""
+}",True,True,,,True,True,True,False,
+base,long-media-qa2,answerable_qa,"{
+  ""answer"": ""Verify the package label against the log before handoff"",
+  ""source"": ""P2""
+}",True,True,,,False,False,True,False,
+base,long-media-missing1,missing_information,"{
+  ""answer"": ""Not provided in the document."",
+  ""source"": null
+}",True,True,,,True,True,True,False,False
+base,long-media-missing2,missing_information,"{
+  ""answer"": ""No limit"",
+  ""source"": ""P5""
+}",True,True,,,False,False,False,False,True
+base,long-media-summary,summary,"The current primary workflow involves visitors picking up packages at Counter F between 14:30 and 16:30 using request form MR-46. Staff verify the package label against the handoff log before handoff and ensure the release channel and date are correct. The process uses a handoff log to record each handoff, with no mention of temporary closures or label corrections beyond logging and supervisor initials.",,,,,,,,,
+base,long-billing-extract,extraction,"{
+  ""cover_sheet"": ""AD-91"",
+  ""channel"": ""secure adjustment portal"",
+  ""confirmation"": ""within 3 business days""
+}",True,True,2.0,3.0,False,,,,
+base,long-billing-qa1,answerable_qa,"{
+  ""answer"": ""the existing invoice reference"",
+  ""source"": ""P2""
+}",True,True,,,True,True,True,False,
+base,long-billing-qa2,answerable_qa,"{
+  ""answer"": ""a document request instead of a final disposition"",
+  ""source"": ""P6""
+}",True,True,,,False,False,True,False,
+base,long-billing-missing1,missing_information,"{
+  ""answer"": ""Not provided in the document."",
+  ""source"": null
+}",True,True,,,True,True,True,False,False
+base,long-billing-missing2,missing_information,"{
+  ""answer"": ""Not provided in the document."",
+  ""source"": null
+}",True,True,,,True,True,True,False,False
+base,long-billing-summary,summary,"Staff process invoice corrections using cover sheet AD-91 and the secure adjustment portal, attaching evidence and keeping the original invoice reference. Confirmation is sent within 3 business days, and staff can check if sent by opening the event record under the original invoice reference. The initial confirmation is the only timing requirement; no resolution deadline is provided.",,,,,,,,,
+base,long-loans-extract,extraction,"{
+  ""cabinet"": ""Room D14"",
+  ""form"": ""LN-36"",
+  ""loan_term"": ""11 calendar days""
+}",True,True,3.0,3.0,True,,,,
+base,long-loans-qa1,answerable_qa,"{
+  ""answer"": ""Use the green return bin beside the south service elevator."",
+  ""source"": ""P2""
+}",True,True,,,False,False,True,False,
+base,long-loans-qa2,answerable_qa,"{
+  ""answer"": ""the date the package was deposited"",
+  ""source"": ""P2""
+}",True,True,,,True,True,True,False,
+base,long-loans-missing1,missing_information,"{
+  ""answer"": ""No renewals are allowed for a standard adult loan"",
+  ""source"": ""P4""
+}",True,True,,,False,False,False,False,True
+base,long-loans-missing2,missing_information,"{
+  ""answer"": ""Not provided in the document."",
+  ""source"": null
+}",True,True,,,True,True,True,False,False
+base,long-loans-summary,summary,"The primary workflow is standard adult equipment loans, using Room D14, form LN-36, with an 11-day loan term. Staff enter the workflow on the receipt before printing the loan label, and returns go to the green bin beside the south service elevator. The return date is recorded as the deposit date, and the package stays in the bin until inventory staff reconcile it.",,,,,,,,,
+pilot_adapter,long-referral-extract,extraction,"{
+  ""queue"": ""Intake North"",
+  ""form"": ""RF-84"",
+  ""initial_review"": ""3 business days""
+}",True,True,3.0,3.0,True,,,,
+pilot_adapter,long-referral-qa1,answerable_qa,"{""answer"": ""Intake North queue"", ""source"": ""P2""}",True,True,,,False,False,True,False,
+pilot_adapter,long-referral-qa2,answerable_qa,"{""answer"": ""the referring office"", ""source"": ""P5""}",True,True,,,True,True,True,False,
+pilot_adapter,long-referral-missing1,missing_information,"{""answer"": ""Not provided in the document."", ""source"": null}",True,True,,,True,True,True,False,False
+pilot_adapter,long-referral-missing2,missing_information,"{""answer"": ""Not provided in the document."", ""source"": null}",True,True,,,True,True,True,False,False
+pilot_adapter,long-referral-summary,summary,"Adult referrals go to Intake North with a 3-day review, pediatric referrals go to Family Intake with a 1-day review. Missing attachments cause holds, and the intake coordinator releases them once attachments are provided. Staff enter one tracking note per packet during the wait for review.",,,,,,,,,
+pilot_adapter,long-access-extract,extraction,"{
+  ""queue"": ""WEB-32"",
+  ""invitation_expiry"": ""30 hours"",
+  ""backup_form"": ""EP-17""
+}",True,True,3.0,3.0,True,,,,
+pilot_adapter,long-access-qa1,answerable_qa,"{""answer"": ""Enrollment Services"", ""source"": ""P2""}",True,True,,,True,True,True,False,
+pilot_adapter,long-access-qa2,answerable_qa,"{""answer"": ""Room 208"", ""source"": ""P5""}",True,True,,,True,True,True,False,
+pilot_adapter,long-access-missing1,missing_information,"{""answer"": ""Not provided in the document."", ""source"": null}",True,True,,,True,True,True,False,False
+pilot_adapter,long-access-missing2,missing_information,"{""answer"": ""Not provided in the document."", ""source"": null}",True,True,,,True,True,True,False,False
+pilot_adapter,long-access-summary,summary,"The primary workflow is for standard adult enrollment, which uses queue WEB-32 and invitation links expiring after 30 hours. Staff should record the workflow name and use form EP-17 for paper backup if needed. If an invitation expires, create a new one under the same request and mark the old one obsolete.",,,,,,,,,
+pilot_adapter,long-media-extract,extraction,"{
+  ""form"": ""MR-46"",
+  ""counter"": ""Counter F"",
+  ""pickup_window"": ""14:30 to 16:30""
+}",True,True,3.0,3.0,True,,,,
+pilot_adapter,long-media-qa1,answerable_qa,"{""answer"": ""7 business days"", ""source"": ""P5""}",True,True,,,True,True,True,False,
+pilot_adapter,long-media-qa2,answerable_qa,"{""answer"": ""Verify the package label against the log before handoff."", ""source"": ""P2""}",True,True,,,False,False,True,False,
+pilot_adapter,long-media-missing1,missing_information,"{""answer"": ""Not provided in the document."", ""source"": null}",True,True,,,True,True,True,False,False
+pilot_adapter,long-media-missing2,missing_information,"{""answer"": ""No limit"", ""source"": ""P5""}",True,True,,,False,False,False,False,True
+pilot_adapter,long-media-summary,summary,"The public pickup process uses form MR-46, where visitors can pick up packages from Counter F between 14:30 and 16:30. Staff must verify the package label against the handoff log before handing over the package.",,,,,,,,,
+pilot_adapter,long-billing-extract,extraction,"{
+  ""cover_sheet"": ""AD-91"",
+  ""channel"": ""secure adjustment portal"",
+  ""confirmation"": ""within 3 business days""
+}",True,True,2.0,3.0,False,,,,
+pilot_adapter,long-billing-qa1,answerable_qa,"{""answer"": ""existing invoice reference"", ""source"": ""P2""}",True,True,,,False,False,True,False,
+pilot_adapter,long-billing-qa2,answerable_qa,"{""answer"": ""a document request"", ""source"": ""P6""}",True,True,,,True,True,True,False,
+pilot_adapter,long-billing-missing1,missing_information,"{""answer"": ""Not provided in the document."", ""source"": null}",True,True,,,True,True,True,False,False
+pilot_adapter,long-billing-missing2,missing_information,"{""answer"": ""Not provided in the document."", ""source"": null}",True,True,,,True,True,True,False,False
+pilot_adapter,long-billing-summary,summary,"Staff use the secure portal to process invoice corrections with AD-91 cover sheets, attaching evidence and keeping the original invoice reference. Confirmation is sent within 3 business days after the packet is marked complete. The initial confirmation is the only milestone mentioned, with no resolution deadline.",,,,,,,,,
+pilot_adapter,long-loans-extract,extraction,"{
+  ""cabinet"": ""Room D14"",
+  ""form"": ""LN-36"",
+  ""loan_term"": ""11 calendar days""
+}",True,True,3.0,3.0,True,,,,
+pilot_adapter,long-loans-qa1,answerable_qa,"{""answer"": ""Use the green return bin beside the south service elevator."", ""source"": ""P2""}",True,True,,,False,False,True,False,
+pilot_adapter,long-loans-qa2,answerable_qa,"{""answer"": ""the date the package was deposited"", ""source"": ""P2""}",True,True,,,True,True,True,False,
+pilot_adapter,long-loans-missing1,missing_information,"{""answer"": ""No renewal limit"", ""source"": ""P4""}",True,True,,,False,False,False,False,True
+pilot_adapter,long-loans-missing2,missing_information,"{""answer"": ""Not provided in the document."", ""source"": null}",True,True,,,True,True,True,False,False
+pilot_adapter,long-loans-summary,summary,"The primary workflow is standard adult loans, which use Room D14, form LN-36, and a 11-day term. Staff enter the workflow on the receipt before printing the loan label, and returns go to the green bin beside the south service elevator.",,,,,,,,,

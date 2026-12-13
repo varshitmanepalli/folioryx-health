@@ -1,0 +1,11 @@
+review_id,key_facts_found,unsupported_claim,review_notes
+L01,2,0,Omits where and when uncollected packages return.
+L02,2,1,States the confirmation timeline without the complete-packet condition.
+L03,2,1,Omits the uncollected-package rule and says temporary closures are unmentioned even though the document directs visitors to the notice board for them.
+L04,3,0,Preserves the workflow and the complete-packet condition.
+L05,0,0,Omits RF-84 and the review's business-day unit and start trigger and the fact that holds stay in the same queue.
+L06,2,0,Names the backup form but omits Enrollment Services.
+L07,2,0,Gives an 11-day duration without specifying calendar days.
+L08,2,0,Gives an 11-day duration without specifying calendar days.
+L09,1,0,Omits the review's start trigger and does not specify that a hold stays in the same queue.
+L10,3,0,Preserves the queue and expiry and paper-backup route.
