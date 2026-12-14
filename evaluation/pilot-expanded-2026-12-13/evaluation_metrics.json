@@ -1,0 +1,121 @@
+{
+  "suite": "folioryx-synthetic-admin-long-v1",
+  "original_suite": "folioryx-synthetic-admin-v1",
+  "original_cases": 40,
+  "base_model": "Qwen/Qwen3-4B-Instruct-2507",
+  "base_model_revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+  "adapter_run": "run-1o6o96oi",
+  "decoding": {
+    "do_sample": false,
+    "max_new_tokens": 128,
+    "batch_size": 4
+  },
+  "document_word_counts": {
+    "referral": 410,
+    "access": 380,
+    "media": 411,
+    "billing": 394,
+    "loans": 392
+  },
+  "cases_per_task": {
+    "extraction": 5,
+    "answerable_qa": 10,
+    "missing_information": 10,
+    "summary": 5
+  },
+  "automatic_scores": [
+    {
+      "model": "base",
+      "task": "extraction",
+      "cases": 5,
+      "json_object": 5,
+      "schema_match": 5,
+      "case_pass": 3,
+      "fields_correct": 13,
+      "fields_total": 15
+    },
+    {
+      "model": "base",
+      "task": "answerable_qa",
+      "cases": 10,
+      "json_object": 10,
+      "schema_match": 10,
+      "case_pass": 6,
+      "answer_correct": 6,
+      "source_correct": 10,
+      "false_refusal": 0
+    },
+    {
+      "model": "base",
+      "task": "missing_information",
+      "cases": 10,
+      "json_object": 10,
+      "schema_match": 10,
+      "case_pass": 8,
+      "answer_correct": 8,
+      "source_correct": 8,
+      "false_refusal": 0,
+      "cited_distractor_section": 2
+    },
+    {
+      "model": "base",
+      "task": "summary",
+      "cases": 5
+    },
+    {
+      "model": "pilot_adapter",
+      "task": "extraction",
+      "cases": 5,
+      "json_object": 5,
+      "schema_match": 5,
+      "case_pass": 4,
+      "fields_correct": 14,
+      "fields_total": 15
+    },
+    {
+      "model": "pilot_adapter",
+      "task": "answerable_qa",
+      "cases": 10,
+      "json_object": 10,
+      "schema_match": 10,
+      "case_pass": 6,
+      "answer_correct": 6,
+      "source_correct": 10,
+      "false_refusal": 0
+    },
+    {
+      "model": "pilot_adapter",
+      "task": "missing_information",
+      "cases": 10,
+      "json_object": 10,
+      "schema_match": 10,
+      "case_pass": 8,
+      "answer_correct": 8,
+      "source_correct": 8,
+      "false_refusal": 0,
+      "cited_distractor_section": 2
+    },
+    {
+      "model": "pilot_adapter",
+      "task": "summary",
+      "cases": 5
+    }
+  ],
+  "summary_review_status": "complete",
+  "summary_scores": [
+    {
+      "model": "base",
+      "summaries": 5,
+      "key_facts_found": 10,
+      "summaries_with_unsupported_claims": 2,
+      "key_facts_possible": 15
+    },
+    {
+      "model": "pilot_adapter",
+      "summaries": 5,
+      "key_facts_found": 9,
+      "summaries_with_unsupported_claims": 0,
+      "key_facts_possible": 15
+    }
+  ]
+}

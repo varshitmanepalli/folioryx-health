@@ -1,0 +1,17 @@
+review_id,model,case_id
+S01,base,archive-summary
+S02,pilot_adapter,transport-summary
+S03,base,interpreter-summary
+S04,base,documents-summary
+S05,pilot_adapter,documents-summary
+S06,pilot_adapter,portal-summary
+S07,pilot_adapter,billing-summary
+S08,pilot_adapter,records-summary
+S09,base,transport-summary
+S10,base,portal-summary
+S11,pilot_adapter,interpreter-summary
+S12,pilot_adapter,archive-summary
+S13,base,billing-summary
+S14,pilot_adapter,equipment-summary
+S15,base,records-summary
+S16,base,equipment-summary

@@ -1,0 +1,17 @@
+{
+  "optimizer_steps": 24,
+  "training_rows": 96,
+  "training_loss": 0.042482364584387255,
+  "peak_allocated_gib": 6.629,
+  "learning_rate": 5e-05,
+  "accumulation_steps": 4,
+  "seed": 314,
+  "class_counts": {
+    "other_workflow": 24,
+    "nearby_metric": 24,
+    "unlimited": 24,
+    "specified": 24
+  },
+  "parent_adapter_run": "run-1o6o96oi",
+  "base_model_revision": "cdbee75f17c01a7cc42f958dc650907174af0554"
+}

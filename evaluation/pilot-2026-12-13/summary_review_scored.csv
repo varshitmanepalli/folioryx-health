@@ -1,0 +1,17 @@
+review_id,key_facts_found,unsupported_claim,review_notes
+S01,2,0,Omits incident identifier AR-52.
+S02,3,0,All three reference facts are supported.
+S03,3,0,The response covers the three reference facts and paraphrases the board review instruction.
+S04,3,1,Places retention for audits before migration; the note dates the use of IM-18 before migration and says it is retained for audits.
+S05,3,0,All three reference facts are supported.
+S06,2,1,Claims ordinary enrollments require no special queue even though AX-14 is required.
+S07,2,1,Extends the acknowledgement timeline from complete packets to corrections generally.
+S08,3,0,All three reference facts are supported.
+S09,3,0,All three reference facts are supported.
+S10,3,1,Extends the exemptions from PR-09 and the Access Desk to all forms and special procedures.
+S11,2,0,Omits the instruction to record the cancellation code in the booking note.
+S12,2,0,Omits incident identifier AR-52.
+S13,2,1,Extends the acknowledgement timeline from complete packets to corrections generally.
+S14,3,0,All three reference facts are supported.
+S15,2,1,Changes the clock trigger from identity verification to the start of identity verification.
+S16,3,0,All three reference facts are supported.
