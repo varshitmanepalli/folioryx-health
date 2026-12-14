@@ -19,3 +19,7 @@ python -m venv .venv
 ```
 
 Open [the local workspace](http://127.0.0.1:5000) and select **Try sample**, or upload a synthetic or de-identified document. To open the training notebook, use **File → Upload notebook** in [Google Colab](https://colab.research.google.com/) and select `notebooks/folioryx-health-instruct.ipynb`.
+
+## License
+
+Copyright © 2026 Varshit Manepalli. All rights reserved.
