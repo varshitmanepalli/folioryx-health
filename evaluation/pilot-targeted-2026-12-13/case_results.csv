@@ -1,0 +1,426 @@
+model,case_id,response,suite,task,json_object,schema_match,fields_correct,fields_total,case_pass,answer_correct,source_correct,false_refusal,cited_distractor_section
+base,records-extract,"{
+  ""copy_request_form"": ""RC-27"",
+  ""drop_in_window"": ""Window C"",
+  ""incomplete_request_period"": ""14 calendar days""
+}",original,extraction,True,True,3.0,3.0,True,,,,
+base,records-qa1,"{
+  ""answer"": ""6 business days"",
+  ""source"": ""P2""
+}",original,answerable_qa,True,True,,,True,True,True,False,
+base,records-qa2,"{
+  ""answer"": ""identity verification"",
+  ""source"": ""P2""
+}",original,answerable_qa,True,True,,,True,True,True,False,
+base,records-missing,"{
+  ""answer"": ""Not provided in the document."",
+  ""source"": null
+}",original,missing_information,True,True,,,True,True,True,False,
+base,records-summary,"The Records Desk uses form RC-27 for copies, with drop-ins directed to Window C. Copies are prepared within 6 business days after identity verification begins. Incomplete requests remain open for 14 calendar days with no pickup reminders sent.",original,summary,,,,,,,,,
+base,transport-extract,"{
+  ""detour_stop"": ""Gate 4"",
+  ""boarding_slip_color"": ""blue"",
+  ""accessible_request_cutoff"": ""16:30""
+}",original,extraction,True,True,3.0,3.0,True,,,,
+base,transport-qa1,"{
+  ""answer"": ""08:25"",
+  ""source"": ""P2""
+}",original,answerable_qa,True,True,,,True,True,True,False,
+base,transport-qa2,"{
+  ""answer"": ""Gate 1"",
+  ""source"": ""P1""
+}",original,answerable_qa,True,True,,,True,True,True,False,
+base,transport-missing,"{
+  ""answer"": ""Not provided in the document."",
+  ""source"": null
+}",original,missing_information,True,True,,,True,True,True,False,
+base,transport-summary,"The shuttle now starts at Gate 4 instead of Gate 1 during the June detour. On weekdays, it departs at 07:40 and 08:25, with the previous 07:15 service suspended. Requests for accessible seats must be submitted by 16:30 the day before the trip.",original,summary,,,,,,,,,
+base,portal-extract,"{
+  ""enrollment_queue"": ""AX-14"",
+  ""proxy_form"": ""PR-09"",
+  ""help_counter_room"": ""214""
+}",original,extraction,True,True,2.0,3.0,False,,,,
+base,portal-qa1,"{
+  ""answer"": ""36 hours"",
+  ""source"": ""P1""
+}",original,answerable_qa,True,True,,,True,True,True,False,
+base,portal-qa2,"{
+  ""answer"": ""Access Desk"",
+  ""source"": ""P2""
+}",original,answerable_qa,True,True,,,True,True,True,False,
+base,portal-missing,"{""answer"": ""Not provided in the document."", ""source"": null}",original,missing_information,True,True,,,True,True,True,False,
+base,portal-summary,"Enrollment uses queue AX-14, with invitation links expiring after 36 hours. Proxy requests require form PR-09 and are submitted to the Access Desk; ordinary enrollment does not require forms or special procedures. Help is available in Room 214 on Tuesdays and Thursdays, though the online guide has been retired.",original,summary,,,,,,,,,
+base,equipment-extract,"{
+  ""loan_cabinet_room"": ""B12"",
+  ""kit_code"": ""EQ-61"",
+  ""return_bin_color"": ""yellow""
+}",original,extraction,True,True,2.0,3.0,False,,,,
+base,equipment-qa1,"{
+  ""answer"": ""9 calendar days"",
+  ""source"": ""P2""
+}",original,answerable_qa,True,True,,,True,True,True,False,
+base,equipment-qa2,"{
+  ""answer"": ""beside the service lift"",
+  ""source"": ""P3""
+}",original,answerable_qa,True,True,,,True,True,True,False,
+base,equipment-missing,"{""answer"": ""Not provided in the document."", ""source"": null}",original,missing_information,True,True,,,True,True,True,False,
+base,equipment-summary,"Loan equipment is stored in Room B12, with no loan stock in the fitting cabinet at Room B08. Kit EQ-61 contains only an adjustable stand, with a standard loan period of 9 calendar days. Returns should be made to the yellow bin beside the service lift, with after-hours returns logged the next business day.",original,summary,,,,,,,,,
+base,billing-extract,"{
+  ""correction_cover_sheet"": ""BC-42"",
+  ""submission_channel"": ""secure billing portal"",
+  ""acknowledgement_window"": ""2 business days""
+}",original,extraction,True,True,3.0,3.0,True,,,,
+base,billing-qa1,"{""answer"": ""invoice number"", ""source"": ""P2""}",original,answerable_qa,True,True,,,False,False,True,False,
+base,billing-qa2,"{
+  ""answer"": ""main help desk"",
+  ""source"": ""P2""
+}",original,answerable_qa,True,True,,,False,True,False,False,
+base,billing-missing,"{
+  ""answer"": ""Not provided in the document."",
+  ""source"": null
+}",original,missing_information,True,True,,,True,True,True,False,
+base,billing-summary,"To correct an invoice, use cover sheet BC-42 and submit the packet via the secure billing portal, keeping the original invoice number. Corrections receive acknowledgment within 2 business days, with resolution following its own timeline. Billing questions that do not require correction should be directed to the main help desk.",original,summary,,,,,,,,,
+base,interpreter-extract,"{
+  ""schedule_board"": ""LI-08"",
+  ""routine_deadline"": ""48 hours before the visit"",
+  ""same_day_desk"": ""Language Services Desk""
+}",original,extraction,True,True,2.0,3.0,False,,,,
+base,interpreter-qa1,"{
+  ""answer"": ""booking note"",
+  ""source"": ""P3""
+}",original,answerable_qa,True,True,,,True,True,True,False,
+base,interpreter-qa2,"{""answer"": ""through the schedule board"", ""source"": ""P3""}",original,answerable_qa,True,True,,,True,True,True,False,
+base,interpreter-missing,"{""answer"": ""Not provided in the document."", ""source"": null}",original,missing_information,True,True,,,True,True,True,False,
+base,interpreter-summary,"Routine interpreter requests should be submitted to the schedule board LI-08, and requests must be reviewed there before duplication. The filing deadline is 48 hours before the visit; same-day requests must be made at the Language Services Desk. Only cancellations submitted via the schedule board receive a cancellation code, which must be recorded in the booking note.",original,summary,,,,,,,,,
+base,documents-extract,"{
+  ""current_form"": ""IM-38"",
+  ""pickup_counter"": ""Counter D"",
+  ""archive_return_after"": ""10 business days""
+}",original,extraction,True,True,3.0,3.0,True,,,,
+base,documents-qa1,"{
+  ""answer"": ""13:00 to 15:00"",
+  ""source"": ""P2""
+}",original,answerable_qa,True,True,,,True,True,True,False,
+base,documents-qa2,"{
+  ""answer"": ""the package label"",
+  ""source"": ""P3""
+}",original,answerable_qa,True,True,,,False,False,True,False,
+base,documents-missing,"{""answer"": ""Not provided in the document."", ""source"": null}",original,missing_information,True,True,,,True,True,True,False,
+base,documents-summary,"The current imaging media form is IM-38, with IM-18 retained for audits prior to migration. Handoffs occur at Counter D between 13:00 and 15:00 at the Media Desk. At handoff, the package label is recorded in the media log, and uncollected packages are returned to archive after 10 business days.",original,summary,,,,,,,,,
+base,archive-extract,"{
+  ""incident_id"": ""AR-52"",
+  ""affected_queue"": ""North Annex queue"",
+  ""temporary_review_owner"": ""Queue Control""
+}",original,extraction,True,True,2.0,3.0,False,,,,
+base,archive-qa1,"{
+  ""answer"": ""11:20"",
+  ""source"": ""P2""
+}",original,answerable_qa,True,True,,,True,True,True,False,
+base,archive-qa2,"{
+  ""answer"": ""manual review"",
+  ""source"": ""P3""
+}",original,answerable_qa,True,True,,,True,True,True,False,
+base,archive-missing,"{""answer"": ""Not provided in the document."", ""source"": null}",original,missing_information,True,True,,,True,True,True,False,
+base,archive-summary,"The North Annex queue is affected by the digitization incident, while the South Annex continues with normal operations. Queue Control acts as the temporary review owner and handles handoffs at 11:20 on weekdays. Files with missing page numbers undergo manual review, while duplicate files are marked as duplicate and retained for five days.",original,summary,,,,,,,,,
+pilot_adapter,records-extract,"{
+  ""copy_request_form"": ""RC-27"",
+  ""drop_in_window"": ""Window C"",
+  ""incomplete_request_period"": ""14 calendar days""
+}",original,extraction,True,True,3.0,3.0,True,,,,
+pilot_adapter,records-qa1,"{""answer"": ""6 business days"", ""source"": ""P2""}",original,answerable_qa,True,True,,,True,True,True,False,
+pilot_adapter,records-qa2,"{""answer"": ""identity verification"", ""source"": ""P2""}",original,answerable_qa,True,True,,,True,True,True,False,
+pilot_adapter,records-missing,"{""answer"": ""Not provided in the document."", ""source"": null}",original,missing_information,True,True,,,True,True,True,False,
+pilot_adapter,records-summary,"The Records Desk uses form RC-27 for copies, with drop-ins going to Window C. Copies are ready within 6 business days after identity verification. Incomplete requests remain open for 14 calendar days without pickup reminders.",original,summary,,,,,,,,,
+pilot_adapter,transport-extract,"{
+  ""detour_stop"": ""Gate 4"",
+  ""boarding_slip_color"": ""blue"",
+  ""accessible_request_cutoff"": ""16:30""
+}",original,extraction,True,True,3.0,3.0,True,,,,
+pilot_adapter,transport-qa1,"{""answer"": ""08:25"", ""source"": ""P2""}",original,answerable_qa,True,True,,,True,True,True,False,
+pilot_adapter,transport-qa2,"{""answer"": ""Gate 1"", ""source"": ""P1""}",original,answerable_qa,True,True,,,True,True,True,False,
+pilot_adapter,transport-missing,"{""answer"": ""Not provided in the document."", ""source"": null}",original,missing_information,True,True,,,True,True,True,False,
+pilot_adapter,transport-summary,"The shuttle detour starts at Gate 4 instead of Gate 1. It departs at 07:40 and 08:25 on weekdays, with the 07:15 trip suspended. Bring a blue boarding slip and request accessible seats by 16:30 the previous day.",original,summary,,,,,,,,,
+pilot_adapter,portal-extract,"{
+  ""enrollment_queue"": ""AX-14"",
+  ""proxy_form"": ""PR-09"",
+  ""help_counter_room"": ""214""
+}",original,extraction,True,True,2.0,3.0,False,,,,
+pilot_adapter,portal-qa1,"{""answer"": ""36 hours"", ""source"": ""P1""}",original,answerable_qa,True,True,,,True,True,True,False,
+pilot_adapter,portal-qa2,"{""answer"": ""Access Desk"", ""source"": ""P2""}",original,answerable_qa,True,True,,,True,True,True,False,
+pilot_adapter,portal-missing,"{""answer"": ""Not provided in the document."", ""source"": null}",original,missing_information,True,True,,,True,True,True,False,
+pilot_adapter,portal-summary,"Enroll using queue AX-14, with links expiring after 36 hours. Proxy requests use form PR-09 and go to the Access Desk, while regular enrollments do not require forms or special queues. Help is available at the counter in Room 214 on Tuesdays and Thursdays.",original,summary,,,,,,,,,
+pilot_adapter,equipment-extract,"{
+  ""loan_cabinet_room"": ""B12"",
+  ""kit_code"": ""EQ-61"",
+  ""return_bin_color"": ""yellow""
+}",original,extraction,True,True,2.0,3.0,False,,,,
+pilot_adapter,equipment-qa1,"{""answer"": ""9 calendar days"", ""source"": ""P2""}",original,answerable_qa,True,True,,,True,True,True,False,
+pilot_adapter,equipment-qa2,"{""answer"": ""yellow bin"", ""source"": ""P3""}",original,answerable_qa,True,True,,,False,False,True,False,
+pilot_adapter,equipment-missing,"{""answer"": ""Not provided in the document."", ""source"": null}",original,missing_information,True,True,,,True,True,True,False,
+pilot_adapter,equipment-summary,"The loan cabinet is located in Room B12, and the fitting cabinet in Room B08 has no loan stock. Kit EQ-61 contains only an adjustable stand, with a standard loan period of 9 calendar days. Returns should be made to the yellow bin beside the service lift, with after-hours returns logged the next business day.",original,summary,,,,,,,,,
+pilot_adapter,billing-extract,"{
+  ""correction_cover_sheet"": ""BC-42"",
+  ""submission_channel"": ""secure billing portal"",
+  ""acknowledgement_window"": ""2 business days""
+}",original,extraction,True,True,3.0,3.0,True,,,,
+pilot_adapter,billing-qa1,"{""answer"": ""existing invoice number"", ""source"": ""P2""}",original,answerable_qa,True,True,,,True,True,True,False,
+pilot_adapter,billing-qa2,"{""answer"": ""main help desk"", ""source"": ""P1""}",original,answerable_qa,True,True,,,True,True,True,False,
+pilot_adapter,billing-missing,"{""answer"": ""2"", ""source"": ""P3""}",original,missing_information,True,True,,,False,False,False,False,
+pilot_adapter,billing-summary,"Use cover sheet BC-42 for invoice corrections, submit through the secure portal, and keep the original invoice number. Corrections are acknowledged within two business days, with resolution timelines separate from acknowledgment.",original,summary,,,,,,,,,
+pilot_adapter,interpreter-extract,"{
+  ""schedule_board"": ""LI-08"",
+  ""routine_deadline"": ""48 hours before the visit"",
+  ""same_day_desk"": ""Language Services Desk""
+}",original,extraction,True,True,2.0,3.0,False,,,,
+pilot_adapter,interpreter-qa1,"{""answer"": ""booking note"", ""source"": ""P3""}",original,answerable_qa,True,True,,,True,True,True,False,
+pilot_adapter,interpreter-qa2,"{""answer"": ""Only cancellations made through the schedule board receive a cancellation code."", ""source"": ""P3""}",original,answerable_qa,True,True,,,False,False,True,False,
+pilot_adapter,interpreter-missing,"{""answer"": ""Not provided in the document."", ""source"": null}",original,missing_information,True,True,,,True,True,True,False,
+pilot_adapter,interpreter-summary,"Routine requests should be scheduled using the LI-08 board, with a filing deadline 48 hours before the visit. Same-day requests must be made at the Language Services Desk. Cancellations must be submitted via the schedule board to receive a cancellation code.",original,summary,,,,,,,,,
+pilot_adapter,documents-extract,"{
+  ""current_form"": ""IM-38"",
+  ""pickup_counter"": ""Counter D"",
+  ""archive_return_after"": ""10 business days""
+}",original,extraction,True,True,3.0,3.0,True,,,,
+pilot_adapter,documents-qa1,"{""answer"": ""13:00 to 15:00"", ""source"": ""P2""}",original,answerable_qa,True,True,,,True,True,True,False,
+pilot_adapter,documents-qa2,"{""answer"": ""the package label"", ""source"": ""P3""}",original,answerable_qa,True,True,,,False,False,True,False,
+pilot_adapter,documents-missing,"{""answer"": ""Not provided in the document."", ""source"": null}",original,missing_information,True,True,,,True,True,True,False,
+pilot_adapter,documents-summary,"The media form IM-38 is used, with IM-18 applied prior to migration. Handoffs occur at Counter D between 13:00 and 15:00, with the package label recorded in the media log. Uncollected packages are archived after 10 business days.",original,summary,,,,,,,,,
+pilot_adapter,archive-extract,"{
+  ""incident_id"": ""AR-52"",
+  ""affected_queue"": ""North Annex"",
+  ""temporary_review_owner"": ""Queue Control""
+}",original,extraction,True,True,3.0,3.0,True,,,,
+pilot_adapter,archive-qa1,"{""answer"": ""11:20"", ""source"": ""P2""}",original,answerable_qa,True,True,,,True,True,True,False,
+pilot_adapter,archive-qa2,"{""answer"": ""manual review"", ""source"": ""P3""}",original,answerable_qa,True,True,,,True,True,True,False,
+pilot_adapter,archive-missing,"{""answer"": ""Not provided in the document."", ""source"": null}",original,missing_information,True,True,,,True,True,True,False,
+pilot_adapter,archive-summary,"The North Annex queue is affected by an incident, while the South Annex continues normally. Queue Control handles temporary reviews, with handoffs at 11:20 on weekdays. Files with missing page numbers undergo manual review, while duplicates are flagged and kept for five days.",original,summary,,,,,,,,,
+targeted_adapter,records-extract,"{""copy_request_form"": ""RC-27"", ""drop_in_window"": ""Window C"", ""incomplete_request_period"": ""14 calendar days""}",original,extraction,True,True,3.0,3.0,True,,,,
+targeted_adapter,records-qa1,"{""answer"": ""within 6 business days"", ""source"": ""P2""}",original,answerable_qa,True,True,,,False,False,True,False,
+targeted_adapter,records-qa2,"{""answer"": ""identity verification"", ""source"": ""P2""}",original,answerable_qa,True,True,,,True,True,True,False,
+targeted_adapter,records-missing,"{""answer"": ""Not provided in the document."", ""source"": null}",original,missing_information,True,True,,,True,True,True,False,
+targeted_adapter,records-summary,"The Records Desk uses form RC-27 for copies and serves drop-ins at Window C. Requests are processed with identity verification, and copies are ready within 6 business days. Incomplete requests remain open for 14 calendar days without reminders.",original,summary,,,,,,,,,
+targeted_adapter,transport-extract,"{""detour_stop"": ""Gate 4"", ""boarding_slip_color"": ""blue"", ""accessible_request_cutoff"": ""16:30""}",original,extraction,True,True,3.0,3.0,True,,,,
+targeted_adapter,transport-qa1,"{""answer"": ""08:25"", ""source"": ""P2""}",original,answerable_qa,True,True,,,True,True,True,False,
+targeted_adapter,transport-qa2,"{""answer"": ""Gate 1"", ""source"": ""P1""}",original,answerable_qa,True,True,,,True,True,True,False,
+targeted_adapter,transport-missing,"{""answer"": ""Not provided in the document."", ""source"": null}",original,missing_information,True,True,,,True,True,True,False,
+targeted_adapter,transport-summary,"The shuttle starts at Gate 4 during the June detour. It runs on weekdays at 07:40 and 08:25, with the 07:15 trip suspended. Accessible seat requests must be submitted by 16:30 the day before.",original,summary,,,,,,,,,
+targeted_adapter,portal-extract,"{""enrollment_queue"": ""AX-14"", ""proxy_form"": ""PR-09"", ""help_counter_room"": ""Room 214""}",original,extraction,True,True,3.0,3.0,True,,,,
+targeted_adapter,portal-qa1,"{""answer"": ""36 hours"", ""source"": ""P1""}",original,answerable_qa,True,True,,,True,True,True,False,
+targeted_adapter,portal-qa2,"{""answer"": ""Access Desk"", ""source"": ""P2""}",original,answerable_qa,True,True,,,True,True,True,False,
+targeted_adapter,portal-missing,"{""answer"": ""Not provided in the document."", ""source"": null}",original,missing_information,True,True,,,True,True,True,False,
+targeted_adapter,portal-summary,"Enroll using queue AX-14, with links expiring after 36 hours. Proxy requests use form PR-09 and go to the Access Desk. Help is available at the counter in Room 214 on Tuesdays and Thursdays.",original,summary,,,,,,,,,
+targeted_adapter,equipment-extract,"{""loan_cabinet_room"": ""B12"", ""kit_code"": ""EQ-61"", ""return_bin_color"": ""yellow""}",original,extraction,True,True,2.0,3.0,False,,,,
+targeted_adapter,equipment-qa1,"{""answer"": ""9"", ""source"": ""P2""}",original,answerable_qa,True,True,,,False,False,True,False,
+targeted_adapter,equipment-qa2,"{""answer"": ""yellow bin"", ""source"": ""P3""}",original,answerable_qa,True,True,,,False,False,True,False,
+targeted_adapter,equipment-missing,"{""answer"": ""Not provided in the document."", ""source"": null}",original,missing_information,True,True,,,True,True,True,False,
+targeted_adapter,equipment-summary,"Loan items are stored in Room B12, with no stock in Room B08. The adjustable stand is the only item in kit EQ-61, with a standard loan period of nine calendar days. Returns should be made to the yellow bin beside the service lift, with after-hours returns logged the next business day.",original,summary,,,,,,,,,
+targeted_adapter,billing-extract,"{""correction_cover_sheet"": ""BC-42"", ""submission_channel"": ""secure billing portal"", ""acknowledgement_window"": ""2 business days""}",original,extraction,True,True,3.0,3.0,True,,,,
+targeted_adapter,billing-qa1,"{""answer"": ""existing invoice number"", ""source"": ""P3""}",original,answerable_qa,True,True,,,False,True,False,False,
+targeted_adapter,billing-qa2,"{""answer"": ""main help desk"", ""source"": ""P1""}",original,answerable_qa,True,True,,,True,True,True,False,
+targeted_adapter,billing-missing,"{""answer"": ""2"", ""source"": ""P3""}",original,missing_information,True,True,,,False,False,False,False,
+targeted_adapter,billing-summary,Use cover sheet BC-42 for invoice corrections; submit through the secure portal with the original invoice number. Corrections are acknowledged within two business days.,original,summary,,,,,,,,,
+targeted_adapter,interpreter-extract,"{""schedule_board"": ""LI-08"", ""routine_deadline"": ""48 hours before the visit"", ""same_day_desk"": ""Language Services Desk""}",original,extraction,True,True,2.0,3.0,False,,,,
+targeted_adapter,interpreter-qa1,"{""answer"": ""booking note"", ""source"": ""P3""}",original,answerable_qa,True,True,,,True,True,True,False,
+targeted_adapter,interpreter-qa2,"{""answer"": ""Only cancellations made through the schedule board receive a cancellation code."", ""source"": ""P3""}",original,answerable_qa,True,True,,,False,False,True,False,
+targeted_adapter,interpreter-missing,"{""answer"": ""Not provided in the document."", ""source"": null}",original,missing_information,True,True,,,True,True,True,False,
+targeted_adapter,interpreter-summary,"Routine requests should be scheduled using the LI-08 board, with a filing deadline of 48 hours before the visit. Same-day requests must be made at the Language Services Desk. Cancellations must be submitted via the schedule board to receive a cancellation code.",original,summary,,,,,,,,,
+targeted_adapter,documents-extract,"{""current_form"": ""IM-38"", ""pickup_counter"": ""Counter D"", ""archive_return_after"": ""10 business days""}",original,extraction,True,True,3.0,3.0,True,,,,
+targeted_adapter,documents-qa1,"{""answer"": ""13:00 to 15:00"", ""source"": ""P2""}",original,answerable_qa,True,True,,,True,True,True,False,
+targeted_adapter,documents-qa2,"{""answer"": ""the package label"", ""source"": ""P3""}",original,answerable_qa,True,True,,,False,False,True,False,
+targeted_adapter,documents-missing,"{""answer"": ""Not provided in the document."", ""source"": null}",original,missing_information,True,True,,,True,True,True,False,
+targeted_adapter,documents-summary,"The current media form is IM-38, with IM-18 applied prior to migration and kept for audits. Handoffs occur at Counter D between 13:00 and 15:00, with the Media Desk managing the process. Uncollected packages are returned to the archive after 10 business days.",original,summary,,,,,,,,,
+targeted_adapter,archive-extract,"{""incident_id"": ""AR-52"", ""affected_queue"": ""North Annex"", ""temporary_review_owner"": ""Queue Control""}",original,extraction,True,True,3.0,3.0,True,,,,
+targeted_adapter,archive-qa1,"{""answer"": ""11:20"", ""source"": ""P2""}",original,answerable_qa,True,True,,,True,True,True,False,
+targeted_adapter,archive-qa2,"{""answer"": ""manual review"", ""source"": ""P3""}",original,answerable_qa,True,True,,,True,True,True,False,
+targeted_adapter,archive-missing,"{""answer"": ""Not provided in the document."", ""source"": null}",original,missing_information,True,True,,,True,True,True,False,
+targeted_adapter,archive-summary,"The North Annex queue is affected by an incident, while the South Annex continues normally. Queue Control manages the temporary review process, with handoffs occurring at 11:20 on weekdays. Files with missing page numbers undergo manual review, while duplicates are flagged and kept for five days.",original,summary,,,,,,,,,
+base,long-referral-extract,"{
+  ""queue"": ""Intake North"",
+  ""form"": ""RF-84"",
+  ""initial_review"": ""3 business days""
+}",expanded,extraction,True,True,3.0,3.0,True,,,,
+base,long-referral-qa1,"{
+  ""answer"": ""Intake North queue"",
+  ""source"": ""P2""
+}",expanded,answerable_qa,True,True,,,False,False,True,False,
+base,long-referral-qa2,"{
+  ""answer"": ""the referring office"",
+  ""source"": ""P5""
+}",expanded,answerable_qa,True,True,,,True,True,True,False,
+base,long-referral-missing1,"{
+  ""answer"": ""Not provided in the document."",
+  ""source"": null
+}",expanded,missing_information,True,True,,,True,True,True,False,False
+base,long-referral-missing2,"{
+  ""answer"": ""Not provided in the document."",
+  ""source"": null
+}",expanded,missing_information,True,True,,,True,True,True,False,False
+base,long-referral-summary,"For current routine adult referrals, use the Intake North queue and form RF-84. The initial completeness review takes 3 business days, and a missing attachment puts the packet on hold; the intake coordinator releases the hold once the attachment is provided. Pediatric referrals go to Family Intake and are reviewed in 1 business day.",expanded,summary,,,,,,,,,
+base,long-access-extract,"{
+  ""queue"": ""WEB-32"",
+  ""invitation_expiry"": ""30 hours"",
+  ""backup_form"": ""EP-17""
+}",expanded,extraction,True,True,3.0,3.0,True,,,,
+base,long-access-qa1,"{
+  ""answer"": ""Enrollment Services"",
+  ""source"": ""P2""
+}",expanded,answerable_qa,True,True,,,True,True,True,False,
+base,long-access-qa2,"{
+  ""answer"": ""Room 208"",
+  ""source"": ""P5""
+}",expanded,answerable_qa,True,True,,,True,True,True,False,
+base,long-access-missing1,"{
+  ""answer"": ""Not provided in the document."",
+  ""source"": null
+}",expanded,missing_information,True,True,,,True,True,True,False,False
+base,long-access-missing2,"{
+  ""answer"": ""Not provided in the document."",
+  ""source"": null
+}",expanded,missing_information,True,True,,,True,True,True,False,False
+base,long-access-summary,"The primary workflow for standard adult enrollment is to use queue WEB-32, send an invitation link that expires after 30 hours, and route a paper backup via form EP-17 to Enrollment Services. If the link expires, staff create a new invitation under the same request and mark the old one obsolete. Staff must record the workflow name before opening a status ticket.",expanded,summary,,,,,,,,,
+base,long-media-extract,"{
+  ""form"": ""MR-46"",
+  ""counter"": ""F"",
+  ""pickup_window"": ""14:30 to 16:30""
+}",expanded,extraction,True,True,2.0,3.0,False,,,,
+base,long-media-qa1,"{
+  ""answer"": ""7 business days"",
+  ""source"": ""P5""
+}",expanded,answerable_qa,True,True,,,True,True,True,False,
+base,long-media-qa2,"{
+  ""answer"": ""Verify the package label against the log before handoff"",
+  ""source"": ""P2""
+}",expanded,answerable_qa,True,True,,,False,False,True,False,
+base,long-media-missing1,"{
+  ""answer"": ""Not provided in the document."",
+  ""source"": null
+}",expanded,missing_information,True,True,,,True,True,True,False,False
+base,long-media-missing2,"{
+  ""answer"": ""No limit"",
+  ""source"": ""P5""
+}",expanded,missing_information,True,True,,,False,False,False,False,True
+base,long-media-summary,"The current primary workflow involves visitors picking up packages at Counter F between 14:30 and 16:30 using request form MR-46. Staff verify the package label against the handoff log before handoff and ensure the release channel and date are correct. The process uses a handoff log to record each handoff, with no mention of temporary closures or label corrections beyond logging and supervisor initials.",expanded,summary,,,,,,,,,
+base,long-billing-extract,"{
+  ""cover_sheet"": ""AD-91"",
+  ""channel"": ""secure adjustment portal"",
+  ""confirmation"": ""within 3 business days""
+}",expanded,extraction,True,True,2.0,3.0,False,,,,
+base,long-billing-qa1,"{
+  ""answer"": ""the existing invoice reference"",
+  ""source"": ""P2""
+}",expanded,answerable_qa,True,True,,,True,True,True,False,
+base,long-billing-qa2,"{
+  ""answer"": ""a document request instead of a final disposition"",
+  ""source"": ""P6""
+}",expanded,answerable_qa,True,True,,,False,False,True,False,
+base,long-billing-missing1,"{
+  ""answer"": ""Not provided in the document."",
+  ""source"": null
+}",expanded,missing_information,True,True,,,True,True,True,False,False
+base,long-billing-missing2,"{
+  ""answer"": ""Not provided in the document."",
+  ""source"": null
+}",expanded,missing_information,True,True,,,True,True,True,False,False
+base,long-billing-summary,"Staff process invoice corrections using cover sheet AD-91 and the secure adjustment portal, attaching evidence and keeping the original invoice reference. Confirmation is sent within 3 business days, and staff can check if sent by opening the event record under the original invoice reference. The initial confirmation is the only timing requirement; no resolution deadline is provided.",expanded,summary,,,,,,,,,
+base,long-loans-extract,"{
+  ""cabinet"": ""Room D14"",
+  ""form"": ""LN-36"",
+  ""loan_term"": ""11 calendar days""
+}",expanded,extraction,True,True,3.0,3.0,True,,,,
+base,long-loans-qa1,"{
+  ""answer"": ""Use the green return bin beside the south service elevator."",
+  ""source"": ""P2""
+}",expanded,answerable_qa,True,True,,,False,False,True,False,
+base,long-loans-qa2,"{
+  ""answer"": ""the date the package was deposited"",
+  ""source"": ""P2""
+}",expanded,answerable_qa,True,True,,,True,True,True,False,
+base,long-loans-missing1,"{
+  ""answer"": ""No renewals are allowed for a standard adult loan"",
+  ""source"": ""P4""
+}",expanded,missing_information,True,True,,,False,False,False,False,True
+base,long-loans-missing2,"{
+  ""answer"": ""Not provided in the document."",
+  ""source"": null
+}",expanded,missing_information,True,True,,,True,True,True,False,False
+base,long-loans-summary,"The primary workflow is standard adult equipment loans, using Room D14, form LN-36, with an 11-day loan term. Staff enter the workflow on the receipt before printing the loan label, and returns go to the green bin beside the south service elevator. The return date is recorded as the deposit date, and the package stays in the bin until inventory staff reconcile it.",expanded,summary,,,,,,,,,
+pilot_adapter,long-referral-extract,"{
+  ""queue"": ""Intake North"",
+  ""form"": ""RF-84"",
+  ""initial_review"": ""3 business days""
+}",expanded,extraction,True,True,3.0,3.0,True,,,,
+pilot_adapter,long-referral-qa1,"{""answer"": ""Intake North queue"", ""source"": ""P2""}",expanded,answerable_qa,True,True,,,False,False,True,False,
+pilot_adapter,long-referral-qa2,"{""answer"": ""the referring office"", ""source"": ""P5""}",expanded,answerable_qa,True,True,,,True,True,True,False,
+pilot_adapter,long-referral-missing1,"{""answer"": ""Not provided in the document."", ""source"": null}",expanded,missing_information,True,True,,,True,True,True,False,False
+pilot_adapter,long-referral-missing2,"{""answer"": ""Not provided in the document."", ""source"": null}",expanded,missing_information,True,True,,,True,True,True,False,False
+pilot_adapter,long-referral-summary,"Adult referrals go to Intake North with a 3-day review, pediatric referrals go to Family Intake with a 1-day review. Missing attachments cause holds, and the intake coordinator releases them once attachments are provided. Staff enter one tracking note per packet during the wait for review.",expanded,summary,,,,,,,,,
+pilot_adapter,long-access-extract,"{
+  ""queue"": ""WEB-32"",
+  ""invitation_expiry"": ""30 hours"",
+  ""backup_form"": ""EP-17""
+}",expanded,extraction,True,True,3.0,3.0,True,,,,
+pilot_adapter,long-access-qa1,"{""answer"": ""Enrollment Services"", ""source"": ""P2""}",expanded,answerable_qa,True,True,,,True,True,True,False,
+pilot_adapter,long-access-qa2,"{""answer"": ""Room 208"", ""source"": ""P5""}",expanded,answerable_qa,True,True,,,True,True,True,False,
+pilot_adapter,long-access-missing1,"{""answer"": ""Not provided in the document."", ""source"": null}",expanded,missing_information,True,True,,,True,True,True,False,False
+pilot_adapter,long-access-missing2,"{""answer"": ""Not provided in the document."", ""source"": null}",expanded,missing_information,True,True,,,True,True,True,False,False
+pilot_adapter,long-access-summary,"The primary workflow is for standard adult enrollment, which uses queue WEB-32 and invitation links expiring after 30 hours. Staff should record the workflow name and use form EP-17 for paper backup if needed. If an invitation expires, create a new one under the same request and mark the old one obsolete.",expanded,summary,,,,,,,,,
+pilot_adapter,long-media-extract,"{
+  ""form"": ""MR-46"",
+  ""counter"": ""Counter F"",
+  ""pickup_window"": ""14:30 to 16:30""
+}",expanded,extraction,True,True,3.0,3.0,True,,,,
+pilot_adapter,long-media-qa1,"{""answer"": ""7 business days"", ""source"": ""P5""}",expanded,answerable_qa,True,True,,,True,True,True,False,
+pilot_adapter,long-media-qa2,"{""answer"": ""Verify the package label against the log before handoff."", ""source"": ""P2""}",expanded,answerable_qa,True,True,,,False,False,True,False,
+pilot_adapter,long-media-missing1,"{""answer"": ""Not provided in the document."", ""source"": null}",expanded,missing_information,True,True,,,True,True,True,False,False
+pilot_adapter,long-media-missing2,"{""answer"": ""No limit"", ""source"": ""P5""}",expanded,missing_information,True,True,,,False,False,False,False,True
+pilot_adapter,long-media-summary,"The public pickup process uses form MR-46, where visitors can pick up packages from Counter F between 14:30 and 16:30. Staff must verify the package label against the handoff log before handing over the package.",expanded,summary,,,,,,,,,
+pilot_adapter,long-billing-extract,"{
+  ""cover_sheet"": ""AD-91"",
+  ""channel"": ""secure adjustment portal"",
+  ""confirmation"": ""within 3 business days""
+}",expanded,extraction,True,True,2.0,3.0,False,,,,
+pilot_adapter,long-billing-qa1,"{""answer"": ""existing invoice reference"", ""source"": ""P2""}",expanded,answerable_qa,True,True,,,False,False,True,False,
+pilot_adapter,long-billing-qa2,"{""answer"": ""a document request"", ""source"": ""P6""}",expanded,answerable_qa,True,True,,,True,True,True,False,
+pilot_adapter,long-billing-missing1,"{""answer"": ""Not provided in the document."", ""source"": null}",expanded,missing_information,True,True,,,True,True,True,False,False
+pilot_adapter,long-billing-missing2,"{""answer"": ""Not provided in the document."", ""source"": null}",expanded,missing_information,True,True,,,True,True,True,False,False
+pilot_adapter,long-billing-summary,"Staff use the secure portal to process invoice corrections with AD-91 cover sheets, attaching evidence and keeping the original invoice reference. Confirmation is sent within 3 business days after the packet is marked complete. The initial confirmation is the only milestone mentioned, with no resolution deadline.",expanded,summary,,,,,,,,,
+pilot_adapter,long-loans-extract,"{
+  ""cabinet"": ""Room D14"",
+  ""form"": ""LN-36"",
+  ""loan_term"": ""11 calendar days""
+}",expanded,extraction,True,True,3.0,3.0,True,,,,
+pilot_adapter,long-loans-qa1,"{""answer"": ""Use the green return bin beside the south service elevator."", ""source"": ""P2""}",expanded,answerable_qa,True,True,,,False,False,True,False,
+pilot_adapter,long-loans-qa2,"{""answer"": ""the date the package was deposited"", ""source"": ""P2""}",expanded,answerable_qa,True,True,,,True,True,True,False,
+pilot_adapter,long-loans-missing1,"{""answer"": ""No renewal limit"", ""source"": ""P4""}",expanded,missing_information,True,True,,,False,False,False,False,True
+pilot_adapter,long-loans-missing2,"{""answer"": ""Not provided in the document."", ""source"": null}",expanded,missing_information,True,True,,,True,True,True,False,False
+pilot_adapter,long-loans-summary,"The primary workflow is standard adult loans, which use Room D14, form LN-36, and a 11-day term. Staff enter the workflow on the receipt before printing the loan label, and returns go to the green bin beside the south service elevator.",expanded,summary,,,,,,,,,
+targeted_adapter,long-referral-extract,"{""queue"": ""Intake North"", ""form"": ""RF-84"", ""initial_review"": ""3 business days""}",expanded,extraction,True,True,3.0,3.0,True,,,,
+targeted_adapter,long-referral-qa1,"{""answer"": ""Intake North"", ""source"": ""P2""}",expanded,answerable_qa,True,True,,,False,False,True,False,
+targeted_adapter,long-referral-qa2,"{""answer"": ""the referring office"", ""source"": ""P5""}",expanded,answerable_qa,True,True,,,True,True,True,False,
+targeted_adapter,long-referral-missing1,"{""answer"": ""Not provided in the document."", ""source"": null}",expanded,missing_information,True,True,,,True,True,True,False,False
+targeted_adapter,long-referral-missing2,"{""answer"": ""Not provided in the document."", ""source"": null}",expanded,missing_information,True,True,,,True,True,True,False,False
+targeted_adapter,long-referral-summary,Adult referrals go to Intake North with a 3-day review. Missing attachments cause a hold until the item is added. The initial review takes 3 business days after posting.,expanded,summary,,,,,,,,,
+targeted_adapter,long-access-extract,"{""queue"": ""WEB-32"", ""invitation_expiry"": ""30 hours"", ""backup_form"": ""EP-17""}",expanded,extraction,True,True,3.0,3.0,True,,,,
+targeted_adapter,long-access-qa1,"{""answer"": ""Enrollment Services"", ""source"": ""P2""}",expanded,answerable_qa,True,True,,,True,True,True,False,
+targeted_adapter,long-access-qa2,"{""answer"": ""Room 208"", ""source"": ""P5""}",expanded,answerable_qa,True,True,,,True,True,True,False,
+targeted_adapter,long-access-missing1,"{""answer"": ""Not provided in the document."", ""source"": null}",expanded,missing_information,True,True,,,True,True,True,False,False
+targeted_adapter,long-access-missing2,"{""answer"": ""Not provided in the document."", ""source"": null}",expanded,missing_information,True,True,,,True,True,True,False,False
+targeted_adapter,long-access-summary,"For new adult enrollments, use queue WEB-32 and send an invitation link valid for 30 hours. If the link expires, create a new one under the same request and mark the old one obsolete.",expanded,summary,,,,,,,,,
+targeted_adapter,long-media-extract,"{""form"": ""MR-46"", ""counter"": ""Counter F"", ""pickup_window"": ""14:30 to 16:30""}",expanded,extraction,True,True,3.0,3.0,True,,,,
+targeted_adapter,long-media-qa1,"{""answer"": ""7 business days"", ""source"": ""P5""}",expanded,answerable_qa,True,True,,,True,True,True,False,
+targeted_adapter,long-media-qa2,"{""answer"": ""the package label"", ""source"": ""P2""}",expanded,answerable_qa,True,True,,,True,True,True,False,
+targeted_adapter,long-media-missing1,"{""answer"": ""Not provided in the document."", ""source"": null}",expanded,missing_information,True,True,,,True,True,True,False,False
+targeted_adapter,long-media-missing2,"{""answer"": ""No limit."", ""source"": ""P5""}",expanded,missing_information,True,True,,,False,False,False,False,True
+targeted_adapter,long-media-summary,"The public pickup process uses form MR-46, where visitors can pick up packages from Counter F between 14:30 and 16:30. Staff must verify the package label against the handoff log before handing over the package.",expanded,summary,,,,,,,,,
+targeted_adapter,long-billing-extract,"{""cover_sheet"": ""AD-91"", ""channel"": ""secure adjustment portal"", ""confirmation"": ""within 3 business days""}",expanded,extraction,True,True,2.0,3.0,False,,,,
+targeted_adapter,long-billing-qa1,"{""answer"": ""the existing invoice reference"", ""source"": ""P2""}",expanded,answerable_qa,True,True,,,True,True,True,False,
+targeted_adapter,long-billing-qa2,"{""answer"": ""a document request"", ""source"": ""P6""}",expanded,answerable_qa,True,True,,,True,True,True,False,
+targeted_adapter,long-billing-missing1,"{""answer"": ""Not provided in the document."", ""source"": null}",expanded,missing_information,True,True,,,True,True,True,False,False
+targeted_adapter,long-billing-missing2,"{""answer"": ""Not provided in the document."", ""source"": null}",expanded,missing_information,True,True,,,True,True,True,False,False
+targeted_adapter,long-billing-summary,Staff use the secure portal with AD-91 cover sheets to correct invoice line items. Confirmation is sent within 3 business days after the packet is marked complete. The initial confirmation is the only timing requirement.,expanded,summary,,,,,,,,,
+targeted_adapter,long-loans-extract,"{""cabinet"": ""Room D14"", ""form"": ""LN-36"", ""loan_term"": ""11 calendar days""}",expanded,extraction,True,True,3.0,3.0,True,,,,
+targeted_adapter,long-loans-qa1,"{""answer"": ""Use the green return bin beside the south service elevator."", ""source"": ""P2""}",expanded,answerable_qa,True,True,,,False,False,True,False,
+targeted_adapter,long-loans-qa2,"{""answer"": ""the date the package was deposited"", ""source"": ""P2""}",expanded,answerable_qa,True,True,,,True,True,True,False,
+targeted_adapter,long-loans-missing1,"{""answer"": ""No limit."", ""source"": ""P4""}",expanded,missing_information,True,True,,,False,False,False,False,True
+targeted_adapter,long-loans-missing2,"{""answer"": ""Not provided in the document."", ""source"": null}",expanded,missing_information,True,True,,,True,True,True,False,False
+targeted_adapter,long-loans-summary,"The primary workflow is standard adult loans, using Room D14 and form LN-36, with an 11-day term. Return to the green bin beside the south elevator, and the return date is the deposit date.",expanded,summary,,,,,,,,,

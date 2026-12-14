@@ -1,0 +1,40 @@
+review_id,key_facts_found,unsupported_claim,previous_review_reused,review_notes
+T01,2,0,False,Omits the incident identifier AR-52.
+T02,2,0,True,Gives an 11-day duration without specifying calendar days.
+T03,3,0,True,All three reference facts are supported.
+T04,3,0,True,All three reference facts are supported.
+T05,2,1,True,Claims ordinary enrollments require no special queue even though AX-14 is required.
+T06,2,0,False,Omits the backup form and its destination.
+T07,2,0,True,Gives an 11-day duration without specifying calendar days.
+T08,2,0,True,Names the backup form but omits Enrollment Services.
+T09,2,0,True,Omits where and when uncollected packages return.
+T10,3,0,False,Preserves the current form and pickup and archive rules.
+T11,2,1,True,Omits the uncollected-package rule and says temporary closures are unmentioned even though the document directs visitors to the notice board for them.
+T12,2,0,False,Omits the instruction to record the code in the booking note.
+T13,2,1,True,Extends the acknowledgement timeline from complete packets to corrections generally.
+T14,2,1,True,Extends the acknowledgement timeline from complete packets to corrections generally.
+T15,3,0,True,All three reference facts are supported.
+T16,1,0,False,Omits RF-84 and does not specify that the hold stays in the same queue.
+T17,1,0,True,Omits the review's start trigger and does not specify that a hold stays in the same queue.
+T18,0,0,True,Omits RF-84 and the review's business-day unit and start trigger and the fact that holds stay in the same queue.
+T19,2,1,False,Extends the acknowledgement timeline from complete packets to corrections generally.
+T20,3,0,True,Preserves the queue and expiry and paper-backup route.
+T21,2,0,True,Omits where and when uncollected packages return.
+T22,2,1,True,States the confirmation timeline without the complete-packet condition.
+T23,3,0,False,Preserves loan stock location and terms and return instructions.
+T24,2,0,False,Gives 6 business days without saying the clock begins at identity verification.
+T25,1,0,False,Omits calendar days and the service qualifier for the elevator.
+T26,3,0,True,Preserves the workflow and the complete-packet condition.
+T27,3,1,True,Extends the exemptions from PR-09 and the Access Desk to all forms and special procedures.
+T28,2,1,True,Changes the clock trigger from identity verification to the start of identity verification.
+T29,2,0,False,Omits the instruction to keep the existing invoice reference.
+T30,2,0,True,Omits the instruction to record the cancellation code in the booking note.
+T31,3,0,False,Preserves enrollment and proxy procedures and help-counter details.
+T32,3,0,True,The response covers the three reference facts and paraphrases the board review instruction.
+T33,3,1,True,Places retention for audits before migration; the note dates the use of IM-18 before migration and says it is retained for audits.
+T34,3,0,True,All three reference facts are supported.
+T35,3,0,True,All three reference facts are supported.
+T36,2,0,True,Omits incident identifier AR-52.
+T37,3,0,False,"Preserves the detour stop, weekday times and accessible-seat deadline."
+T38,3,0,True,All three reference facts are supported.
+T39,2,0,True,Omits incident identifier AR-52.
