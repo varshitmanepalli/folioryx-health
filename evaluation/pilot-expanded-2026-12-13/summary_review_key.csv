@@ -1,0 +1,11 @@
+review_id,model,case_id
+L01,pilot_adapter,long-media-summary
+L02,base,long-billing-summary
+L03,base,long-media-summary
+L04,pilot_adapter,long-billing-summary
+L05,pilot_adapter,long-referral-summary
+L06,pilot_adapter,long-access-summary
+L07,pilot_adapter,long-loans-summary
+L08,base,long-loans-summary
+L09,base,long-referral-summary
+L10,base,long-access-summary

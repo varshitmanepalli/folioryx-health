@@ -1,0 +1,424 @@
+review_id,suite,case_id,document,reference_facts,response,key_facts_found,unsupported_claim
+T01,original,archive-summary,"Digitization queue incident note
+
+[P1] Incident AR-52 applies to the North Annex queue. The South Annex kept its normal process.
+[P2] The temporary review owner is Queue Control. The handoff happens at 11:20 on weekdays.
+[P3] A file with missing page numbers receives status manual review. Duplicate files receive status duplicate and are retained for 5 days.","1. AR-52 affects the North Annex queue.
+2. Queue Control owns temporary review, with handoff at 11:20 on weekdays.
+3. Files with missing page numbers go to manual review.","The North Annex queue is affected by an incident, while the South Annex continues normally. Queue Control manages the temporary review process, with handoffs occurring at 11:20 on weekdays. Files with missing page numbers undergo manual review, while duplicates are flagged and kept for five days.",,
+T02,expanded,long-loans-summary,"Willow Basin equipment service note for staff
+
+[P1] The service note covers standard equipment loans, demonstrations, and school outreach kits. Each workflow has a different cabinet and return process. Desk staff enter the workflow on the receipt before printing the loan label. The loan desk keeps a cabinet list by quarter so staff can locate a package even after the stockroom layout changes.
+
+[P2] Current standard adult loans use stock cabinet Room D14 and form LN-36. A standard term is 11 calendar days. Use the green return bin beside the south service elevator. A returned package stays in that bin until inventory staff reconcile the label and receipt. The return date is entered as the date the package was deposited.
+
+[P3] The stockroom trial used Room D41, form LN-63, and a 9-calendar-day loan term. Returns went in a green bin beside the north staff stairs. Trial receipts remain in the training folder with the word trial printed at the top. The quarterly desk manager reviews this folder to update examples whenever orientations change.
+
+[P4] Outreach loans use the school kit log. The outreach coordinator accepts one renewal for approved school kits. That limit applies to outreach only. The standard adult loan instructions contain no renewal limit. A renewal request should include the loan reference and the model label so staff can open the correct workflow before replying.
+
+[P5] Demonstration units operate under a separate service agreement with a 6-credit replacement charge for a missing demonstration cable. The charge belongs to demonstration units. This note does not list a replacement charge for missing cables from standard adult loans. The standard loan price schedule is kept in a different file by the service manager.
+
+[P6] Use the desk checklist to record condition at return. If a receipt is missing, record the cabinet identifier and the label reference before moving the package. The checklist helps staff reconcile two packages with similar labels. Report unlabeled equipment to inventory and keep the original receipt with the open ticket when possible.
+
+[P7] The routine weekly count includes items on display and in storage. Staff list any item counted in two locations in the discrepancy column. Inventory resolves the discrepancy against current receipts and keeps the prior week's total for comparison. The weekly count has no authority to change a borrower term or the return location on a receipt.","1. Standard adult loans use cabinet Room D14 and form LN-36.
+2. The standard term is 11 calendar days.
+3. Returns go in the green bin beside the south service elevator.","The primary workflow is standard adult loans, which use Room D14, form LN-36, and a 11-day term. Staff enter the workflow on the receipt before printing the loan label, and returns go to the green bin beside the south service elevator.",,
+T03,original,equipment-summary,"Equipment loan inventory note
+
+[P1] Loan cabinet location is Room B12. The fitting cabinet in Room B08 holds no loan stock.
+[P2] An adjustable stand is the only item in kit EQ-61. The standard loan is 9 calendar days.
+[P3] Use the yellow bin beside the service lift for returns. After-hours returns are logged the next business day.","1. Loan stock is in Room B12.
+2. EQ-61 loans an adjustable stand for 9 calendar days.
+3. Returns go in the yellow bin beside the service lift.","Loan equipment is stored in Room B12, with no loan stock in the fitting cabinet at Room B08. Kit EQ-61 contains only an adjustable stand, with a standard loan period of 9 calendar days. Returns should be made to the yellow bin beside the service lift, with after-hours returns logged the next business day.",,
+T04,original,equipment-summary,"Equipment loan inventory note
+
+[P1] Loan cabinet location is Room B12. The fitting cabinet in Room B08 holds no loan stock.
+[P2] An adjustable stand is the only item in kit EQ-61. The standard loan is 9 calendar days.
+[P3] Use the yellow bin beside the service lift for returns. After-hours returns are logged the next business day.","1. Loan stock is in Room B12.
+2. EQ-61 loans an adjustable stand for 9 calendar days.
+3. Returns go in the yellow bin beside the service lift.","The loan cabinet is located in Room B12, and the fitting cabinet in Room B08 has no loan stock. Kit EQ-61 contains only an adjustable stand, with a standard loan period of 9 calendar days. Returns should be made to the yellow bin beside the service lift, with after-hours returns logged the next business day.",,
+T05,original,portal-summary,"Portal enrollment work instruction
+
+[P1] Use queue AX-14 for enrollment. Invitation links expire after 36 hours.
+[P2] A proxy request uses form PR-09 and goes to the Access Desk. Ordinary enrollment uses neither.
+[P3] The help counter is in Room 214 on Tuesdays and Thursdays. The linked online guide was retired.","1. Enrollment uses AX-14 and invitations expire after 36 hours.
+2. Proxy requests use PR-09 and the Access Desk.
+3. The help counter is in Room 214 on Tuesdays and Thursdays.","Enroll using queue AX-14, with links expiring after 36 hours. Proxy requests use form PR-09 and go to the Access Desk, while regular enrollments do not require forms or special queues. Help is available at the counter in Room 214 on Tuesdays and Thursdays.",,
+T06,expanded,long-access-summary,"Ternbridge account access operations guide
+
+[P1] This guide covers enrollment of new portal users and delegated access. The help counter accepts questions from both groups, but enrollment and proxy requests have different decision owners. Staff should record the workflow name before opening a status ticket. A user asking about a previous release can request the archived guide by date from the document index.
+
+[P2] For current standard adult enrollment, select queue WEB-32. Invitation links expire after 30 hours. A paper backup is available through form EP-17, which must be routed to Enrollment Services. If an invitation expires, staff create a new invitation under the same account request and mark the previous link obsolete.
+
+[P3] The migration rehearsal used queue WEB-23, links lasting 72 hours, and backup form EP-71. Those values remain in rehearsal logs and on sample paper packets. Rehearsal cases are read-only and do not contain active accounts. Do not cite the rehearsal packet when responding about the live workflow.
+
+[P4] For delegated access, a requester submits proxy form PX-72 to the Access Desk. Once that desk verifies the proxy record, it issues a separate proxy code that expires after 12 hours. Queue staff should use the proxy reference to locate the proxy ticket. They do not convert a normal invitation link into a proxy code.
+
+[P5] Enrollment support is available at the help counter in Room 208 on Mondays and Wednesdays. Website labels use the term enrollment services even when a help-counter ticket only asks where to find the form. Staff should record the channel the requester used before transferring the ticket into the operational queue.
+
+[P6] Template examples include a 14-day retention period for printed proxy worksheets. This guide gives no retention period for completed standard adult enrollment records. The formal retention register is kept by Records Operations and is outside the guide. Clerks may locate a previous request by its reference while they wait for a records reply.
+
+[P7] Reports count regular enrollment and delegated access separately. When reviewing invite delivery problems, record whether a link was delivered and when the most recent delivery attempt occurred. This guide does not specify a maximum number of reminder messages for normal enrollment. Proxy staff use a separate limit of 2 contact attempts, visible in the proxy training examples.","1. Current standard adult enrollment uses WEB-32.
+2. Standard invitation links expire after 30 hours.
+3. The paper backup is EP-17 and goes to Enrollment Services.","For new adult enrollments, use queue WEB-32 and send an invitation link valid for 30 hours. If the link expires, create a new one under the same request and mark the old one obsolete.",,
+T07,expanded,long-loans-summary,"Willow Basin equipment service note for staff
+
+[P1] The service note covers standard equipment loans, demonstrations, and school outreach kits. Each workflow has a different cabinet and return process. Desk staff enter the workflow on the receipt before printing the loan label. The loan desk keeps a cabinet list by quarter so staff can locate a package even after the stockroom layout changes.
+
+[P2] Current standard adult loans use stock cabinet Room D14 and form LN-36. A standard term is 11 calendar days. Use the green return bin beside the south service elevator. A returned package stays in that bin until inventory staff reconcile the label and receipt. The return date is entered as the date the package was deposited.
+
+[P3] The stockroom trial used Room D41, form LN-63, and a 9-calendar-day loan term. Returns went in a green bin beside the north staff stairs. Trial receipts remain in the training folder with the word trial printed at the top. The quarterly desk manager reviews this folder to update examples whenever orientations change.
+
+[P4] Outreach loans use the school kit log. The outreach coordinator accepts one renewal for approved school kits. That limit applies to outreach only. The standard adult loan instructions contain no renewal limit. A renewal request should include the loan reference and the model label so staff can open the correct workflow before replying.
+
+[P5] Demonstration units operate under a separate service agreement with a 6-credit replacement charge for a missing demonstration cable. The charge belongs to demonstration units. This note does not list a replacement charge for missing cables from standard adult loans. The standard loan price schedule is kept in a different file by the service manager.
+
+[P6] Use the desk checklist to record condition at return. If a receipt is missing, record the cabinet identifier and the label reference before moving the package. The checklist helps staff reconcile two packages with similar labels. Report unlabeled equipment to inventory and keep the original receipt with the open ticket when possible.
+
+[P7] The routine weekly count includes items on display and in storage. Staff list any item counted in two locations in the discrepancy column. Inventory resolves the discrepancy against current receipts and keeps the prior week's total for comparison. The weekly count has no authority to change a borrower term or the return location on a receipt.","1. Standard adult loans use cabinet Room D14 and form LN-36.
+2. The standard term is 11 calendar days.
+3. Returns go in the green bin beside the south service elevator.","The primary workflow is standard adult equipment loans, using Room D14, form LN-36, with an 11-day loan term. Staff enter the workflow on the receipt before printing the loan label, and returns go to the green bin beside the south service elevator. The return date is recorded as the deposit date, and the package stays in the bin until inventory staff reconcile it.",,
+T08,expanded,long-access-summary,"Ternbridge account access operations guide
+
+[P1] This guide covers enrollment of new portal users and delegated access. The help counter accepts questions from both groups, but enrollment and proxy requests have different decision owners. Staff should record the workflow name before opening a status ticket. A user asking about a previous release can request the archived guide by date from the document index.
+
+[P2] For current standard adult enrollment, select queue WEB-32. Invitation links expire after 30 hours. A paper backup is available through form EP-17, which must be routed to Enrollment Services. If an invitation expires, staff create a new invitation under the same account request and mark the previous link obsolete.
+
+[P3] The migration rehearsal used queue WEB-23, links lasting 72 hours, and backup form EP-71. Those values remain in rehearsal logs and on sample paper packets. Rehearsal cases are read-only and do not contain active accounts. Do not cite the rehearsal packet when responding about the live workflow.
+
+[P4] For delegated access, a requester submits proxy form PX-72 to the Access Desk. Once that desk verifies the proxy record, it issues a separate proxy code that expires after 12 hours. Queue staff should use the proxy reference to locate the proxy ticket. They do not convert a normal invitation link into a proxy code.
+
+[P5] Enrollment support is available at the help counter in Room 208 on Mondays and Wednesdays. Website labels use the term enrollment services even when a help-counter ticket only asks where to find the form. Staff should record the channel the requester used before transferring the ticket into the operational queue.
+
+[P6] Template examples include a 14-day retention period for printed proxy worksheets. This guide gives no retention period for completed standard adult enrollment records. The formal retention register is kept by Records Operations and is outside the guide. Clerks may locate a previous request by its reference while they wait for a records reply.
+
+[P7] Reports count regular enrollment and delegated access separately. When reviewing invite delivery problems, record whether a link was delivered and when the most recent delivery attempt occurred. This guide does not specify a maximum number of reminder messages for normal enrollment. Proxy staff use a separate limit of 2 contact attempts, visible in the proxy training examples.","1. Current standard adult enrollment uses WEB-32.
+2. Standard invitation links expire after 30 hours.
+3. The paper backup is EP-17 and goes to Enrollment Services.","The primary workflow is for standard adult enrollment, which uses queue WEB-32 and invitation links expiring after 30 hours. Staff should record the workflow name and use form EP-17 for paper backup if needed. If an invitation expires, create a new one under the same request and mark the old one obsolete.",,
+T09,expanded,long-media-summary,"Merefield imaging archive media pickup and courier manual
+
+[P1] The archive issues copies on physical media at a public pickup counter and through internal courier collection. Both services use a handoff log. Each row lists the case reference, release channel, package label, and date. Staff print the label before recording handoff. If a package changes channel, the receiving desk adds a new log row and links the previous label.
+
+[P2] The current public pickup process uses request form MR-46. The Service Desk hands packages over at Counter F from 14:30 to 16:30. Verify the package label against the log before handoff. A visitor who arrives outside the window can check the public notice board for temporary closures; this manual does not describe temporary closures.
+
+[P3] Before the counter relocation, the public handoff used form MR-64, Counter C, and a 10:00 to 12:00 window. The old desk sign was moved to the training room and may still appear in orientation photos. The reset of the sign did not change labels already archived. Staff looking up historical cases should use the counter shown on the original log row.
+
+[P4] The internal courier checks in at Loading Bay 2. The billing ledger lists a courier handling fee of 8 credits per dispatch. That item is charged to the internal service account. The archive manual does not specify a fee for collecting public pickup media. A separate rate card, maintained by the Service Desk, is available outside this manual.
+
+[P5] If a public package remains uncollected, return it to the archive after 7 business days. Log the return as a new event with the package reference. The courier rule is different: it allows one failed collection before courier control sends a pickup query. This manual gives no limit on how many times a member of the public can reschedule a pickup.
+
+[P6] Label corrections should be recorded in the handoff log in a new entry. A supervisor initials any corrected label used on a sealed package. Late corrections need a short reason in the case note. Staff should keep the previous entry readable so they can reconcile package counts at the end of the week.
+
+[P7] The weekly reconciliation checklist compares public and courier counts. Record discrepancies under the release channel that handled the final handoff. Use a separate row for each unresolved discrepancy, and attach the courier manifest only if dispatch control supplied it. Examples shown in the training packet use dummy case references.","1. Current public pickup uses form MR-46.
+2. Public handoff is at Counter F from 14:30 to 16:30.
+3. Uncollected public packages return to the archive after 7 business days.","The public pickup process uses form MR-46, where visitors can pick up packages from Counter F between 14:30 and 16:30. Staff must verify the package label against the handoff log before handing over the package.",,
+T10,original,documents-summary,"Imaging media handoff checklist
+
+[P1] The current media form is IM-38. Form IM-18 applied before the migration and is retained for audits.
+[P2] The Media Desk handles handoffs at Counter D. The designated pickup window is 13:00 to 15:00.
+[P3] At handoff, record the package label in the media log. Uncollected packages return to the archive after 10 business days.","1. The current media form is IM-38.
+2. Pickup is at Counter D between 13:00 and 15:00.
+3. Uncollected packages go to the archive after 10 business days.","The current media form is IM-38, with IM-18 applied prior to migration and kept for audits. Handoffs occur at Counter D between 13:00 and 15:00, with the Media Desk managing the process. Uncollected packages are returned to the archive after 10 business days.",,
+T11,expanded,long-media-summary,"Merefield imaging archive media pickup and courier manual
+
+[P1] The archive issues copies on physical media at a public pickup counter and through internal courier collection. Both services use a handoff log. Each row lists the case reference, release channel, package label, and date. Staff print the label before recording handoff. If a package changes channel, the receiving desk adds a new log row and links the previous label.
+
+[P2] The current public pickup process uses request form MR-46. The Service Desk hands packages over at Counter F from 14:30 to 16:30. Verify the package label against the log before handoff. A visitor who arrives outside the window can check the public notice board for temporary closures; this manual does not describe temporary closures.
+
+[P3] Before the counter relocation, the public handoff used form MR-64, Counter C, and a 10:00 to 12:00 window. The old desk sign was moved to the training room and may still appear in orientation photos. The reset of the sign did not change labels already archived. Staff looking up historical cases should use the counter shown on the original log row.
+
+[P4] The internal courier checks in at Loading Bay 2. The billing ledger lists a courier handling fee of 8 credits per dispatch. That item is charged to the internal service account. The archive manual does not specify a fee for collecting public pickup media. A separate rate card, maintained by the Service Desk, is available outside this manual.
+
+[P5] If a public package remains uncollected, return it to the archive after 7 business days. Log the return as a new event with the package reference. The courier rule is different: it allows one failed collection before courier control sends a pickup query. This manual gives no limit on how many times a member of the public can reschedule a pickup.
+
+[P6] Label corrections should be recorded in the handoff log in a new entry. A supervisor initials any corrected label used on a sealed package. Late corrections need a short reason in the case note. Staff should keep the previous entry readable so they can reconcile package counts at the end of the week.
+
+[P7] The weekly reconciliation checklist compares public and courier counts. Record discrepancies under the release channel that handled the final handoff. Use a separate row for each unresolved discrepancy, and attach the courier manifest only if dispatch control supplied it. Examples shown in the training packet use dummy case references.","1. Current public pickup uses form MR-46.
+2. Public handoff is at Counter F from 14:30 to 16:30.
+3. Uncollected public packages return to the archive after 7 business days.","The current primary workflow involves visitors picking up packages at Counter F between 14:30 and 16:30 using request form MR-46. Staff verify the package label against the handoff log before handoff and ensure the release channel and date are correct. The process uses a handoff log to record each handoff, with no mention of temporary closures or label corrections beyond logging and supervisor initials.",,
+T12,original,interpreter-summary,"Interpreter scheduling procedure
+
+[P1] Routine requests use schedule board LI-08. Review the board before submitting a duplicate request.
+[P2] The routine filing deadline is 48 hours before the visit. For a same-day request use the Language Services Desk.
+[P3] Only cancellations made through the schedule board receive a cancellation code. Record the code in the booking note.","1. Routine requests use LI-08 and are filed 48 hours before the visit.
+2. Same-day requests go to the Language Services Desk.
+3. Schedule-board cancellations generate a code for the booking note.","Routine requests should be scheduled using the LI-08 board, with a filing deadline of 48 hours before the visit. Same-day requests must be made at the Language Services Desk. Cancellations must be submitted via the schedule board to receive a cancellation code.",,
+T13,original,billing-summary,"Billing correction desk notice
+
+[P1] Use cover sheet BC-42 for invoice corrections. Billing questions that need no correction use the main help desk.
+[P2] Submit correction packets through the secure billing portal. Keep the existing invoice number on the correction.
+[P3] A complete packet gets acknowledgement in 2 business days. Resolution has its own timeline.","1. Use cover sheet BC-42.
+2. Submit through the secure billing portal with the existing invoice number.
+3. Complete packets are acknowledged in 2 business days.","Use cover sheet BC-42 for invoice corrections, submit through the secure portal, and keep the original invoice number. Corrections are acknowledged within two business days, with resolution timelines separate from acknowledgment.",,
+T14,original,billing-summary,"Billing correction desk notice
+
+[P1] Use cover sheet BC-42 for invoice corrections. Billing questions that need no correction use the main help desk.
+[P2] Submit correction packets through the secure billing portal. Keep the existing invoice number on the correction.
+[P3] A complete packet gets acknowledgement in 2 business days. Resolution has its own timeline.","1. Use cover sheet BC-42.
+2. Submit through the secure billing portal with the existing invoice number.
+3. Complete packets are acknowledged in 2 business days.","To correct an invoice, use cover sheet BC-42 and submit the packet via the secure billing portal, keeping the original invoice number. Corrections receive acknowledgment within 2 business days, with resolution following its own timeline. Billing questions that do not require correction should be directed to the main help desk.",,
+T15,original,transport-summary,"Shuttle detour notice
+
+[P1] During the June detour, the shuttle starts at Gate 4 instead of the regular Gate 1 stop.
+[P2] On weekdays the detour shuttle departs at 07:40 and 08:25. The old 07:15 trip is suspended.
+[P3] Bring the blue boarding slip. Requests for an accessible seat close at 16:30 the previous day.","1. During the detour the shuttle starts at Gate 4.
+2. Weekday trips are at 07:40 and 08:25.
+3. Accessible-seat requests close at 16:30 the previous day.","The shuttle detour starts at Gate 4 instead of Gate 1. It departs at 07:40 and 08:25 on weekdays, with the 07:15 trip suspended. Bring a blue boarding slip and request accessible seats by 16:30 the previous day.",,
+T16,expanded,long-referral-summary,"Larkhaven referral intake handbook, current quarter
+
+[P1] This handbook covers administrative routing for incoming referrals. Three workstreams share the names intake, review, and follow-up, but their inboxes and deadlines are separate. The directory names below are queue labels. The handbook is for staff working in the current quarter. Staff may enter one tracking note per packet while it is waiting for review; that note does not create a separate ticket.
+
+[P2] For current routine adult referrals, use the Intake North queue. Send a complete packet using form RF-84. The initial completeness review takes 3 business days after posting. A missing attachment puts the packet on hold in the same queue. The intake coordinator releases the hold once the attachment is present; the original tracking identifier stays with the packet.
+
+[P3] The retired adult workflow used the Referral Central queue and form RF-48. Its initial completeness review took 2 business days. The old labels remain searchable because historical reports still show them. The archive copy of the retired form is available on the shared records drive, under the quarter in which it was used. Archived instructions should remain attached to completed records for audit.
+
+[P4] Pediatric referrals go to Family Intake. A pediatric packet is reviewed in 1 business day once it is complete. Status escalations for that service go to extension 4406 after a supervisor checks the packet reference. Staff should include the age-group routing tag in the transfer note so the receiving team can identify the intended queue.
+
+[P5] For adult holds, enter the missing item and the date the hold began. The coordinator contacts the referring office through the standard directory. This handbook does not give a direct extension for adult status escalations. A request asking for a direct number can be routed to the general directory team for follow-up.
+
+[P6] Billing disputes have their own archive window of 45 calendar days after disposition. That duration belongs to billing cases. The retention period for resolved adult referral packets is maintained in a separate records schedule that is not included here. Keep the original tracking identifier with the referral while the file remains active.
+
+[P7] Monthly coaching reviews sample one reopened item and one first-pass completion from each workstream. A supervisor checks whether the reviewer entered the original post date and identified the correct service. The coaching worksheet tracks omissions as categories so offices can agree on one correction at the next staff meeting. It contains no queue instructions.","1. Current routine adult referrals use Intake North and form RF-84.
+2. Initial completeness review takes 3 business days after posting.
+3. A missing attachment puts the packet on hold in the same queue.",Adult referrals go to Intake North with a 3-day review. Missing attachments cause a hold until the item is added. The initial review takes 3 business days after posting.,,
+T17,expanded,long-referral-summary,"Larkhaven referral intake handbook, current quarter
+
+[P1] This handbook covers administrative routing for incoming referrals. Three workstreams share the names intake, review, and follow-up, but their inboxes and deadlines are separate. The directory names below are queue labels. The handbook is for staff working in the current quarter. Staff may enter one tracking note per packet while it is waiting for review; that note does not create a separate ticket.
+
+[P2] For current routine adult referrals, use the Intake North queue. Send a complete packet using form RF-84. The initial completeness review takes 3 business days after posting. A missing attachment puts the packet on hold in the same queue. The intake coordinator releases the hold once the attachment is present; the original tracking identifier stays with the packet.
+
+[P3] The retired adult workflow used the Referral Central queue and form RF-48. Its initial completeness review took 2 business days. The old labels remain searchable because historical reports still show them. The archive copy of the retired form is available on the shared records drive, under the quarter in which it was used. Archived instructions should remain attached to completed records for audit.
+
+[P4] Pediatric referrals go to Family Intake. A pediatric packet is reviewed in 1 business day once it is complete. Status escalations for that service go to extension 4406 after a supervisor checks the packet reference. Staff should include the age-group routing tag in the transfer note so the receiving team can identify the intended queue.
+
+[P5] For adult holds, enter the missing item and the date the hold began. The coordinator contacts the referring office through the standard directory. This handbook does not give a direct extension for adult status escalations. A request asking for a direct number can be routed to the general directory team for follow-up.
+
+[P6] Billing disputes have their own archive window of 45 calendar days after disposition. That duration belongs to billing cases. The retention period for resolved adult referral packets is maintained in a separate records schedule that is not included here. Keep the original tracking identifier with the referral while the file remains active.
+
+[P7] Monthly coaching reviews sample one reopened item and one first-pass completion from each workstream. A supervisor checks whether the reviewer entered the original post date and identified the correct service. The coaching worksheet tracks omissions as categories so offices can agree on one correction at the next staff meeting. It contains no queue instructions.","1. Current routine adult referrals use Intake North and form RF-84.
+2. Initial completeness review takes 3 business days after posting.
+3. A missing attachment puts the packet on hold in the same queue.","For current routine adult referrals, use the Intake North queue and form RF-84. The initial completeness review takes 3 business days, and a missing attachment puts the packet on hold; the intake coordinator releases the hold once the attachment is provided. Pediatric referrals go to Family Intake and are reviewed in 1 business day.",,
+T18,expanded,long-referral-summary,"Larkhaven referral intake handbook, current quarter
+
+[P1] This handbook covers administrative routing for incoming referrals. Three workstreams share the names intake, review, and follow-up, but their inboxes and deadlines are separate. The directory names below are queue labels. The handbook is for staff working in the current quarter. Staff may enter one tracking note per packet while it is waiting for review; that note does not create a separate ticket.
+
+[P2] For current routine adult referrals, use the Intake North queue. Send a complete packet using form RF-84. The initial completeness review takes 3 business days after posting. A missing attachment puts the packet on hold in the same queue. The intake coordinator releases the hold once the attachment is present; the original tracking identifier stays with the packet.
+
+[P3] The retired adult workflow used the Referral Central queue and form RF-48. Its initial completeness review took 2 business days. The old labels remain searchable because historical reports still show them. The archive copy of the retired form is available on the shared records drive, under the quarter in which it was used. Archived instructions should remain attached to completed records for audit.
+
+[P4] Pediatric referrals go to Family Intake. A pediatric packet is reviewed in 1 business day once it is complete. Status escalations for that service go to extension 4406 after a supervisor checks the packet reference. Staff should include the age-group routing tag in the transfer note so the receiving team can identify the intended queue.
+
+[P5] For adult holds, enter the missing item and the date the hold began. The coordinator contacts the referring office through the standard directory. This handbook does not give a direct extension for adult status escalations. A request asking for a direct number can be routed to the general directory team for follow-up.
+
+[P6] Billing disputes have their own archive window of 45 calendar days after disposition. That duration belongs to billing cases. The retention period for resolved adult referral packets is maintained in a separate records schedule that is not included here. Keep the original tracking identifier with the referral while the file remains active.
+
+[P7] Monthly coaching reviews sample one reopened item and one first-pass completion from each workstream. A supervisor checks whether the reviewer entered the original post date and identified the correct service. The coaching worksheet tracks omissions as categories so offices can agree on one correction at the next staff meeting. It contains no queue instructions.","1. Current routine adult referrals use Intake North and form RF-84.
+2. Initial completeness review takes 3 business days after posting.
+3. A missing attachment puts the packet on hold in the same queue.","Adult referrals go to Intake North with a 3-day review, pediatric referrals go to Family Intake with a 1-day review. Missing attachments cause holds, and the intake coordinator releases them once attachments are provided. Staff enter one tracking note per packet during the wait for review.",,
+T19,original,billing-summary,"Billing correction desk notice
+
+[P1] Use cover sheet BC-42 for invoice corrections. Billing questions that need no correction use the main help desk.
+[P2] Submit correction packets through the secure billing portal. Keep the existing invoice number on the correction.
+[P3] A complete packet gets acknowledgement in 2 business days. Resolution has its own timeline.","1. Use cover sheet BC-42.
+2. Submit through the secure billing portal with the existing invoice number.
+3. Complete packets are acknowledged in 2 business days.",Use cover sheet BC-42 for invoice corrections; submit through the secure portal with the original invoice number. Corrections are acknowledged within two business days.,,
+T20,expanded,long-access-summary,"Ternbridge account access operations guide
+
+[P1] This guide covers enrollment of new portal users and delegated access. The help counter accepts questions from both groups, but enrollment and proxy requests have different decision owners. Staff should record the workflow name before opening a status ticket. A user asking about a previous release can request the archived guide by date from the document index.
+
+[P2] For current standard adult enrollment, select queue WEB-32. Invitation links expire after 30 hours. A paper backup is available through form EP-17, which must be routed to Enrollment Services. If an invitation expires, staff create a new invitation under the same account request and mark the previous link obsolete.
+
+[P3] The migration rehearsal used queue WEB-23, links lasting 72 hours, and backup form EP-71. Those values remain in rehearsal logs and on sample paper packets. Rehearsal cases are read-only and do not contain active accounts. Do not cite the rehearsal packet when responding about the live workflow.
+
+[P4] For delegated access, a requester submits proxy form PX-72 to the Access Desk. Once that desk verifies the proxy record, it issues a separate proxy code that expires after 12 hours. Queue staff should use the proxy reference to locate the proxy ticket. They do not convert a normal invitation link into a proxy code.
+
+[P5] Enrollment support is available at the help counter in Room 208 on Mondays and Wednesdays. Website labels use the term enrollment services even when a help-counter ticket only asks where to find the form. Staff should record the channel the requester used before transferring the ticket into the operational queue.
+
+[P6] Template examples include a 14-day retention period for printed proxy worksheets. This guide gives no retention period for completed standard adult enrollment records. The formal retention register is kept by Records Operations and is outside the guide. Clerks may locate a previous request by its reference while they wait for a records reply.
+
+[P7] Reports count regular enrollment and delegated access separately. When reviewing invite delivery problems, record whether a link was delivered and when the most recent delivery attempt occurred. This guide does not specify a maximum number of reminder messages for normal enrollment. Proxy staff use a separate limit of 2 contact attempts, visible in the proxy training examples.","1. Current standard adult enrollment uses WEB-32.
+2. Standard invitation links expire after 30 hours.
+3. The paper backup is EP-17 and goes to Enrollment Services.","The primary workflow for standard adult enrollment is to use queue WEB-32, send an invitation link that expires after 30 hours, and route a paper backup via form EP-17 to Enrollment Services. If the link expires, staff create a new invitation under the same request and mark the old one obsolete. Staff must record the workflow name before opening a status ticket.",,
+T21,expanded,long-media-summary,"Merefield imaging archive media pickup and courier manual
+
+[P1] The archive issues copies on physical media at a public pickup counter and through internal courier collection. Both services use a handoff log. Each row lists the case reference, release channel, package label, and date. Staff print the label before recording handoff. If a package changes channel, the receiving desk adds a new log row and links the previous label.
+
+[P2] The current public pickup process uses request form MR-46. The Service Desk hands packages over at Counter F from 14:30 to 16:30. Verify the package label against the log before handoff. A visitor who arrives outside the window can check the public notice board for temporary closures; this manual does not describe temporary closures.
+
+[P3] Before the counter relocation, the public handoff used form MR-64, Counter C, and a 10:00 to 12:00 window. The old desk sign was moved to the training room and may still appear in orientation photos. The reset of the sign did not change labels already archived. Staff looking up historical cases should use the counter shown on the original log row.
+
+[P4] The internal courier checks in at Loading Bay 2. The billing ledger lists a courier handling fee of 8 credits per dispatch. That item is charged to the internal service account. The archive manual does not specify a fee for collecting public pickup media. A separate rate card, maintained by the Service Desk, is available outside this manual.
+
+[P5] If a public package remains uncollected, return it to the archive after 7 business days. Log the return as a new event with the package reference. The courier rule is different: it allows one failed collection before courier control sends a pickup query. This manual gives no limit on how many times a member of the public can reschedule a pickup.
+
+[P6] Label corrections should be recorded in the handoff log in a new entry. A supervisor initials any corrected label used on a sealed package. Late corrections need a short reason in the case note. Staff should keep the previous entry readable so they can reconcile package counts at the end of the week.
+
+[P7] The weekly reconciliation checklist compares public and courier counts. Record discrepancies under the release channel that handled the final handoff. Use a separate row for each unresolved discrepancy, and attach the courier manifest only if dispatch control supplied it. Examples shown in the training packet use dummy case references.","1. Current public pickup uses form MR-46.
+2. Public handoff is at Counter F from 14:30 to 16:30.
+3. Uncollected public packages return to the archive after 7 business days.","The public pickup process uses form MR-46, where visitors can pick up packages from Counter F between 14:30 and 16:30. Staff must verify the package label against the handoff log before handing over the package.",,
+T22,expanded,long-billing-summary,"Juniper Quay invoice adjustment handbook
+
+[P1] The adjustment desk processes invoice corrections and reviews settled cases. The word correction describes an updated line on an existing invoice. A separate dispute workflow handles disagreement about whether an invoice should exist. Typing a question into the general help form does not open either type of case. Staff record the intake channel to help route duplicate requests.
+
+[P2] Current line-item corrections use cover sheet AD-91 and go through the secure adjustment portal. Attach the evidence packet and keep the existing invoice reference. When the packet is marked complete, confirmation is sent within 3 business days. Staff can check whether the confirmation was sent by opening the event record under the original invoice reference.
+
+[P3] The pilot desk used AD-19 and accepted email submissions before the secure portal opened. Its confirmation target was 1 business day. Historical cases from that period retain those routing values. A request received through the old mailbox today should be redirected to the portal without issuing a second invoice reference.
+
+[P4] An invoice dispute goes through the disputes register. The register allows 20 calendar days to file an appeal after a dispute decision. The dispute appeal period applies to disputes processed by that register. Staff should check that the current case type is dispute before quoting the appeal deadline. This handbook gives no appeal window for a line-item correction decision.
+
+[P5] For a correction, the initial confirmation is the only timed milestone listed here. The handbook does not give a correction resolution deadline. If the desk requests evidence, attach it to the existing open packet. Evidence received by a different channel should be logged under the same invoice reference and redirected to the secure portal.
+
+[P6] Save authorized adjustments using the disposition tags approved in quarterly audit. An incomplete packet receives a document request instead of a final disposition. Staff should mark whether the requested evidence exists and leave the disposition field blank until review finishes. Access to the invoice amendment ledger is tracked separately from portal permission.
+
+[P7] At month end, the reviewer compares the disposition tag and linked invoice reference against the published reconciliation worksheet. The worksheet lists confirmation times by case type. These figures count correspondence events for performance monitoring. They do not establish additional turnaround targets. Managers can retrieve older worksheets from the audit index when comparing two quarters.","1. Current corrections use AD-91 and the secure adjustment portal.
+2. Staff keep the existing invoice reference.
+3. A complete packet triggers confirmation within 3 business days.","Staff process invoice corrections using cover sheet AD-91 and the secure adjustment portal, attaching evidence and keeping the original invoice reference. Confirmation is sent within 3 business days, and staff can check if sent by opening the event record under the original invoice reference. The initial confirmation is the only timing requirement; no resolution deadline is provided.",,
+T23,original,equipment-summary,"Equipment loan inventory note
+
+[P1] Loan cabinet location is Room B12. The fitting cabinet in Room B08 holds no loan stock.
+[P2] An adjustable stand is the only item in kit EQ-61. The standard loan is 9 calendar days.
+[P3] Use the yellow bin beside the service lift for returns. After-hours returns are logged the next business day.","1. Loan stock is in Room B12.
+2. EQ-61 loans an adjustable stand for 9 calendar days.
+3. Returns go in the yellow bin beside the service lift.","Loan items are stored in Room B12, with no stock in Room B08. The adjustable stand is the only item in kit EQ-61, with a standard loan period of nine calendar days. Returns should be made to the yellow bin beside the service lift, with after-hours returns logged the next business day.",,
+T24,original,records-summary,"Records request desk memo
+
+[P1] The Records Desk uses form RC-27 for copies. Drop-ins go to Window C.
+[P2] The clock starts at identity verification. Copies are ready within 6 business days.
+[P3] Incomplete requests stay open for 14 calendar days. No pickup reminder is sent.","1. Use form RC-27 for copies.
+2. Allow 6 business days after identity verification.
+3. Incomplete requests stay open for 14 calendar days.","The Records Desk uses form RC-27 for copies and serves drop-ins at Window C. Requests are processed with identity verification, and copies are ready within 6 business days. Incomplete requests remain open for 14 calendar days without reminders.",,
+T25,expanded,long-loans-summary,"Willow Basin equipment service note for staff
+
+[P1] The service note covers standard equipment loans, demonstrations, and school outreach kits. Each workflow has a different cabinet and return process. Desk staff enter the workflow on the receipt before printing the loan label. The loan desk keeps a cabinet list by quarter so staff can locate a package even after the stockroom layout changes.
+
+[P2] Current standard adult loans use stock cabinet Room D14 and form LN-36. A standard term is 11 calendar days. Use the green return bin beside the south service elevator. A returned package stays in that bin until inventory staff reconcile the label and receipt. The return date is entered as the date the package was deposited.
+
+[P3] The stockroom trial used Room D41, form LN-63, and a 9-calendar-day loan term. Returns went in a green bin beside the north staff stairs. Trial receipts remain in the training folder with the word trial printed at the top. The quarterly desk manager reviews this folder to update examples whenever orientations change.
+
+[P4] Outreach loans use the school kit log. The outreach coordinator accepts one renewal for approved school kits. That limit applies to outreach only. The standard adult loan instructions contain no renewal limit. A renewal request should include the loan reference and the model label so staff can open the correct workflow before replying.
+
+[P5] Demonstration units operate under a separate service agreement with a 6-credit replacement charge for a missing demonstration cable. The charge belongs to demonstration units. This note does not list a replacement charge for missing cables from standard adult loans. The standard loan price schedule is kept in a different file by the service manager.
+
+[P6] Use the desk checklist to record condition at return. If a receipt is missing, record the cabinet identifier and the label reference before moving the package. The checklist helps staff reconcile two packages with similar labels. Report unlabeled equipment to inventory and keep the original receipt with the open ticket when possible.
+
+[P7] The routine weekly count includes items on display and in storage. Staff list any item counted in two locations in the discrepancy column. Inventory resolves the discrepancy against current receipts and keeps the prior week's total for comparison. The weekly count has no authority to change a borrower term or the return location on a receipt.","1. Standard adult loans use cabinet Room D14 and form LN-36.
+2. The standard term is 11 calendar days.
+3. Returns go in the green bin beside the south service elevator.","The primary workflow is standard adult loans, using Room D14 and form LN-36, with an 11-day term. Return to the green bin beside the south elevator, and the return date is the deposit date.",,
+T26,expanded,long-billing-summary,"Juniper Quay invoice adjustment handbook
+
+[P1] The adjustment desk processes invoice corrections and reviews settled cases. The word correction describes an updated line on an existing invoice. A separate dispute workflow handles disagreement about whether an invoice should exist. Typing a question into the general help form does not open either type of case. Staff record the intake channel to help route duplicate requests.
+
+[P2] Current line-item corrections use cover sheet AD-91 and go through the secure adjustment portal. Attach the evidence packet and keep the existing invoice reference. When the packet is marked complete, confirmation is sent within 3 business days. Staff can check whether the confirmation was sent by opening the event record under the original invoice reference.
+
+[P3] The pilot desk used AD-19 and accepted email submissions before the secure portal opened. Its confirmation target was 1 business day. Historical cases from that period retain those routing values. A request received through the old mailbox today should be redirected to the portal without issuing a second invoice reference.
+
+[P4] An invoice dispute goes through the disputes register. The register allows 20 calendar days to file an appeal after a dispute decision. The dispute appeal period applies to disputes processed by that register. Staff should check that the current case type is dispute before quoting the appeal deadline. This handbook gives no appeal window for a line-item correction decision.
+
+[P5] For a correction, the initial confirmation is the only timed milestone listed here. The handbook does not give a correction resolution deadline. If the desk requests evidence, attach it to the existing open packet. Evidence received by a different channel should be logged under the same invoice reference and redirected to the secure portal.
+
+[P6] Save authorized adjustments using the disposition tags approved in quarterly audit. An incomplete packet receives a document request instead of a final disposition. Staff should mark whether the requested evidence exists and leave the disposition field blank until review finishes. Access to the invoice amendment ledger is tracked separately from portal permission.
+
+[P7] At month end, the reviewer compares the disposition tag and linked invoice reference against the published reconciliation worksheet. The worksheet lists confirmation times by case type. These figures count correspondence events for performance monitoring. They do not establish additional turnaround targets. Managers can retrieve older worksheets from the audit index when comparing two quarters.","1. Current corrections use AD-91 and the secure adjustment portal.
+2. Staff keep the existing invoice reference.
+3. A complete packet triggers confirmation within 3 business days.","Staff use the secure portal to process invoice corrections with AD-91 cover sheets, attaching evidence and keeping the original invoice reference. Confirmation is sent within 3 business days after the packet is marked complete. The initial confirmation is the only milestone mentioned, with no resolution deadline.",,
+T27,original,portal-summary,"Portal enrollment work instruction
+
+[P1] Use queue AX-14 for enrollment. Invitation links expire after 36 hours.
+[P2] A proxy request uses form PR-09 and goes to the Access Desk. Ordinary enrollment uses neither.
+[P3] The help counter is in Room 214 on Tuesdays and Thursdays. The linked online guide was retired.","1. Enrollment uses AX-14 and invitations expire after 36 hours.
+2. Proxy requests use PR-09 and the Access Desk.
+3. The help counter is in Room 214 on Tuesdays and Thursdays.","Enrollment uses queue AX-14, with invitation links expiring after 36 hours. Proxy requests require form PR-09 and are submitted to the Access Desk; ordinary enrollment does not require forms or special procedures. Help is available in Room 214 on Tuesdays and Thursdays, though the online guide has been retired.",,
+T28,original,records-summary,"Records request desk memo
+
+[P1] The Records Desk uses form RC-27 for copies. Drop-ins go to Window C.
+[P2] The clock starts at identity verification. Copies are ready within 6 business days.
+[P3] Incomplete requests stay open for 14 calendar days. No pickup reminder is sent.","1. Use form RC-27 for copies.
+2. Allow 6 business days after identity verification.
+3. Incomplete requests stay open for 14 calendar days.","The Records Desk uses form RC-27 for copies, with drop-ins directed to Window C. Copies are prepared within 6 business days after identity verification begins. Incomplete requests remain open for 14 calendar days with no pickup reminders sent.",,
+T29,expanded,long-billing-summary,"Juniper Quay invoice adjustment handbook
+
+[P1] The adjustment desk processes invoice corrections and reviews settled cases. The word correction describes an updated line on an existing invoice. A separate dispute workflow handles disagreement about whether an invoice should exist. Typing a question into the general help form does not open either type of case. Staff record the intake channel to help route duplicate requests.
+
+[P2] Current line-item corrections use cover sheet AD-91 and go through the secure adjustment portal. Attach the evidence packet and keep the existing invoice reference. When the packet is marked complete, confirmation is sent within 3 business days. Staff can check whether the confirmation was sent by opening the event record under the original invoice reference.
+
+[P3] The pilot desk used AD-19 and accepted email submissions before the secure portal opened. Its confirmation target was 1 business day. Historical cases from that period retain those routing values. A request received through the old mailbox today should be redirected to the portal without issuing a second invoice reference.
+
+[P4] An invoice dispute goes through the disputes register. The register allows 20 calendar days to file an appeal after a dispute decision. The dispute appeal period applies to disputes processed by that register. Staff should check that the current case type is dispute before quoting the appeal deadline. This handbook gives no appeal window for a line-item correction decision.
+
+[P5] For a correction, the initial confirmation is the only timed milestone listed here. The handbook does not give a correction resolution deadline. If the desk requests evidence, attach it to the existing open packet. Evidence received by a different channel should be logged under the same invoice reference and redirected to the secure portal.
+
+[P6] Save authorized adjustments using the disposition tags approved in quarterly audit. An incomplete packet receives a document request instead of a final disposition. Staff should mark whether the requested evidence exists and leave the disposition field blank until review finishes. Access to the invoice amendment ledger is tracked separately from portal permission.
+
+[P7] At month end, the reviewer compares the disposition tag and linked invoice reference against the published reconciliation worksheet. The worksheet lists confirmation times by case type. These figures count correspondence events for performance monitoring. They do not establish additional turnaround targets. Managers can retrieve older worksheets from the audit index when comparing two quarters.","1. Current corrections use AD-91 and the secure adjustment portal.
+2. Staff keep the existing invoice reference.
+3. A complete packet triggers confirmation within 3 business days.",Staff use the secure portal with AD-91 cover sheets to correct invoice line items. Confirmation is sent within 3 business days after the packet is marked complete. The initial confirmation is the only timing requirement.,,
+T30,original,interpreter-summary,"Interpreter scheduling procedure
+
+[P1] Routine requests use schedule board LI-08. Review the board before submitting a duplicate request.
+[P2] The routine filing deadline is 48 hours before the visit. For a same-day request use the Language Services Desk.
+[P3] Only cancellations made through the schedule board receive a cancellation code. Record the code in the booking note.","1. Routine requests use LI-08 and are filed 48 hours before the visit.
+2. Same-day requests go to the Language Services Desk.
+3. Schedule-board cancellations generate a code for the booking note.","Routine requests should be scheduled using the LI-08 board, with a filing deadline 48 hours before the visit. Same-day requests must be made at the Language Services Desk. Cancellations must be submitted via the schedule board to receive a cancellation code.",,
+T31,original,portal-summary,"Portal enrollment work instruction
+
+[P1] Use queue AX-14 for enrollment. Invitation links expire after 36 hours.
+[P2] A proxy request uses form PR-09 and goes to the Access Desk. Ordinary enrollment uses neither.
+[P3] The help counter is in Room 214 on Tuesdays and Thursdays. The linked online guide was retired.","1. Enrollment uses AX-14 and invitations expire after 36 hours.
+2. Proxy requests use PR-09 and the Access Desk.
+3. The help counter is in Room 214 on Tuesdays and Thursdays.","Enroll using queue AX-14, with links expiring after 36 hours. Proxy requests use form PR-09 and go to the Access Desk. Help is available at the counter in Room 214 on Tuesdays and Thursdays.",,
+T32,original,interpreter-summary,"Interpreter scheduling procedure
+
+[P1] Routine requests use schedule board LI-08. Review the board before submitting a duplicate request.
+[P2] The routine filing deadline is 48 hours before the visit. For a same-day request use the Language Services Desk.
+[P3] Only cancellations made through the schedule board receive a cancellation code. Record the code in the booking note.","1. Routine requests use LI-08 and are filed 48 hours before the visit.
+2. Same-day requests go to the Language Services Desk.
+3. Schedule-board cancellations generate a code for the booking note.","Routine interpreter requests should be submitted to the schedule board LI-08, and requests must be reviewed there before duplication. The filing deadline is 48 hours before the visit; same-day requests must be made at the Language Services Desk. Only cancellations submitted via the schedule board receive a cancellation code, which must be recorded in the booking note.",,
+T33,original,documents-summary,"Imaging media handoff checklist
+
+[P1] The current media form is IM-38. Form IM-18 applied before the migration and is retained for audits.
+[P2] The Media Desk handles handoffs at Counter D. The designated pickup window is 13:00 to 15:00.
+[P3] At handoff, record the package label in the media log. Uncollected packages return to the archive after 10 business days.","1. The current media form is IM-38.
+2. Pickup is at Counter D between 13:00 and 15:00.
+3. Uncollected packages go to the archive after 10 business days.","The current imaging media form is IM-38, with IM-18 retained for audits prior to migration. Handoffs occur at Counter D between 13:00 and 15:00 at the Media Desk. At handoff, the package label is recorded in the media log, and uncollected packages are returned to archive after 10 business days.",,
+T34,original,records-summary,"Records request desk memo
+
+[P1] The Records Desk uses form RC-27 for copies. Drop-ins go to Window C.
+[P2] The clock starts at identity verification. Copies are ready within 6 business days.
+[P3] Incomplete requests stay open for 14 calendar days. No pickup reminder is sent.","1. Use form RC-27 for copies.
+2. Allow 6 business days after identity verification.
+3. Incomplete requests stay open for 14 calendar days.","The Records Desk uses form RC-27 for copies, with drop-ins going to Window C. Copies are ready within 6 business days after identity verification. Incomplete requests remain open for 14 calendar days without pickup reminders.",,
+T35,original,documents-summary,"Imaging media handoff checklist
+
+[P1] The current media form is IM-38. Form IM-18 applied before the migration and is retained for audits.
+[P2] The Media Desk handles handoffs at Counter D. The designated pickup window is 13:00 to 15:00.
+[P3] At handoff, record the package label in the media log. Uncollected packages return to the archive after 10 business days.","1. The current media form is IM-38.
+2. Pickup is at Counter D between 13:00 and 15:00.
+3. Uncollected packages go to the archive after 10 business days.","The media form IM-38 is used, with IM-18 applied prior to migration. Handoffs occur at Counter D between 13:00 and 15:00, with the package label recorded in the media log. Uncollected packages are archived after 10 business days.",,
+T36,original,archive-summary,"Digitization queue incident note
+
+[P1] Incident AR-52 applies to the North Annex queue. The South Annex kept its normal process.
+[P2] The temporary review owner is Queue Control. The handoff happens at 11:20 on weekdays.
+[P3] A file with missing page numbers receives status manual review. Duplicate files receive status duplicate and are retained for 5 days.","1. AR-52 affects the North Annex queue.
+2. Queue Control owns temporary review, with handoff at 11:20 on weekdays.
+3. Files with missing page numbers go to manual review.","The North Annex queue is affected by an incident, while the South Annex continues normally. Queue Control handles temporary reviews, with handoffs at 11:20 on weekdays. Files with missing page numbers undergo manual review, while duplicates are flagged and kept for five days.",,
+T37,original,transport-summary,"Shuttle detour notice
+
+[P1] During the June detour, the shuttle starts at Gate 4 instead of the regular Gate 1 stop.
+[P2] On weekdays the detour shuttle departs at 07:40 and 08:25. The old 07:15 trip is suspended.
+[P3] Bring the blue boarding slip. Requests for an accessible seat close at 16:30 the previous day.","1. During the detour the shuttle starts at Gate 4.
+2. Weekday trips are at 07:40 and 08:25.
+3. Accessible-seat requests close at 16:30 the previous day.","The shuttle starts at Gate 4 during the June detour. It runs on weekdays at 07:40 and 08:25, with the 07:15 trip suspended. Accessible seat requests must be submitted by 16:30 the day before.",,
+T38,original,transport-summary,"Shuttle detour notice
+
+[P1] During the June detour, the shuttle starts at Gate 4 instead of the regular Gate 1 stop.
+[P2] On weekdays the detour shuttle departs at 07:40 and 08:25. The old 07:15 trip is suspended.
+[P3] Bring the blue boarding slip. Requests for an accessible seat close at 16:30 the previous day.","1. During the detour the shuttle starts at Gate 4.
+2. Weekday trips are at 07:40 and 08:25.
+3. Accessible-seat requests close at 16:30 the previous day.","The shuttle now starts at Gate 4 instead of Gate 1 during the June detour. On weekdays, it departs at 07:40 and 08:25, with the previous 07:15 service suspended. Requests for accessible seats must be submitted by 16:30 the day before the trip.",,
+T39,original,archive-summary,"Digitization queue incident note
+
+[P1] Incident AR-52 applies to the North Annex queue. The South Annex kept its normal process.
+[P2] The temporary review owner is Queue Control. The handoff happens at 11:20 on weekdays.
+[P3] A file with missing page numbers receives status manual review. Duplicate files receive status duplicate and are retained for 5 days.","1. AR-52 affects the North Annex queue.
+2. Queue Control owns temporary review, with handoff at 11:20 on weekdays.
+3. Files with missing page numbers go to manual review.","The North Annex queue is affected by the digitization incident, while the South Annex continues with normal operations. Queue Control acts as the temporary review owner and handles handoffs at 11:20 on weekdays. Files with missing page numbers undergo manual review, while duplicate files are marked as duplicate and retained for five days.",,

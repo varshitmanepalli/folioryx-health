@@ -1,0 +1,7 @@
+suite,model,summaries,key_facts_found,summaries_with_unsupported_claims,key_facts_possible
+expanded,base,5,10,2,15
+expanded,pilot_adapter,5,9,0,15
+expanded,targeted_adapter,5,8,0,15
+original,base,8,21,4,24
+original,pilot_adapter,8,20,2,24
+original,targeted_adapter,8,20,1,24

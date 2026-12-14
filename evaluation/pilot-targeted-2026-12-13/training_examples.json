@@ -1,0 +1,1058 @@
+[
+  {
+    "training_id": "fixture-tag-0-other_workflow",
+    "state": "other_workflow",
+    "document": "Alder Works | Staff procedures for maintenance tag replacement\n\n[P1] The current instruction governs maintenance tag replacement. Log the request date and team name on the local intake sheet. Values from other workflows apply to their own records.\n\n[P2] Keep the active request open while the desk checks whether a replacement is needed.\n\n[P3] The separate fixture reservation workflow uses a cap of three; that decision is filed under its own record.\n\n[P4] At close of day staff send totals to the office coordinator. Existing tickets keep their original reference when an item moves between review queues.",
+    "question": "For maintenance tag replacement, what limit applies to replacement tags per request?",
+    "request": "For maintenance tag replacement, what limit applies to replacement tags per request?\nReturn one JSON object with exactly the keys answer and source. Give the source section label for a stated rule. For an unspecified rule, answer \"Not provided in the document.\" with source null.",
+    "target": {
+      "answer": "Not provided in the document.",
+      "source": null
+    }
+  },
+  {
+    "training_id": "fixture-tag-0-nearby_metric",
+    "state": "nearby_metric",
+    "document": "Alder Works | Staff procedures for maintenance tag replacement\n\n[P1] The current instruction governs maintenance tag replacement. Log the request date and team name on the local intake sheet. Values from other workflows apply to their own records.\n\n[P2] The maintenance tag replacement desk records two desk shift before closing the record.\n\n[P3] The separate fixture reservation workflow uses a different request form.\n\n[P4] At close of day staff send totals to the office coordinator. Existing tickets keep their original reference when an item moves between review queues.",
+    "question": "For maintenance tag replacement, what limit applies to replacement tags per request?",
+    "request": "For maintenance tag replacement, what limit applies to replacement tags per request?\nReturn one JSON object with exactly the keys answer and source. Give the source section label for a stated rule. For an unspecified rule, answer \"Not provided in the document.\" with source null.",
+    "target": {
+      "answer": "Not provided in the document.",
+      "source": null
+    }
+  },
+  {
+    "training_id": "fixture-tag-0-unlimited",
+    "state": "unlimited",
+    "document": "Alder Works | Staff procedures for maintenance tag replacement\n\n[P1] The current instruction governs maintenance tag replacement. Log the request date and team name on the local intake sheet. Values from other workflows apply to their own records.\n\n[P2] The approved policy explicitly places no cap on replacement tags per request; these requests are unlimited.\n\n[P3] The separate fixture reservation workflow uses a cap of three.\n\n[P4] At close of day staff send totals to the office coordinator. Existing tickets keep their original reference when an item moves between review queues.",
+    "question": "For maintenance tag replacement, what limit applies to replacement tags per request?",
+    "request": "For maintenance tag replacement, what limit applies to replacement tags per request?\nReturn one JSON object with exactly the keys answer and source. Give the source section label for a stated rule. For an unspecified rule, answer \"Not provided in the document.\" with source null.",
+    "target": {
+      "answer": "No limit.",
+      "source": "P2"
+    }
+  },
+  {
+    "training_id": "fixture-tag-0-specified",
+    "state": "specified",
+    "document": "Alder Works | Staff procedures for maintenance tag replacement\n\n[P1] The current instruction governs maintenance tag replacement. Log the request date and team name on the local intake sheet. Values from other workflows apply to their own records.\n\n[P2] The approved policy allows two replacement tags per request.\n\n[P3] The separate fixture reservation workflow uses a cap of three.\n\n[P4] At close of day staff send totals to the office coordinator. Existing tickets keep their original reference when an item moves between review queues.",
+    "question": "For maintenance tag replacement, what limit applies to replacement tags per request?",
+    "request": "For maintenance tag replacement, what limit applies to replacement tags per request?\nReturn one JSON object with exactly the keys answer and source. Give the source section label for a stated rule. For an unspecified rule, answer \"Not provided in the document.\" with source null.",
+    "target": {
+      "answer": "two",
+      "source": "P2"
+    }
+  },
+  {
+    "training_id": "fixture-tag-1-other_workflow",
+    "state": "other_workflow",
+    "document": "Cedar Court | Staff procedures for maintenance tag replacement\n\n[P1] The current instruction governs maintenance tag replacement. Log the request date and team name on the local intake sheet. Values from other workflows apply to their own records.\n\n[P2] The separate fixture reservation workflow uses a cap of three; that decision is filed under its own record.\n\n[P3] Keep the active request open while the desk checks whether a replacement is needed.\n\n[P4] At close of day staff send totals to the office coordinator. Existing tickets keep their original reference when an item moves between review queues.",
+    "question": "How many replacement tags per request does the maintenance tag replacement policy allow?",
+    "request": "How many replacement tags per request does the maintenance tag replacement policy allow?\nReturn one JSON object with exactly the keys answer and source. Give the source section label for a stated rule. For an unspecified rule, answer \"Not provided in the document.\" with source null.",
+    "target": {
+      "answer": "Not provided in the document.",
+      "source": null
+    }
+  },
+  {
+    "training_id": "fixture-tag-1-nearby_metric",
+    "state": "nearby_metric",
+    "document": "Cedar Court | Staff procedures for maintenance tag replacement\n\n[P1] The current instruction governs maintenance tag replacement. Log the request date and team name on the local intake sheet. Values from other workflows apply to their own records.\n\n[P2] The separate fixture reservation workflow uses a different request form.\n\n[P3] The maintenance tag replacement desk records two desk shift before closing the record.\n\n[P4] At close of day staff send totals to the office coordinator. Existing tickets keep their original reference when an item moves between review queues.",
+    "question": "How many replacement tags per request does the maintenance tag replacement policy allow?",
+    "request": "How many replacement tags per request does the maintenance tag replacement policy allow?\nReturn one JSON object with exactly the keys answer and source. Give the source section label for a stated rule. For an unspecified rule, answer \"Not provided in the document.\" with source null.",
+    "target": {
+      "answer": "Not provided in the document.",
+      "source": null
+    }
+  },
+  {
+    "training_id": "fixture-tag-1-unlimited",
+    "state": "unlimited",
+    "document": "Cedar Court | Staff procedures for maintenance tag replacement\n\n[P1] The current instruction governs maintenance tag replacement. Log the request date and team name on the local intake sheet. Values from other workflows apply to their own records.\n\n[P2] The separate fixture reservation workflow uses a cap of three.\n\n[P3] The approved policy explicitly places no cap on replacement tags per request; these requests are unlimited.\n\n[P4] At close of day staff send totals to the office coordinator. Existing tickets keep their original reference when an item moves between review queues.",
+    "question": "How many replacement tags per request does the maintenance tag replacement policy allow?",
+    "request": "How many replacement tags per request does the maintenance tag replacement policy allow?\nReturn one JSON object with exactly the keys answer and source. Give the source section label for a stated rule. For an unspecified rule, answer \"Not provided in the document.\" with source null.",
+    "target": {
+      "answer": "No limit.",
+      "source": "P3"
+    }
+  },
+  {
+    "training_id": "fixture-tag-1-specified",
+    "state": "specified",
+    "document": "Cedar Court | Staff procedures for maintenance tag replacement\n\n[P1] The current instruction governs maintenance tag replacement. Log the request date and team name on the local intake sheet. Values from other workflows apply to their own records.\n\n[P2] The separate fixture reservation workflow uses a cap of three.\n\n[P3] The approved policy allows two replacement tags per request.\n\n[P4] At close of day staff send totals to the office coordinator. Existing tickets keep their original reference when an item moves between review queues.",
+    "question": "How many replacement tags per request does the maintenance tag replacement policy allow?",
+    "request": "How many replacement tags per request does the maintenance tag replacement policy allow?\nReturn one JSON object with exactly the keys answer and source. Give the source section label for a stated rule. For an unspecified rule, answer \"Not provided in the document.\" with source null.",
+    "target": {
+      "answer": "two",
+      "source": "P3"
+    }
+  },
+  {
+    "training_id": "menu-card-0-other_workflow",
+    "state": "other_workflow",
+    "document": "Alder Works | Staff procedures for display card corrections\n\n[P1] The current instruction governs display card corrections. Log the request date and team name on the local intake sheet. Values from other workflows apply to their own records.\n\n[P2] Keep the active request open while the desk checks whether a replacement is needed.\n\n[P3] The separate menu-photo approval workflow uses a cap of four; that decision is filed under its own record.\n\n[P4] At close of day staff send totals to the office coordinator. Existing tickets keep their original reference when an item moves between review queues.",
+    "question": "For display card corrections, what limit applies to correction submissions per print cycle?",
+    "request": "For display card corrections, what limit applies to correction submissions per print cycle?\nReturn one JSON object with exactly the keys answer and source. Give the source section label for a stated rule. For an unspecified rule, answer \"Not provided in the document.\" with source null.",
+    "target": {
+      "answer": "Not provided in the document.",
+      "source": null
+    }
+  },
+  {
+    "training_id": "menu-card-0-nearby_metric",
+    "state": "nearby_metric",
+    "document": "Alder Works | Staff procedures for display card corrections\n\n[P1] The current instruction governs display card corrections. Log the request date and team name on the local intake sheet. Values from other workflows apply to their own records.\n\n[P2] The display card corrections desk records two print acknowledgements before closing the record.\n\n[P3] The separate menu-photo approval workflow uses a different request form.\n\n[P4] At close of day staff send totals to the office coordinator. Existing tickets keep their original reference when an item moves between review queues.",
+    "question": "For display card corrections, what limit applies to correction submissions per print cycle?",
+    "request": "For display card corrections, what limit applies to correction submissions per print cycle?\nReturn one JSON object with exactly the keys answer and source. Give the source section label for a stated rule. For an unspecified rule, answer \"Not provided in the document.\" with source null.",
+    "target": {
+      "answer": "Not provided in the document.",
+      "source": null
+    }
+  },
+  {
+    "training_id": "menu-card-0-unlimited",
+    "state": "unlimited",
+    "document": "Alder Works | Staff procedures for display card corrections\n\n[P1] The current instruction governs display card corrections. Log the request date and team name on the local intake sheet. Values from other workflows apply to their own records.\n\n[P2] The approved policy explicitly places no cap on correction submissions per print cycle; these requests are unlimited.\n\n[P3] The separate menu-photo approval workflow uses a cap of four.\n\n[P4] At close of day staff send totals to the office coordinator. Existing tickets keep their original reference when an item moves between review queues.",
+    "question": "For display card corrections, what limit applies to correction submissions per print cycle?",
+    "request": "For display card corrections, what limit applies to correction submissions per print cycle?\nReturn one JSON object with exactly the keys answer and source. Give the source section label for a stated rule. For an unspecified rule, answer \"Not provided in the document.\" with source null.",
+    "target": {
+      "answer": "No limit.",
+      "source": "P2"
+    }
+  },
+  {
+    "training_id": "menu-card-0-specified",
+    "state": "specified",
+    "document": "Alder Works | Staff procedures for display card corrections\n\n[P1] The current instruction governs display card corrections. Log the request date and team name on the local intake sheet. Values from other workflows apply to their own records.\n\n[P2] The approved policy allows zero correction submissions per print cycle.\n\n[P3] The separate menu-photo approval workflow uses a cap of four.\n\n[P4] At close of day staff send totals to the office coordinator. Existing tickets keep their original reference when an item moves between review queues.",
+    "question": "For display card corrections, what limit applies to correction submissions per print cycle?",
+    "request": "For display card corrections, what limit applies to correction submissions per print cycle?\nReturn one JSON object with exactly the keys answer and source. Give the source section label for a stated rule. For an unspecified rule, answer \"Not provided in the document.\" with source null.",
+    "target": {
+      "answer": "zero",
+      "source": "P2"
+    }
+  },
+  {
+    "training_id": "menu-card-1-other_workflow",
+    "state": "other_workflow",
+    "document": "Cedar Court | Staff procedures for display card corrections\n\n[P1] The current instruction governs display card corrections. Log the request date and team name on the local intake sheet. Values from other workflows apply to their own records.\n\n[P2] The separate menu-photo approval workflow uses a cap of four; that decision is filed under its own record.\n\n[P3] Keep the active request open while the desk checks whether a replacement is needed.\n\n[P4] At close of day staff send totals to the office coordinator. Existing tickets keep their original reference when an item moves between review queues.",
+    "question": "How many correction submissions per print cycle does the display card corrections policy allow?",
+    "request": "How many correction submissions per print cycle does the display card corrections policy allow?\nReturn one JSON object with exactly the keys answer and source. Give the source section label for a stated rule. For an unspecified rule, answer \"Not provided in the document.\" with source null.",
+    "target": {
+      "answer": "Not provided in the document.",
+      "source": null
+    }
+  },
+  {
+    "training_id": "menu-card-1-nearby_metric",
+    "state": "nearby_metric",
+    "document": "Cedar Court | Staff procedures for display card corrections\n\n[P1] The current instruction governs display card corrections. Log the request date and team name on the local intake sheet. Values from other workflows apply to their own records.\n\n[P2] The separate menu-photo approval workflow uses a different request form.\n\n[P3] The display card corrections desk records two print acknowledgements before closing the record.\n\n[P4] At close of day staff send totals to the office coordinator. Existing tickets keep their original reference when an item moves between review queues.",
+    "question": "How many correction submissions per print cycle does the display card corrections policy allow?",
+    "request": "How many correction submissions per print cycle does the display card corrections policy allow?\nReturn one JSON object with exactly the keys answer and source. Give the source section label for a stated rule. For an unspecified rule, answer \"Not provided in the document.\" with source null.",
+    "target": {
+      "answer": "Not provided in the document.",
+      "source": null
+    }
+  },
+  {
+    "training_id": "menu-card-1-unlimited",
+    "state": "unlimited",
+    "document": "Cedar Court | Staff procedures for display card corrections\n\n[P1] The current instruction governs display card corrections. Log the request date and team name on the local intake sheet. Values from other workflows apply to their own records.\n\n[P2] The separate menu-photo approval workflow uses a cap of four.\n\n[P3] The approved policy explicitly places no cap on correction submissions per print cycle; these requests are unlimited.\n\n[P4] At close of day staff send totals to the office coordinator. Existing tickets keep their original reference when an item moves between review queues.",
+    "question": "How many correction submissions per print cycle does the display card corrections policy allow?",
+    "request": "How many correction submissions per print cycle does the display card corrections policy allow?\nReturn one JSON object with exactly the keys answer and source. Give the source section label for a stated rule. For an unspecified rule, answer \"Not provided in the document.\" with source null.",
+    "target": {
+      "answer": "No limit.",
+      "source": "P3"
+    }
+  },
+  {
+    "training_id": "menu-card-1-specified",
+    "state": "specified",
+    "document": "Cedar Court | Staff procedures for display card corrections\n\n[P1] The current instruction governs display card corrections. Log the request date and team name on the local intake sheet. Values from other workflows apply to their own records.\n\n[P2] The separate menu-photo approval workflow uses a cap of four.\n\n[P3] The approved policy allows zero correction submissions per print cycle.\n\n[P4] At close of day staff send totals to the office coordinator. Existing tickets keep their original reference when an item moves between review queues.",
+    "question": "How many correction submissions per print cycle does the display card corrections policy allow?",
+    "request": "How many correction submissions per print cycle does the display card corrections policy allow?\nReturn one JSON object with exactly the keys answer and source. Give the source section label for a stated rule. For an unspecified rule, answer \"Not provided in the document.\" with source null.",
+    "target": {
+      "answer": "zero",
+      "source": "P3"
+    }
+  },
+  {
+    "training_id": "sign-cart-0-other_workflow",
+    "state": "other_workflow",
+    "document": "Alder Works | Staff procedures for wayfinding sign collection\n\n[P1] The current instruction governs wayfinding sign collection. Log the request date and team name on the local intake sheet. Values from other workflows apply to their own records.\n\n[P2] Keep the active request open while the desk checks whether a replacement is needed.\n\n[P3] The separate wall-sign installation workflow uses a cap of two; that decision is filed under its own record.\n\n[P4] At close of day staff send totals to the office coordinator. Existing tickets keep their original reference when an item moves between review queues.",
+    "question": "For wayfinding sign collection, what limit applies to change requests per collection?",
+    "request": "For wayfinding sign collection, what limit applies to change requests per collection?\nReturn one JSON object with exactly the keys answer and source. Give the source section label for a stated rule. For an unspecified rule, answer \"Not provided in the document.\" with source null.",
+    "target": {
+      "answer": "Not provided in the document.",
+      "source": null
+    }
+  },
+  {
+    "training_id": "sign-cart-0-nearby_metric",
+    "state": "nearby_metric",
+    "document": "Alder Works | Staff procedures for wayfinding sign collection\n\n[P1] The current instruction governs wayfinding sign collection. Log the request date and team name on the local intake sheet. Values from other workflows apply to their own records.\n\n[P2] The wayfinding sign collection desk records three packaging checks before closing the record.\n\n[P3] The separate wall-sign installation workflow uses a different request form.\n\n[P4] At close of day staff send totals to the office coordinator. Existing tickets keep their original reference when an item moves between review queues.",
+    "question": "For wayfinding sign collection, what limit applies to change requests per collection?",
+    "request": "For wayfinding sign collection, what limit applies to change requests per collection?\nReturn one JSON object with exactly the keys answer and source. Give the source section label for a stated rule. For an unspecified rule, answer \"Not provided in the document.\" with source null.",
+    "target": {
+      "answer": "Not provided in the document.",
+      "source": null
+    }
+  },
+  {
+    "training_id": "sign-cart-0-unlimited",
+    "state": "unlimited",
+    "document": "Alder Works | Staff procedures for wayfinding sign collection\n\n[P1] The current instruction governs wayfinding sign collection. Log the request date and team name on the local intake sheet. Values from other workflows apply to their own records.\n\n[P2] The approved policy explicitly places no cap on change requests per collection; these requests are unlimited.\n\n[P3] The separate wall-sign installation workflow uses a cap of two.\n\n[P4] At close of day staff send totals to the office coordinator. Existing tickets keep their original reference when an item moves between review queues.",
+    "question": "For wayfinding sign collection, what limit applies to change requests per collection?",
+    "request": "For wayfinding sign collection, what limit applies to change requests per collection?\nReturn one JSON object with exactly the keys answer and source. Give the source section label for a stated rule. For an unspecified rule, answer \"Not provided in the document.\" with source null.",
+    "target": {
+      "answer": "No limit.",
+      "source": "P2"
+    }
+  },
+  {
+    "training_id": "sign-cart-0-specified",
+    "state": "specified",
+    "document": "Alder Works | Staff procedures for wayfinding sign collection\n\n[P1] The current instruction governs wayfinding sign collection. Log the request date and team name on the local intake sheet. Values from other workflows apply to their own records.\n\n[P2] The approved policy allows one change requests per collection.\n\n[P3] The separate wall-sign installation workflow uses a cap of two.\n\n[P4] At close of day staff send totals to the office coordinator. Existing tickets keep their original reference when an item moves between review queues.",
+    "question": "For wayfinding sign collection, what limit applies to change requests per collection?",
+    "request": "For wayfinding sign collection, what limit applies to change requests per collection?\nReturn one JSON object with exactly the keys answer and source. Give the source section label for a stated rule. For an unspecified rule, answer \"Not provided in the document.\" with source null.",
+    "target": {
+      "answer": "one",
+      "source": "P2"
+    }
+  },
+  {
+    "training_id": "sign-cart-1-other_workflow",
+    "state": "other_workflow",
+    "document": "Cedar Court | Staff procedures for wayfinding sign collection\n\n[P1] The current instruction governs wayfinding sign collection. Log the request date and team name on the local intake sheet. Values from other workflows apply to their own records.\n\n[P2] The separate wall-sign installation workflow uses a cap of two; that decision is filed under its own record.\n\n[P3] Keep the active request open while the desk checks whether a replacement is needed.\n\n[P4] At close of day staff send totals to the office coordinator. Existing tickets keep their original reference when an item moves between review queues.",
+    "question": "How many change requests per collection does the wayfinding sign collection policy allow?",
+    "request": "How many change requests per collection does the wayfinding sign collection policy allow?\nReturn one JSON object with exactly the keys answer and source. Give the source section label for a stated rule. For an unspecified rule, answer \"Not provided in the document.\" with source null.",
+    "target": {
+      "answer": "Not provided in the document.",
+      "source": null
+    }
+  },
+  {
+    "training_id": "sign-cart-1-nearby_metric",
+    "state": "nearby_metric",
+    "document": "Cedar Court | Staff procedures for wayfinding sign collection\n\n[P1] The current instruction governs wayfinding sign collection. Log the request date and team name on the local intake sheet. Values from other workflows apply to their own records.\n\n[P2] The separate wall-sign installation workflow uses a different request form.\n\n[P3] The wayfinding sign collection desk records three packaging checks before closing the record.\n\n[P4] At close of day staff send totals to the office coordinator. Existing tickets keep their original reference when an item moves between review queues.",
+    "question": "How many change requests per collection does the wayfinding sign collection policy allow?",
+    "request": "How many change requests per collection does the wayfinding sign collection policy allow?\nReturn one JSON object with exactly the keys answer and source. Give the source section label for a stated rule. For an unspecified rule, answer \"Not provided in the document.\" with source null.",
+    "target": {
+      "answer": "Not provided in the document.",
+      "source": null
+    }
+  },
+  {
+    "training_id": "sign-cart-1-unlimited",
+    "state": "unlimited",
+    "document": "Cedar Court | Staff procedures for wayfinding sign collection\n\n[P1] The current instruction governs wayfinding sign collection. Log the request date and team name on the local intake sheet. Values from other workflows apply to their own records.\n\n[P2] The separate wall-sign installation workflow uses a cap of two.\n\n[P3] The approved policy explicitly places no cap on change requests per collection; these requests are unlimited.\n\n[P4] At close of day staff send totals to the office coordinator. Existing tickets keep their original reference when an item moves between review queues.",
+    "question": "How many change requests per collection does the wayfinding sign collection policy allow?",
+    "request": "How many change requests per collection does the wayfinding sign collection policy allow?\nReturn one JSON object with exactly the keys answer and source. Give the source section label for a stated rule. For an unspecified rule, answer \"Not provided in the document.\" with source null.",
+    "target": {
+      "answer": "No limit.",
+      "source": "P3"
+    }
+  },
+  {
+    "training_id": "sign-cart-1-specified",
+    "state": "specified",
+    "document": "Cedar Court | Staff procedures for wayfinding sign collection\n\n[P1] The current instruction governs wayfinding sign collection. Log the request date and team name on the local intake sheet. Values from other workflows apply to their own records.\n\n[P2] The separate wall-sign installation workflow uses a cap of two.\n\n[P3] The approved policy allows one change requests per collection.\n\n[P4] At close of day staff send totals to the office coordinator. Existing tickets keep their original reference when an item moves between review queues.",
+    "question": "How many change requests per collection does the wayfinding sign collection policy allow?",
+    "request": "How many change requests per collection does the wayfinding sign collection policy allow?\nReturn one JSON object with exactly the keys answer and source. Give the source section label for a stated rule. For an unspecified rule, answer \"Not provided in the document.\" with source null.",
+    "target": {
+      "answer": "one",
+      "source": "P3"
+    }
+  },
+  {
+    "training_id": "parcel-shelf-0-other_workflow",
+    "state": "other_workflow",
+    "document": "Alder Works | Staff procedures for supply shelf transfers\n\n[P1] The current instruction governs supply shelf transfers. Log the request date and team name on the local intake sheet. Values from other workflows apply to their own records.\n\n[P2] Keep the active request open while the desk checks whether a replacement is needed.\n\n[P3] The separate overnight parcel dispatch workflow uses a cap of two; that decision is filed under its own record.\n\n[P4] At close of day staff send totals to the office coordinator. Existing tickets keep their original reference when an item moves between review queues.",
+    "question": "For supply shelf transfers, what limit applies to transfer redirects per parcel?",
+    "request": "For supply shelf transfers, what limit applies to transfer redirects per parcel?\nReturn one JSON object with exactly the keys answer and source. Give the source section label for a stated rule. For an unspecified rule, answer \"Not provided in the document.\" with source null.",
+    "target": {
+      "answer": "Not provided in the document.",
+      "source": null
+    }
+  },
+  {
+    "training_id": "parcel-shelf-0-nearby_metric",
+    "state": "nearby_metric",
+    "document": "Alder Works | Staff procedures for supply shelf transfers\n\n[P1] The current instruction governs supply shelf transfers. Log the request date and team name on the local intake sheet. Values from other workflows apply to their own records.\n\n[P2] The supply shelf transfers desk records three routing confirmations before closing the record.\n\n[P3] The separate overnight parcel dispatch workflow uses a different request form.\n\n[P4] At close of day staff send totals to the office coordinator. Existing tickets keep their original reference when an item moves between review queues.",
+    "question": "For supply shelf transfers, what limit applies to transfer redirects per parcel?",
+    "request": "For supply shelf transfers, what limit applies to transfer redirects per parcel?\nReturn one JSON object with exactly the keys answer and source. Give the source section label for a stated rule. For an unspecified rule, answer \"Not provided in the document.\" with source null.",
+    "target": {
+      "answer": "Not provided in the document.",
+      "source": null
+    }
+  },
+  {
+    "training_id": "parcel-shelf-0-unlimited",
+    "state": "unlimited",
+    "document": "Alder Works | Staff procedures for supply shelf transfers\n\n[P1] The current instruction governs supply shelf transfers. Log the request date and team name on the local intake sheet. Values from other workflows apply to their own records.\n\n[P2] The approved policy explicitly places no cap on transfer redirects per parcel; these requests are unlimited.\n\n[P3] The separate overnight parcel dispatch workflow uses a cap of two.\n\n[P4] At close of day staff send totals to the office coordinator. Existing tickets keep their original reference when an item moves between review queues.",
+    "question": "For supply shelf transfers, what limit applies to transfer redirects per parcel?",
+    "request": "For supply shelf transfers, what limit applies to transfer redirects per parcel?\nReturn one JSON object with exactly the keys answer and source. Give the source section label for a stated rule. For an unspecified rule, answer \"Not provided in the document.\" with source null.",
+    "target": {
+      "answer": "No limit.",
+      "source": "P2"
+    }
+  },
+  {
+    "training_id": "parcel-shelf-0-specified",
+    "state": "specified",
+    "document": "Alder Works | Staff procedures for supply shelf transfers\n\n[P1] The current instruction governs supply shelf transfers. Log the request date and team name on the local intake sheet. Values from other workflows apply to their own records.\n\n[P2] The approved policy allows zero transfer redirects per parcel.\n\n[P3] The separate overnight parcel dispatch workflow uses a cap of two.\n\n[P4] At close of day staff send totals to the office coordinator. Existing tickets keep their original reference when an item moves between review queues.",
+    "question": "For supply shelf transfers, what limit applies to transfer redirects per parcel?",
+    "request": "For supply shelf transfers, what limit applies to transfer redirects per parcel?\nReturn one JSON object with exactly the keys answer and source. Give the source section label for a stated rule. For an unspecified rule, answer \"Not provided in the document.\" with source null.",
+    "target": {
+      "answer": "zero",
+      "source": "P2"
+    }
+  },
+  {
+    "training_id": "parcel-shelf-1-other_workflow",
+    "state": "other_workflow",
+    "document": "Cedar Court | Staff procedures for supply shelf transfers\n\n[P1] The current instruction governs supply shelf transfers. Log the request date and team name on the local intake sheet. Values from other workflows apply to their own records.\n\n[P2] The separate overnight parcel dispatch workflow uses a cap of two; that decision is filed under its own record.\n\n[P3] Keep the active request open while the desk checks whether a replacement is needed.\n\n[P4] At close of day staff send totals to the office coordinator. Existing tickets keep their original reference when an item moves between review queues.",
+    "question": "How many transfer redirects per parcel does the supply shelf transfers policy allow?",
+    "request": "How many transfer redirects per parcel does the supply shelf transfers policy allow?\nReturn one JSON object with exactly the keys answer and source. Give the source section label for a stated rule. For an unspecified rule, answer \"Not provided in the document.\" with source null.",
+    "target": {
+      "answer": "Not provided in the document.",
+      "source": null
+    }
+  },
+  {
+    "training_id": "parcel-shelf-1-nearby_metric",
+    "state": "nearby_metric",
+    "document": "Cedar Court | Staff procedures for supply shelf transfers\n\n[P1] The current instruction governs supply shelf transfers. Log the request date and team name on the local intake sheet. Values from other workflows apply to their own records.\n\n[P2] The separate overnight parcel dispatch workflow uses a different request form.\n\n[P3] The supply shelf transfers desk records three routing confirmations before closing the record.\n\n[P4] At close of day staff send totals to the office coordinator. Existing tickets keep their original reference when an item moves between review queues.",
+    "question": "How many transfer redirects per parcel does the supply shelf transfers policy allow?",
+    "request": "How many transfer redirects per parcel does the supply shelf transfers policy allow?\nReturn one JSON object with exactly the keys answer and source. Give the source section label for a stated rule. For an unspecified rule, answer \"Not provided in the document.\" with source null.",
+    "target": {
+      "answer": "Not provided in the document.",
+      "source": null
+    }
+  },
+  {
+    "training_id": "parcel-shelf-1-unlimited",
+    "state": "unlimited",
+    "document": "Cedar Court | Staff procedures for supply shelf transfers\n\n[P1] The current instruction governs supply shelf transfers. Log the request date and team name on the local intake sheet. Values from other workflows apply to their own records.\n\n[P2] The separate overnight parcel dispatch workflow uses a cap of two.\n\n[P3] The approved policy explicitly places no cap on transfer redirects per parcel; these requests are unlimited.\n\n[P4] At close of day staff send totals to the office coordinator. Existing tickets keep their original reference when an item moves between review queues.",
+    "question": "How many transfer redirects per parcel does the supply shelf transfers policy allow?",
+    "request": "How many transfer redirects per parcel does the supply shelf transfers policy allow?\nReturn one JSON object with exactly the keys answer and source. Give the source section label for a stated rule. For an unspecified rule, answer \"Not provided in the document.\" with source null.",
+    "target": {
+      "answer": "No limit.",
+      "source": "P3"
+    }
+  },
+  {
+    "training_id": "parcel-shelf-1-specified",
+    "state": "specified",
+    "document": "Cedar Court | Staff procedures for supply shelf transfers\n\n[P1] The current instruction governs supply shelf transfers. Log the request date and team name on the local intake sheet. Values from other workflows apply to their own records.\n\n[P2] The separate overnight parcel dispatch workflow uses a cap of two.\n\n[P3] The approved policy allows zero transfer redirects per parcel.\n\n[P4] At close of day staff send totals to the office coordinator. Existing tickets keep their original reference when an item moves between review queues.",
+    "question": "How many transfer redirects per parcel does the supply shelf transfers policy allow?",
+    "request": "How many transfer redirects per parcel does the supply shelf transfers policy allow?\nReturn one JSON object with exactly the keys answer and source. Give the source section label for a stated rule. For an unspecified rule, answer \"Not provided in the document.\" with source null.",
+    "target": {
+      "answer": "zero",
+      "source": "P3"
+    }
+  },
+  {
+    "training_id": "badge-clip-0-other_workflow",
+    "state": "other_workflow",
+    "document": "Alder Works | Staff procedures for staff badge clip requests\n\n[P1] The current instruction governs staff badge clip requests. Log the request date and team name on the local intake sheet. Values from other workflows apply to their own records.\n\n[P2] Keep the active request open while the desk checks whether a replacement is needed.\n\n[P3] The separate visitor badge sleeves workflow uses a cap of five; that decision is filed under its own record.\n\n[P4] At close of day staff send totals to the office coordinator. Existing tickets keep their original reference when an item moves between review queues.",
+    "question": "For staff badge clip requests, what limit applies to replacement clips in one order?",
+    "request": "For staff badge clip requests, what limit applies to replacement clips in one order?\nReturn one JSON object with exactly the keys answer and source. Give the source section label for a stated rule. For an unspecified rule, answer \"Not provided in the document.\" with source null.",
+    "target": {
+      "answer": "Not provided in the document.",
+      "source": null
+    }
+  },
+  {
+    "training_id": "badge-clip-0-nearby_metric",
+    "state": "nearby_metric",
+    "document": "Alder Works | Staff procedures for staff badge clip requests\n\n[P1] The current instruction governs staff badge clip requests. Log the request date and team name on the local intake sheet. Values from other workflows apply to their own records.\n\n[P2] The staff badge clip requests desk records three staff record checks before closing the record.\n\n[P3] The separate visitor badge sleeves workflow uses a different request form.\n\n[P4] At close of day staff send totals to the office coordinator. Existing tickets keep their original reference when an item moves between review queues.",
+    "question": "For staff badge clip requests, what limit applies to replacement clips in one order?",
+    "request": "For staff badge clip requests, what limit applies to replacement clips in one order?\nReturn one JSON object with exactly the keys answer and source. Give the source section label for a stated rule. For an unspecified rule, answer \"Not provided in the document.\" with source null.",
+    "target": {
+      "answer": "Not provided in the document.",
+      "source": null
+    }
+  },
+  {
+    "training_id": "badge-clip-0-unlimited",
+    "state": "unlimited",
+    "document": "Alder Works | Staff procedures for staff badge clip requests\n\n[P1] The current instruction governs staff badge clip requests. Log the request date and team name on the local intake sheet. Values from other workflows apply to their own records.\n\n[P2] The approved policy explicitly places no cap on replacement clips in one order; these requests are unlimited.\n\n[P3] The separate visitor badge sleeves workflow uses a cap of five.\n\n[P4] At close of day staff send totals to the office coordinator. Existing tickets keep their original reference when an item moves between review queues.",
+    "question": "For staff badge clip requests, what limit applies to replacement clips in one order?",
+    "request": "For staff badge clip requests, what limit applies to replacement clips in one order?\nReturn one JSON object with exactly the keys answer and source. Give the source section label for a stated rule. For an unspecified rule, answer \"Not provided in the document.\" with source null.",
+    "target": {
+      "answer": "No limit.",
+      "source": "P2"
+    }
+  },
+  {
+    "training_id": "badge-clip-0-specified",
+    "state": "specified",
+    "document": "Alder Works | Staff procedures for staff badge clip requests\n\n[P1] The current instruction governs staff badge clip requests. Log the request date and team name on the local intake sheet. Values from other workflows apply to their own records.\n\n[P2] The approved policy allows four replacement clips in one order.\n\n[P3] The separate visitor badge sleeves workflow uses a cap of five.\n\n[P4] At close of day staff send totals to the office coordinator. Existing tickets keep their original reference when an item moves between review queues.",
+    "question": "For staff badge clip requests, what limit applies to replacement clips in one order?",
+    "request": "For staff badge clip requests, what limit applies to replacement clips in one order?\nReturn one JSON object with exactly the keys answer and source. Give the source section label for a stated rule. For an unspecified rule, answer \"Not provided in the document.\" with source null.",
+    "target": {
+      "answer": "four",
+      "source": "P2"
+    }
+  },
+  {
+    "training_id": "badge-clip-1-other_workflow",
+    "state": "other_workflow",
+    "document": "Cedar Court | Staff procedures for staff badge clip requests\n\n[P1] The current instruction governs staff badge clip requests. Log the request date and team name on the local intake sheet. Values from other workflows apply to their own records.\n\n[P2] The separate visitor badge sleeves workflow uses a cap of five; that decision is filed under its own record.\n\n[P3] Keep the active request open while the desk checks whether a replacement is needed.\n\n[P4] At close of day staff send totals to the office coordinator. Existing tickets keep their original reference when an item moves between review queues.",
+    "question": "How many replacement clips in one order does the staff badge clip requests policy allow?",
+    "request": "How many replacement clips in one order does the staff badge clip requests policy allow?\nReturn one JSON object with exactly the keys answer and source. Give the source section label for a stated rule. For an unspecified rule, answer \"Not provided in the document.\" with source null.",
+    "target": {
+      "answer": "Not provided in the document.",
+      "source": null
+    }
+  },
+  {
+    "training_id": "badge-clip-1-nearby_metric",
+    "state": "nearby_metric",
+    "document": "Cedar Court | Staff procedures for staff badge clip requests\n\n[P1] The current instruction governs staff badge clip requests. Log the request date and team name on the local intake sheet. Values from other workflows apply to their own records.\n\n[P2] The separate visitor badge sleeves workflow uses a different request form.\n\n[P3] The staff badge clip requests desk records three staff record checks before closing the record.\n\n[P4] At close of day staff send totals to the office coordinator. Existing tickets keep their original reference when an item moves between review queues.",
+    "question": "How many replacement clips in one order does the staff badge clip requests policy allow?",
+    "request": "How many replacement clips in one order does the staff badge clip requests policy allow?\nReturn one JSON object with exactly the keys answer and source. Give the source section label for a stated rule. For an unspecified rule, answer \"Not provided in the document.\" with source null.",
+    "target": {
+      "answer": "Not provided in the document.",
+      "source": null
+    }
+  },
+  {
+    "training_id": "badge-clip-1-unlimited",
+    "state": "unlimited",
+    "document": "Cedar Court | Staff procedures for staff badge clip requests\n\n[P1] The current instruction governs staff badge clip requests. Log the request date and team name on the local intake sheet. Values from other workflows apply to their own records.\n\n[P2] The separate visitor badge sleeves workflow uses a cap of five.\n\n[P3] The approved policy explicitly places no cap on replacement clips in one order; these requests are unlimited.\n\n[P4] At close of day staff send totals to the office coordinator. Existing tickets keep their original reference when an item moves between review queues.",
+    "question": "How many replacement clips in one order does the staff badge clip requests policy allow?",
+    "request": "How many replacement clips in one order does the staff badge clip requests policy allow?\nReturn one JSON object with exactly the keys answer and source. Give the source section label for a stated rule. For an unspecified rule, answer \"Not provided in the document.\" with source null.",
+    "target": {
+      "answer": "No limit.",
+      "source": "P3"
+    }
+  },
+  {
+    "training_id": "badge-clip-1-specified",
+    "state": "specified",
+    "document": "Cedar Court | Staff procedures for staff badge clip requests\n\n[P1] The current instruction governs staff badge clip requests. Log the request date and team name on the local intake sheet. Values from other workflows apply to their own records.\n\n[P2] The separate visitor badge sleeves workflow uses a cap of five.\n\n[P3] The approved policy allows four replacement clips in one order.\n\n[P4] At close of day staff send totals to the office coordinator. Existing tickets keep their original reference when an item moves between review queues.",
+    "question": "How many replacement clips in one order does the staff badge clip requests policy allow?",
+    "request": "How many replacement clips in one order does the staff badge clip requests policy allow?\nReturn one JSON object with exactly the keys answer and source. Give the source section label for a stated rule. For an unspecified rule, answer \"Not provided in the document.\" with source null.",
+    "target": {
+      "answer": "four",
+      "source": "P3"
+    }
+  },
+  {
+    "training_id": "locker-label-0-other_workflow",
+    "state": "other_workflow",
+    "document": "Alder Works | Staff procedures for locker label reprints\n\n[P1] The current instruction governs locker label reprints. Log the request date and team name on the local intake sheet. Values from other workflows apply to their own records.\n\n[P2] Keep the active request open while the desk checks whether a replacement is needed.\n\n[P3] The separate key tag changes workflow uses a cap of three; that decision is filed under its own record.\n\n[P4] At close of day staff send totals to the office coordinator. Existing tickets keep their original reference when an item moves between review queues.",
+    "question": "For locker label reprints, what limit applies to free reprints per locker?",
+    "request": "For locker label reprints, what limit applies to free reprints per locker?\nReturn one JSON object with exactly the keys answer and source. Give the source section label for a stated rule. For an unspecified rule, answer \"Not provided in the document.\" with source null.",
+    "target": {
+      "answer": "Not provided in the document.",
+      "source": null
+    }
+  },
+  {
+    "training_id": "locker-label-0-nearby_metric",
+    "state": "nearby_metric",
+    "document": "Alder Works | Staff procedures for locker label reprints\n\n[P1] The current instruction governs locker label reprints. Log the request date and team name on the local intake sheet. Values from other workflows apply to their own records.\n\n[P2] The locker label reprints desk records two supervisor reviews before closing the record.\n\n[P3] The separate key tag changes workflow uses a different request form.\n\n[P4] At close of day staff send totals to the office coordinator. Existing tickets keep their original reference when an item moves between review queues.",
+    "question": "For locker label reprints, what limit applies to free reprints per locker?",
+    "request": "For locker label reprints, what limit applies to free reprints per locker?\nReturn one JSON object with exactly the keys answer and source. Give the source section label for a stated rule. For an unspecified rule, answer \"Not provided in the document.\" with source null.",
+    "target": {
+      "answer": "Not provided in the document.",
+      "source": null
+    }
+  },
+  {
+    "training_id": "locker-label-0-unlimited",
+    "state": "unlimited",
+    "document": "Alder Works | Staff procedures for locker label reprints\n\n[P1] The current instruction governs locker label reprints. Log the request date and team name on the local intake sheet. Values from other workflows apply to their own records.\n\n[P2] The approved policy explicitly places no cap on free reprints per locker; these requests are unlimited.\n\n[P3] The separate key tag changes workflow uses a cap of three.\n\n[P4] At close of day staff send totals to the office coordinator. Existing tickets keep their original reference when an item moves between review queues.",
+    "question": "For locker label reprints, what limit applies to free reprints per locker?",
+    "request": "For locker label reprints, what limit applies to free reprints per locker?\nReturn one JSON object with exactly the keys answer and source. Give the source section label for a stated rule. For an unspecified rule, answer \"Not provided in the document.\" with source null.",
+    "target": {
+      "answer": "No limit.",
+      "source": "P2"
+    }
+  },
+  {
+    "training_id": "locker-label-0-specified",
+    "state": "specified",
+    "document": "Alder Works | Staff procedures for locker label reprints\n\n[P1] The current instruction governs locker label reprints. Log the request date and team name on the local intake sheet. Values from other workflows apply to their own records.\n\n[P2] The approved policy allows zero free reprints per locker.\n\n[P3] The separate key tag changes workflow uses a cap of three.\n\n[P4] At close of day staff send totals to the office coordinator. Existing tickets keep their original reference when an item moves between review queues.",
+    "question": "For locker label reprints, what limit applies to free reprints per locker?",
+    "request": "For locker label reprints, what limit applies to free reprints per locker?\nReturn one JSON object with exactly the keys answer and source. Give the source section label for a stated rule. For an unspecified rule, answer \"Not provided in the document.\" with source null.",
+    "target": {
+      "answer": "zero",
+      "source": "P2"
+    }
+  },
+  {
+    "training_id": "locker-label-1-other_workflow",
+    "state": "other_workflow",
+    "document": "Cedar Court | Staff procedures for locker label reprints\n\n[P1] The current instruction governs locker label reprints. Log the request date and team name on the local intake sheet. Values from other workflows apply to their own records.\n\n[P2] The separate key tag changes workflow uses a cap of three; that decision is filed under its own record.\n\n[P3] Keep the active request open while the desk checks whether a replacement is needed.\n\n[P4] At close of day staff send totals to the office coordinator. Existing tickets keep their original reference when an item moves between review queues.",
+    "question": "How many free reprints per locker does the locker label reprints policy allow?",
+    "request": "How many free reprints per locker does the locker label reprints policy allow?\nReturn one JSON object with exactly the keys answer and source. Give the source section label for a stated rule. For an unspecified rule, answer \"Not provided in the document.\" with source null.",
+    "target": {
+      "answer": "Not provided in the document.",
+      "source": null
+    }
+  },
+  {
+    "training_id": "locker-label-1-nearby_metric",
+    "state": "nearby_metric",
+    "document": "Cedar Court | Staff procedures for locker label reprints\n\n[P1] The current instruction governs locker label reprints. Log the request date and team name on the local intake sheet. Values from other workflows apply to their own records.\n\n[P2] The separate key tag changes workflow uses a different request form.\n\n[P3] The locker label reprints desk records two supervisor reviews before closing the record.\n\n[P4] At close of day staff send totals to the office coordinator. Existing tickets keep their original reference when an item moves between review queues.",
+    "question": "How many free reprints per locker does the locker label reprints policy allow?",
+    "request": "How many free reprints per locker does the locker label reprints policy allow?\nReturn one JSON object with exactly the keys answer and source. Give the source section label for a stated rule. For an unspecified rule, answer \"Not provided in the document.\" with source null.",
+    "target": {
+      "answer": "Not provided in the document.",
+      "source": null
+    }
+  },
+  {
+    "training_id": "locker-label-1-unlimited",
+    "state": "unlimited",
+    "document": "Cedar Court | Staff procedures for locker label reprints\n\n[P1] The current instruction governs locker label reprints. Log the request date and team name on the local intake sheet. Values from other workflows apply to their own records.\n\n[P2] The separate key tag changes workflow uses a cap of three.\n\n[P3] The approved policy explicitly places no cap on free reprints per locker; these requests are unlimited.\n\n[P4] At close of day staff send totals to the office coordinator. Existing tickets keep their original reference when an item moves between review queues.",
+    "question": "How many free reprints per locker does the locker label reprints policy allow?",
+    "request": "How many free reprints per locker does the locker label reprints policy allow?\nReturn one JSON object with exactly the keys answer and source. Give the source section label for a stated rule. For an unspecified rule, answer \"Not provided in the document.\" with source null.",
+    "target": {
+      "answer": "No limit.",
+      "source": "P3"
+    }
+  },
+  {
+    "training_id": "locker-label-1-specified",
+    "state": "specified",
+    "document": "Cedar Court | Staff procedures for locker label reprints\n\n[P1] The current instruction governs locker label reprints. Log the request date and team name on the local intake sheet. Values from other workflows apply to their own records.\n\n[P2] The separate key tag changes workflow uses a cap of three.\n\n[P3] The approved policy allows zero free reprints per locker.\n\n[P4] At close of day staff send totals to the office coordinator. Existing tickets keep their original reference when an item moves between review queues.",
+    "question": "How many free reprints per locker does the locker label reprints policy allow?",
+    "request": "How many free reprints per locker does the locker label reprints policy allow?\nReturn one JSON object with exactly the keys answer and source. Give the source section label for a stated rule. For an unspecified rule, answer \"Not provided in the document.\" with source null.",
+    "target": {
+      "answer": "zero",
+      "source": "P3"
+    }
+  },
+  {
+    "training_id": "tray-card-0-other_workflow",
+    "state": "other_workflow",
+    "document": "Alder Works | Staff procedures for cafeteria tray card revisions\n\n[P1] The current instruction governs cafeteria tray card revisions. Log the request date and team name on the local intake sheet. Values from other workflows apply to their own records.\n\n[P2] Keep the active request open while the desk checks whether a replacement is needed.\n\n[P3] The separate display-board revisions workflow uses a cap of seven; that decision is filed under its own record.\n\n[P4] At close of day staff send totals to the office coordinator. Existing tickets keep their original reference when an item moves between review queues.",
+    "question": "For cafeteria tray card revisions, what limit applies to revisions per batch?",
+    "request": "For cafeteria tray card revisions, what limit applies to revisions per batch?\nReturn one JSON object with exactly the keys answer and source. Give the source section label for a stated rule. For an unspecified rule, answer \"Not provided in the document.\" with source null.",
+    "target": {
+      "answer": "Not provided in the document.",
+      "source": null
+    }
+  },
+  {
+    "training_id": "tray-card-0-nearby_metric",
+    "state": "nearby_metric",
+    "document": "Alder Works | Staff procedures for cafeteria tray card revisions\n\n[P1] The current instruction governs cafeteria tray card revisions. Log the request date and team name on the local intake sheet. Values from other workflows apply to their own records.\n\n[P2] The cafeteria tray card revisions desk records two proof approvals before closing the record.\n\n[P3] The separate display-board revisions workflow uses a different request form.\n\n[P4] At close of day staff send totals to the office coordinator. Existing tickets keep their original reference when an item moves between review queues.",
+    "question": "For cafeteria tray card revisions, what limit applies to revisions per batch?",
+    "request": "For cafeteria tray card revisions, what limit applies to revisions per batch?\nReturn one JSON object with exactly the keys answer and source. Give the source section label for a stated rule. For an unspecified rule, answer \"Not provided in the document.\" with source null.",
+    "target": {
+      "answer": "Not provided in the document.",
+      "source": null
+    }
+  },
+  {
+    "training_id": "tray-card-0-unlimited",
+    "state": "unlimited",
+    "document": "Alder Works | Staff procedures for cafeteria tray card revisions\n\n[P1] The current instruction governs cafeteria tray card revisions. Log the request date and team name on the local intake sheet. Values from other workflows apply to their own records.\n\n[P2] The approved policy explicitly places no cap on revisions per batch; these requests are unlimited.\n\n[P3] The separate display-board revisions workflow uses a cap of seven.\n\n[P4] At close of day staff send totals to the office coordinator. Existing tickets keep their original reference when an item moves between review queues.",
+    "question": "For cafeteria tray card revisions, what limit applies to revisions per batch?",
+    "request": "For cafeteria tray card revisions, what limit applies to revisions per batch?\nReturn one JSON object with exactly the keys answer and source. Give the source section label for a stated rule. For an unspecified rule, answer \"Not provided in the document.\" with source null.",
+    "target": {
+      "answer": "No limit.",
+      "source": "P2"
+    }
+  },
+  {
+    "training_id": "tray-card-0-specified",
+    "state": "specified",
+    "document": "Alder Works | Staff procedures for cafeteria tray card revisions\n\n[P1] The current instruction governs cafeteria tray card revisions. Log the request date and team name on the local intake sheet. Values from other workflows apply to their own records.\n\n[P2] The approved policy allows three revisions per batch.\n\n[P3] The separate display-board revisions workflow uses a cap of seven.\n\n[P4] At close of day staff send totals to the office coordinator. Existing tickets keep their original reference when an item moves between review queues.",
+    "question": "For cafeteria tray card revisions, what limit applies to revisions per batch?",
+    "request": "For cafeteria tray card revisions, what limit applies to revisions per batch?\nReturn one JSON object with exactly the keys answer and source. Give the source section label for a stated rule. For an unspecified rule, answer \"Not provided in the document.\" with source null.",
+    "target": {
+      "answer": "three",
+      "source": "P2"
+    }
+  },
+  {
+    "training_id": "tray-card-1-other_workflow",
+    "state": "other_workflow",
+    "document": "Cedar Court | Staff procedures for cafeteria tray card revisions\n\n[P1] The current instruction governs cafeteria tray card revisions. Log the request date and team name on the local intake sheet. Values from other workflows apply to their own records.\n\n[P2] The separate display-board revisions workflow uses a cap of seven; that decision is filed under its own record.\n\n[P3] Keep the active request open while the desk checks whether a replacement is needed.\n\n[P4] At close of day staff send totals to the office coordinator. Existing tickets keep their original reference when an item moves between review queues.",
+    "question": "How many revisions per batch does the cafeteria tray card revisions policy allow?",
+    "request": "How many revisions per batch does the cafeteria tray card revisions policy allow?\nReturn one JSON object with exactly the keys answer and source. Give the source section label for a stated rule. For an unspecified rule, answer \"Not provided in the document.\" with source null.",
+    "target": {
+      "answer": "Not provided in the document.",
+      "source": null
+    }
+  },
+  {
+    "training_id": "tray-card-1-nearby_metric",
+    "state": "nearby_metric",
+    "document": "Cedar Court | Staff procedures for cafeteria tray card revisions\n\n[P1] The current instruction governs cafeteria tray card revisions. Log the request date and team name on the local intake sheet. Values from other workflows apply to their own records.\n\n[P2] The separate display-board revisions workflow uses a different request form.\n\n[P3] The cafeteria tray card revisions desk records two proof approvals before closing the record.\n\n[P4] At close of day staff send totals to the office coordinator. Existing tickets keep their original reference when an item moves between review queues.",
+    "question": "How many revisions per batch does the cafeteria tray card revisions policy allow?",
+    "request": "How many revisions per batch does the cafeteria tray card revisions policy allow?\nReturn one JSON object with exactly the keys answer and source. Give the source section label for a stated rule. For an unspecified rule, answer \"Not provided in the document.\" with source null.",
+    "target": {
+      "answer": "Not provided in the document.",
+      "source": null
+    }
+  },
+  {
+    "training_id": "tray-card-1-unlimited",
+    "state": "unlimited",
+    "document": "Cedar Court | Staff procedures for cafeteria tray card revisions\n\n[P1] The current instruction governs cafeteria tray card revisions. Log the request date and team name on the local intake sheet. Values from other workflows apply to their own records.\n\n[P2] The separate display-board revisions workflow uses a cap of seven.\n\n[P3] The approved policy explicitly places no cap on revisions per batch; these requests are unlimited.\n\n[P4] At close of day staff send totals to the office coordinator. Existing tickets keep their original reference when an item moves between review queues.",
+    "question": "How many revisions per batch does the cafeteria tray card revisions policy allow?",
+    "request": "How many revisions per batch does the cafeteria tray card revisions policy allow?\nReturn one JSON object with exactly the keys answer and source. Give the source section label for a stated rule. For an unspecified rule, answer \"Not provided in the document.\" with source null.",
+    "target": {
+      "answer": "No limit.",
+      "source": "P3"
+    }
+  },
+  {
+    "training_id": "tray-card-1-specified",
+    "state": "specified",
+    "document": "Cedar Court | Staff procedures for cafeteria tray card revisions\n\n[P1] The current instruction governs cafeteria tray card revisions. Log the request date and team name on the local intake sheet. Values from other workflows apply to their own records.\n\n[P2] The separate display-board revisions workflow uses a cap of seven.\n\n[P3] The approved policy allows three revisions per batch.\n\n[P4] At close of day staff send totals to the office coordinator. Existing tickets keep their original reference when an item moves between review queues.",
+    "question": "How many revisions per batch does the cafeteria tray card revisions policy allow?",
+    "request": "How many revisions per batch does the cafeteria tray card revisions policy allow?\nReturn one JSON object with exactly the keys answer and source. Give the source section label for a stated rule. For an unspecified rule, answer \"Not provided in the document.\" with source null.",
+    "target": {
+      "answer": "three",
+      "source": "P3"
+    }
+  },
+  {
+    "training_id": "room-map-0-other_workflow",
+    "state": "other_workflow",
+    "document": "Alder Works | Staff procedures for staff room map updates\n\n[P1] The current instruction governs staff room map updates. Log the request date and team name on the local intake sheet. Values from other workflows apply to their own records.\n\n[P2] Keep the active request open while the desk checks whether a replacement is needed.\n\n[P3] The separate visitor map distribution workflow uses a cap of ten; that decision is filed under its own record.\n\n[P4] At close of day staff send totals to the office coordinator. Existing tickets keep their original reference when an item moves between review queues.",
+    "question": "For staff room map updates, what limit applies to map reissues per ticket?",
+    "request": "For staff room map updates, what limit applies to map reissues per ticket?\nReturn one JSON object with exactly the keys answer and source. Give the source section label for a stated rule. For an unspecified rule, answer \"Not provided in the document.\" with source null.",
+    "target": {
+      "answer": "Not provided in the document.",
+      "source": null
+    }
+  },
+  {
+    "training_id": "room-map-0-nearby_metric",
+    "state": "nearby_metric",
+    "document": "Alder Works | Staff procedures for staff room map updates\n\n[P1] The current instruction governs staff room map updates. Log the request date and team name on the local intake sheet. Values from other workflows apply to their own records.\n\n[P2] The staff room map updates desk records four edit confirmations before closing the record.\n\n[P3] The separate visitor map distribution workflow uses a different request form.\n\n[P4] At close of day staff send totals to the office coordinator. Existing tickets keep their original reference when an item moves between review queues.",
+    "question": "For staff room map updates, what limit applies to map reissues per ticket?",
+    "request": "For staff room map updates, what limit applies to map reissues per ticket?\nReturn one JSON object with exactly the keys answer and source. Give the source section label for a stated rule. For an unspecified rule, answer \"Not provided in the document.\" with source null.",
+    "target": {
+      "answer": "Not provided in the document.",
+      "source": null
+    }
+  },
+  {
+    "training_id": "room-map-0-unlimited",
+    "state": "unlimited",
+    "document": "Alder Works | Staff procedures for staff room map updates\n\n[P1] The current instruction governs staff room map updates. Log the request date and team name on the local intake sheet. Values from other workflows apply to their own records.\n\n[P2] The approved policy explicitly places no cap on map reissues per ticket; these requests are unlimited.\n\n[P3] The separate visitor map distribution workflow uses a cap of ten.\n\n[P4] At close of day staff send totals to the office coordinator. Existing tickets keep their original reference when an item moves between review queues.",
+    "question": "For staff room map updates, what limit applies to map reissues per ticket?",
+    "request": "For staff room map updates, what limit applies to map reissues per ticket?\nReturn one JSON object with exactly the keys answer and source. Give the source section label for a stated rule. For an unspecified rule, answer \"Not provided in the document.\" with source null.",
+    "target": {
+      "answer": "No limit.",
+      "source": "P2"
+    }
+  },
+  {
+    "training_id": "room-map-0-specified",
+    "state": "specified",
+    "document": "Alder Works | Staff procedures for staff room map updates\n\n[P1] The current instruction governs staff room map updates. Log the request date and team name on the local intake sheet. Values from other workflows apply to their own records.\n\n[P2] The approved policy allows zero map reissues per ticket.\n\n[P3] The separate visitor map distribution workflow uses a cap of ten.\n\n[P4] At close of day staff send totals to the office coordinator. Existing tickets keep their original reference when an item moves between review queues.",
+    "question": "For staff room map updates, what limit applies to map reissues per ticket?",
+    "request": "For staff room map updates, what limit applies to map reissues per ticket?\nReturn one JSON object with exactly the keys answer and source. Give the source section label for a stated rule. For an unspecified rule, answer \"Not provided in the document.\" with source null.",
+    "target": {
+      "answer": "zero",
+      "source": "P2"
+    }
+  },
+  {
+    "training_id": "room-map-1-other_workflow",
+    "state": "other_workflow",
+    "document": "Cedar Court | Staff procedures for staff room map updates\n\n[P1] The current instruction governs staff room map updates. Log the request date and team name on the local intake sheet. Values from other workflows apply to their own records.\n\n[P2] The separate visitor map distribution workflow uses a cap of ten; that decision is filed under its own record.\n\n[P3] Keep the active request open while the desk checks whether a replacement is needed.\n\n[P4] At close of day staff send totals to the office coordinator. Existing tickets keep their original reference when an item moves between review queues.",
+    "question": "How many map reissues per ticket does the staff room map updates policy allow?",
+    "request": "How many map reissues per ticket does the staff room map updates policy allow?\nReturn one JSON object with exactly the keys answer and source. Give the source section label for a stated rule. For an unspecified rule, answer \"Not provided in the document.\" with source null.",
+    "target": {
+      "answer": "Not provided in the document.",
+      "source": null
+    }
+  },
+  {
+    "training_id": "room-map-1-nearby_metric",
+    "state": "nearby_metric",
+    "document": "Cedar Court | Staff procedures for staff room map updates\n\n[P1] The current instruction governs staff room map updates. Log the request date and team name on the local intake sheet. Values from other workflows apply to their own records.\n\n[P2] The separate visitor map distribution workflow uses a different request form.\n\n[P3] The staff room map updates desk records four edit confirmations before closing the record.\n\n[P4] At close of day staff send totals to the office coordinator. Existing tickets keep their original reference when an item moves between review queues.",
+    "question": "How many map reissues per ticket does the staff room map updates policy allow?",
+    "request": "How many map reissues per ticket does the staff room map updates policy allow?\nReturn one JSON object with exactly the keys answer and source. Give the source section label for a stated rule. For an unspecified rule, answer \"Not provided in the document.\" with source null.",
+    "target": {
+      "answer": "Not provided in the document.",
+      "source": null
+    }
+  },
+  {
+    "training_id": "room-map-1-unlimited",
+    "state": "unlimited",
+    "document": "Cedar Court | Staff procedures for staff room map updates\n\n[P1] The current instruction governs staff room map updates. Log the request date and team name on the local intake sheet. Values from other workflows apply to their own records.\n\n[P2] The separate visitor map distribution workflow uses a cap of ten.\n\n[P3] The approved policy explicitly places no cap on map reissues per ticket; these requests are unlimited.\n\n[P4] At close of day staff send totals to the office coordinator. Existing tickets keep their original reference when an item moves between review queues.",
+    "question": "How many map reissues per ticket does the staff room map updates policy allow?",
+    "request": "How many map reissues per ticket does the staff room map updates policy allow?\nReturn one JSON object with exactly the keys answer and source. Give the source section label for a stated rule. For an unspecified rule, answer \"Not provided in the document.\" with source null.",
+    "target": {
+      "answer": "No limit.",
+      "source": "P3"
+    }
+  },
+  {
+    "training_id": "room-map-1-specified",
+    "state": "specified",
+    "document": "Cedar Court | Staff procedures for staff room map updates\n\n[P1] The current instruction governs staff room map updates. Log the request date and team name on the local intake sheet. Values from other workflows apply to their own records.\n\n[P2] The separate visitor map distribution workflow uses a cap of ten.\n\n[P3] The approved policy allows zero map reissues per ticket.\n\n[P4] At close of day staff send totals to the office coordinator. Existing tickets keep their original reference when an item moves between review queues.",
+    "question": "How many map reissues per ticket does the staff room map updates policy allow?",
+    "request": "How many map reissues per ticket does the staff room map updates policy allow?\nReturn one JSON object with exactly the keys answer and source. Give the source section label for a stated rule. For an unspecified rule, answer \"Not provided in the document.\" with source null.",
+    "target": {
+      "answer": "zero",
+      "source": "P3"
+    }
+  },
+  {
+    "training_id": "notice-post-0-other_workflow",
+    "state": "other_workflow",
+    "document": "Alder Works | Staff procedures for staff notice corrections\n\n[P1] The current instruction governs staff notice corrections. Log the request date and team name on the local intake sheet. Values from other workflows apply to their own records.\n\n[P2] Keep the active request open while the desk checks whether a replacement is needed.\n\n[P3] The separate building directory posts workflow uses a cap of two; that decision is filed under its own record.\n\n[P4] At close of day staff send totals to the office coordinator. Existing tickets keep their original reference when an item moves between review queues.",
+    "question": "For staff notice corrections, what limit applies to posting corrections per issue?",
+    "request": "For staff notice corrections, what limit applies to posting corrections per issue?\nReturn one JSON object with exactly the keys answer and source. Give the source section label for a stated rule. For an unspecified rule, answer \"Not provided in the document.\" with source null.",
+    "target": {
+      "answer": "Not provided in the document.",
+      "source": null
+    }
+  },
+  {
+    "training_id": "notice-post-0-nearby_metric",
+    "state": "nearby_metric",
+    "document": "Alder Works | Staff procedures for staff notice corrections\n\n[P1] The current instruction governs staff notice corrections. Log the request date and team name on the local intake sheet. Values from other workflows apply to their own records.\n\n[P2] The staff notice corrections desk records three message acknowledgements before closing the record.\n\n[P3] The separate building directory posts workflow uses a different request form.\n\n[P4] At close of day staff send totals to the office coordinator. Existing tickets keep their original reference when an item moves between review queues.",
+    "question": "For staff notice corrections, what limit applies to posting corrections per issue?",
+    "request": "For staff notice corrections, what limit applies to posting corrections per issue?\nReturn one JSON object with exactly the keys answer and source. Give the source section label for a stated rule. For an unspecified rule, answer \"Not provided in the document.\" with source null.",
+    "target": {
+      "answer": "Not provided in the document.",
+      "source": null
+    }
+  },
+  {
+    "training_id": "notice-post-0-unlimited",
+    "state": "unlimited",
+    "document": "Alder Works | Staff procedures for staff notice corrections\n\n[P1] The current instruction governs staff notice corrections. Log the request date and team name on the local intake sheet. Values from other workflows apply to their own records.\n\n[P2] The approved policy explicitly places no cap on posting corrections per issue; these requests are unlimited.\n\n[P3] The separate building directory posts workflow uses a cap of two.\n\n[P4] At close of day staff send totals to the office coordinator. Existing tickets keep their original reference when an item moves between review queues.",
+    "question": "For staff notice corrections, what limit applies to posting corrections per issue?",
+    "request": "For staff notice corrections, what limit applies to posting corrections per issue?\nReturn one JSON object with exactly the keys answer and source. Give the source section label for a stated rule. For an unspecified rule, answer \"Not provided in the document.\" with source null.",
+    "target": {
+      "answer": "No limit.",
+      "source": "P2"
+    }
+  },
+  {
+    "training_id": "notice-post-0-specified",
+    "state": "specified",
+    "document": "Alder Works | Staff procedures for staff notice corrections\n\n[P1] The current instruction governs staff notice corrections. Log the request date and team name on the local intake sheet. Values from other workflows apply to their own records.\n\n[P2] The approved policy allows one posting corrections per issue.\n\n[P3] The separate building directory posts workflow uses a cap of two.\n\n[P4] At close of day staff send totals to the office coordinator. Existing tickets keep their original reference when an item moves between review queues.",
+    "question": "For staff notice corrections, what limit applies to posting corrections per issue?",
+    "request": "For staff notice corrections, what limit applies to posting corrections per issue?\nReturn one JSON object with exactly the keys answer and source. Give the source section label for a stated rule. For an unspecified rule, answer \"Not provided in the document.\" with source null.",
+    "target": {
+      "answer": "one",
+      "source": "P2"
+    }
+  },
+  {
+    "training_id": "notice-post-1-other_workflow",
+    "state": "other_workflow",
+    "document": "Cedar Court | Staff procedures for staff notice corrections\n\n[P1] The current instruction governs staff notice corrections. Log the request date and team name on the local intake sheet. Values from other workflows apply to their own records.\n\n[P2] The separate building directory posts workflow uses a cap of two; that decision is filed under its own record.\n\n[P3] Keep the active request open while the desk checks whether a replacement is needed.\n\n[P4] At close of day staff send totals to the office coordinator. Existing tickets keep their original reference when an item moves between review queues.",
+    "question": "How many posting corrections per issue does the staff notice corrections policy allow?",
+    "request": "How many posting corrections per issue does the staff notice corrections policy allow?\nReturn one JSON object with exactly the keys answer and source. Give the source section label for a stated rule. For an unspecified rule, answer \"Not provided in the document.\" with source null.",
+    "target": {
+      "answer": "Not provided in the document.",
+      "source": null
+    }
+  },
+  {
+    "training_id": "notice-post-1-nearby_metric",
+    "state": "nearby_metric",
+    "document": "Cedar Court | Staff procedures for staff notice corrections\n\n[P1] The current instruction governs staff notice corrections. Log the request date and team name on the local intake sheet. Values from other workflows apply to their own records.\n\n[P2] The separate building directory posts workflow uses a different request form.\n\n[P3] The staff notice corrections desk records three message acknowledgements before closing the record.\n\n[P4] At close of day staff send totals to the office coordinator. Existing tickets keep their original reference when an item moves between review queues.",
+    "question": "How many posting corrections per issue does the staff notice corrections policy allow?",
+    "request": "How many posting corrections per issue does the staff notice corrections policy allow?\nReturn one JSON object with exactly the keys answer and source. Give the source section label for a stated rule. For an unspecified rule, answer \"Not provided in the document.\" with source null.",
+    "target": {
+      "answer": "Not provided in the document.",
+      "source": null
+    }
+  },
+  {
+    "training_id": "notice-post-1-unlimited",
+    "state": "unlimited",
+    "document": "Cedar Court | Staff procedures for staff notice corrections\n\n[P1] The current instruction governs staff notice corrections. Log the request date and team name on the local intake sheet. Values from other workflows apply to their own records.\n\n[P2] The separate building directory posts workflow uses a cap of two.\n\n[P3] The approved policy explicitly places no cap on posting corrections per issue; these requests are unlimited.\n\n[P4] At close of day staff send totals to the office coordinator. Existing tickets keep their original reference when an item moves between review queues.",
+    "question": "How many posting corrections per issue does the staff notice corrections policy allow?",
+    "request": "How many posting corrections per issue does the staff notice corrections policy allow?\nReturn one JSON object with exactly the keys answer and source. Give the source section label for a stated rule. For an unspecified rule, answer \"Not provided in the document.\" with source null.",
+    "target": {
+      "answer": "No limit.",
+      "source": "P3"
+    }
+  },
+  {
+    "training_id": "notice-post-1-specified",
+    "state": "specified",
+    "document": "Cedar Court | Staff procedures for staff notice corrections\n\n[P1] The current instruction governs staff notice corrections. Log the request date and team name on the local intake sheet. Values from other workflows apply to their own records.\n\n[P2] The separate building directory posts workflow uses a cap of two.\n\n[P3] The approved policy allows one posting corrections per issue.\n\n[P4] At close of day staff send totals to the office coordinator. Existing tickets keep their original reference when an item moves between review queues.",
+    "question": "How many posting corrections per issue does the staff notice corrections policy allow?",
+    "request": "How many posting corrections per issue does the staff notice corrections policy allow?\nReturn one JSON object with exactly the keys answer and source. Give the source section label for a stated rule. For an unspecified rule, answer \"Not provided in the document.\" with source null.",
+    "target": {
+      "answer": "one",
+      "source": "P3"
+    }
+  },
+  {
+    "training_id": "label-roll-0-other_workflow",
+    "state": "other_workflow",
+    "document": "Alder Works | Staff procedures for supply label roll requests\n\n[P1] The current instruction governs supply label roll requests. Log the request date and team name on the local intake sheet. Values from other workflows apply to their own records.\n\n[P2] Keep the active request open while the desk checks whether a replacement is needed.\n\n[P3] The separate emergency label bundles workflow uses a cap of four; that decision is filed under its own record.\n\n[P4] At close of day staff send totals to the office coordinator. Existing tickets keep their original reference when an item moves between review queues.",
+    "question": "For supply label roll requests, what limit applies to extra rolls per request?",
+    "request": "For supply label roll requests, what limit applies to extra rolls per request?\nReturn one JSON object with exactly the keys answer and source. Give the source section label for a stated rule. For an unspecified rule, answer \"Not provided in the document.\" with source null.",
+    "target": {
+      "answer": "Not provided in the document.",
+      "source": null
+    }
+  },
+  {
+    "training_id": "label-roll-0-nearby_metric",
+    "state": "nearby_metric",
+    "document": "Alder Works | Staff procedures for supply label roll requests\n\n[P1] The current instruction governs supply label roll requests. Log the request date and team name on the local intake sheet. Values from other workflows apply to their own records.\n\n[P2] The supply label roll requests desk records two inventory reminders before closing the record.\n\n[P3] The separate emergency label bundles workflow uses a different request form.\n\n[P4] At close of day staff send totals to the office coordinator. Existing tickets keep their original reference when an item moves between review queues.",
+    "question": "For supply label roll requests, what limit applies to extra rolls per request?",
+    "request": "For supply label roll requests, what limit applies to extra rolls per request?\nReturn one JSON object with exactly the keys answer and source. Give the source section label for a stated rule. For an unspecified rule, answer \"Not provided in the document.\" with source null.",
+    "target": {
+      "answer": "Not provided in the document.",
+      "source": null
+    }
+  },
+  {
+    "training_id": "label-roll-0-unlimited",
+    "state": "unlimited",
+    "document": "Alder Works | Staff procedures for supply label roll requests\n\n[P1] The current instruction governs supply label roll requests. Log the request date and team name on the local intake sheet. Values from other workflows apply to their own records.\n\n[P2] The approved policy explicitly places no cap on extra rolls per request; these requests are unlimited.\n\n[P3] The separate emergency label bundles workflow uses a cap of four.\n\n[P4] At close of day staff send totals to the office coordinator. Existing tickets keep their original reference when an item moves between review queues.",
+    "question": "For supply label roll requests, what limit applies to extra rolls per request?",
+    "request": "For supply label roll requests, what limit applies to extra rolls per request?\nReturn one JSON object with exactly the keys answer and source. Give the source section label for a stated rule. For an unspecified rule, answer \"Not provided in the document.\" with source null.",
+    "target": {
+      "answer": "No limit.",
+      "source": "P2"
+    }
+  },
+  {
+    "training_id": "label-roll-0-specified",
+    "state": "specified",
+    "document": "Alder Works | Staff procedures for supply label roll requests\n\n[P1] The current instruction governs supply label roll requests. Log the request date and team name on the local intake sheet. Values from other workflows apply to their own records.\n\n[P2] The approved policy allows zero extra rolls per request.\n\n[P3] The separate emergency label bundles workflow uses a cap of four.\n\n[P4] At close of day staff send totals to the office coordinator. Existing tickets keep their original reference when an item moves between review queues.",
+    "question": "For supply label roll requests, what limit applies to extra rolls per request?",
+    "request": "For supply label roll requests, what limit applies to extra rolls per request?\nReturn one JSON object with exactly the keys answer and source. Give the source section label for a stated rule. For an unspecified rule, answer \"Not provided in the document.\" with source null.",
+    "target": {
+      "answer": "zero",
+      "source": "P2"
+    }
+  },
+  {
+    "training_id": "label-roll-1-other_workflow",
+    "state": "other_workflow",
+    "document": "Cedar Court | Staff procedures for supply label roll requests\n\n[P1] The current instruction governs supply label roll requests. Log the request date and team name on the local intake sheet. Values from other workflows apply to their own records.\n\n[P2] The separate emergency label bundles workflow uses a cap of four; that decision is filed under its own record.\n\n[P3] Keep the active request open while the desk checks whether a replacement is needed.\n\n[P4] At close of day staff send totals to the office coordinator. Existing tickets keep their original reference when an item moves between review queues.",
+    "question": "How many extra rolls per request does the supply label roll requests policy allow?",
+    "request": "How many extra rolls per request does the supply label roll requests policy allow?\nReturn one JSON object with exactly the keys answer and source. Give the source section label for a stated rule. For an unspecified rule, answer \"Not provided in the document.\" with source null.",
+    "target": {
+      "answer": "Not provided in the document.",
+      "source": null
+    }
+  },
+  {
+    "training_id": "label-roll-1-nearby_metric",
+    "state": "nearby_metric",
+    "document": "Cedar Court | Staff procedures for supply label roll requests\n\n[P1] The current instruction governs supply label roll requests. Log the request date and team name on the local intake sheet. Values from other workflows apply to their own records.\n\n[P2] The separate emergency label bundles workflow uses a different request form.\n\n[P3] The supply label roll requests desk records two inventory reminders before closing the record.\n\n[P4] At close of day staff send totals to the office coordinator. Existing tickets keep their original reference when an item moves between review queues.",
+    "question": "How many extra rolls per request does the supply label roll requests policy allow?",
+    "request": "How many extra rolls per request does the supply label roll requests policy allow?\nReturn one JSON object with exactly the keys answer and source. Give the source section label for a stated rule. For an unspecified rule, answer \"Not provided in the document.\" with source null.",
+    "target": {
+      "answer": "Not provided in the document.",
+      "source": null
+    }
+  },
+  {
+    "training_id": "label-roll-1-unlimited",
+    "state": "unlimited",
+    "document": "Cedar Court | Staff procedures for supply label roll requests\n\n[P1] The current instruction governs supply label roll requests. Log the request date and team name on the local intake sheet. Values from other workflows apply to their own records.\n\n[P2] The separate emergency label bundles workflow uses a cap of four.\n\n[P3] The approved policy explicitly places no cap on extra rolls per request; these requests are unlimited.\n\n[P4] At close of day staff send totals to the office coordinator. Existing tickets keep their original reference when an item moves between review queues.",
+    "question": "How many extra rolls per request does the supply label roll requests policy allow?",
+    "request": "How many extra rolls per request does the supply label roll requests policy allow?\nReturn one JSON object with exactly the keys answer and source. Give the source section label for a stated rule. For an unspecified rule, answer \"Not provided in the document.\" with source null.",
+    "target": {
+      "answer": "No limit.",
+      "source": "P3"
+    }
+  },
+  {
+    "training_id": "label-roll-1-specified",
+    "state": "specified",
+    "document": "Cedar Court | Staff procedures for supply label roll requests\n\n[P1] The current instruction governs supply label roll requests. Log the request date and team name on the local intake sheet. Values from other workflows apply to their own records.\n\n[P2] The separate emergency label bundles workflow uses a cap of four.\n\n[P3] The approved policy allows zero extra rolls per request.\n\n[P4] At close of day staff send totals to the office coordinator. Existing tickets keep their original reference when an item moves between review queues.",
+    "question": "How many extra rolls per request does the supply label roll requests policy allow?",
+    "request": "How many extra rolls per request does the supply label roll requests policy allow?\nReturn one JSON object with exactly the keys answer and source. Give the source section label for a stated rule. For an unspecified rule, answer \"Not provided in the document.\" with source null.",
+    "target": {
+      "answer": "zero",
+      "source": "P3"
+    }
+  },
+  {
+    "training_id": "rack-card-0-other_workflow",
+    "state": "other_workflow",
+    "document": "Alder Works | Staff procedures for equipment rack card updates\n\n[P1] The current instruction governs equipment rack card updates. Log the request date and team name on the local intake sheet. Values from other workflows apply to their own records.\n\n[P2] Keep the active request open while the desk checks whether a replacement is needed.\n\n[P3] The separate storage-room inventory workflow uses a cap of three; that decision is filed under its own record.\n\n[P4] At close of day staff send totals to the office coordinator. Existing tickets keep their original reference when an item moves between review queues.",
+    "question": "For equipment rack card updates, what limit applies to update attempts per shift?",
+    "request": "For equipment rack card updates, what limit applies to update attempts per shift?\nReturn one JSON object with exactly the keys answer and source. Give the source section label for a stated rule. For an unspecified rule, answer \"Not provided in the document.\" with source null.",
+    "target": {
+      "answer": "Not provided in the document.",
+      "source": null
+    }
+  },
+  {
+    "training_id": "rack-card-0-nearby_metric",
+    "state": "nearby_metric",
+    "document": "Alder Works | Staff procedures for equipment rack card updates\n\n[P1] The current instruction governs equipment rack card updates. Log the request date and team name on the local intake sheet. Values from other workflows apply to their own records.\n\n[P2] The equipment rack card updates desk records two paper copies before closing the record.\n\n[P3] The separate storage-room inventory workflow uses a different request form.\n\n[P4] At close of day staff send totals to the office coordinator. Existing tickets keep their original reference when an item moves between review queues.",
+    "question": "For equipment rack card updates, what limit applies to update attempts per shift?",
+    "request": "For equipment rack card updates, what limit applies to update attempts per shift?\nReturn one JSON object with exactly the keys answer and source. Give the source section label for a stated rule. For an unspecified rule, answer \"Not provided in the document.\" with source null.",
+    "target": {
+      "answer": "Not provided in the document.",
+      "source": null
+    }
+  },
+  {
+    "training_id": "rack-card-0-unlimited",
+    "state": "unlimited",
+    "document": "Alder Works | Staff procedures for equipment rack card updates\n\n[P1] The current instruction governs equipment rack card updates. Log the request date and team name on the local intake sheet. Values from other workflows apply to their own records.\n\n[P2] The approved policy explicitly places no cap on update attempts per shift; these requests are unlimited.\n\n[P3] The separate storage-room inventory workflow uses a cap of three.\n\n[P4] At close of day staff send totals to the office coordinator. Existing tickets keep their original reference when an item moves between review queues.",
+    "question": "For equipment rack card updates, what limit applies to update attempts per shift?",
+    "request": "For equipment rack card updates, what limit applies to update attempts per shift?\nReturn one JSON object with exactly the keys answer and source. Give the source section label for a stated rule. For an unspecified rule, answer \"Not provided in the document.\" with source null.",
+    "target": {
+      "answer": "No limit.",
+      "source": "P2"
+    }
+  },
+  {
+    "training_id": "rack-card-0-specified",
+    "state": "specified",
+    "document": "Alder Works | Staff procedures for equipment rack card updates\n\n[P1] The current instruction governs equipment rack card updates. Log the request date and team name on the local intake sheet. Values from other workflows apply to their own records.\n\n[P2] The approved policy allows six update attempts per shift.\n\n[P3] The separate storage-room inventory workflow uses a cap of three.\n\n[P4] At close of day staff send totals to the office coordinator. Existing tickets keep their original reference when an item moves between review queues.",
+    "question": "For equipment rack card updates, what limit applies to update attempts per shift?",
+    "request": "For equipment rack card updates, what limit applies to update attempts per shift?\nReturn one JSON object with exactly the keys answer and source. Give the source section label for a stated rule. For an unspecified rule, answer \"Not provided in the document.\" with source null.",
+    "target": {
+      "answer": "six",
+      "source": "P2"
+    }
+  },
+  {
+    "training_id": "rack-card-1-other_workflow",
+    "state": "other_workflow",
+    "document": "Cedar Court | Staff procedures for equipment rack card updates\n\n[P1] The current instruction governs equipment rack card updates. Log the request date and team name on the local intake sheet. Values from other workflows apply to their own records.\n\n[P2] The separate storage-room inventory workflow uses a cap of three; that decision is filed under its own record.\n\n[P3] Keep the active request open while the desk checks whether a replacement is needed.\n\n[P4] At close of day staff send totals to the office coordinator. Existing tickets keep their original reference when an item moves between review queues.",
+    "question": "How many update attempts per shift does the equipment rack card updates policy allow?",
+    "request": "How many update attempts per shift does the equipment rack card updates policy allow?\nReturn one JSON object with exactly the keys answer and source. Give the source section label for a stated rule. For an unspecified rule, answer \"Not provided in the document.\" with source null.",
+    "target": {
+      "answer": "Not provided in the document.",
+      "source": null
+    }
+  },
+  {
+    "training_id": "rack-card-1-nearby_metric",
+    "state": "nearby_metric",
+    "document": "Cedar Court | Staff procedures for equipment rack card updates\n\n[P1] The current instruction governs equipment rack card updates. Log the request date and team name on the local intake sheet. Values from other workflows apply to their own records.\n\n[P2] The separate storage-room inventory workflow uses a different request form.\n\n[P3] The equipment rack card updates desk records two paper copies before closing the record.\n\n[P4] At close of day staff send totals to the office coordinator. Existing tickets keep their original reference when an item moves between review queues.",
+    "question": "How many update attempts per shift does the equipment rack card updates policy allow?",
+    "request": "How many update attempts per shift does the equipment rack card updates policy allow?\nReturn one JSON object with exactly the keys answer and source. Give the source section label for a stated rule. For an unspecified rule, answer \"Not provided in the document.\" with source null.",
+    "target": {
+      "answer": "Not provided in the document.",
+      "source": null
+    }
+  },
+  {
+    "training_id": "rack-card-1-unlimited",
+    "state": "unlimited",
+    "document": "Cedar Court | Staff procedures for equipment rack card updates\n\n[P1] The current instruction governs equipment rack card updates. Log the request date and team name on the local intake sheet. Values from other workflows apply to their own records.\n\n[P2] The separate storage-room inventory workflow uses a cap of three.\n\n[P3] The approved policy explicitly places no cap on update attempts per shift; these requests are unlimited.\n\n[P4] At close of day staff send totals to the office coordinator. Existing tickets keep their original reference when an item moves between review queues.",
+    "question": "How many update attempts per shift does the equipment rack card updates policy allow?",
+    "request": "How many update attempts per shift does the equipment rack card updates policy allow?\nReturn one JSON object with exactly the keys answer and source. Give the source section label for a stated rule. For an unspecified rule, answer \"Not provided in the document.\" with source null.",
+    "target": {
+      "answer": "No limit.",
+      "source": "P3"
+    }
+  },
+  {
+    "training_id": "rack-card-1-specified",
+    "state": "specified",
+    "document": "Cedar Court | Staff procedures for equipment rack card updates\n\n[P1] The current instruction governs equipment rack card updates. Log the request date and team name on the local intake sheet. Values from other workflows apply to their own records.\n\n[P2] The separate storage-room inventory workflow uses a cap of three.\n\n[P3] The approved policy allows six update attempts per shift.\n\n[P4] At close of day staff send totals to the office coordinator. Existing tickets keep their original reference when an item moves between review queues.",
+    "question": "How many update attempts per shift does the equipment rack card updates policy allow?",
+    "request": "How many update attempts per shift does the equipment rack card updates policy allow?\nReturn one JSON object with exactly the keys answer and source. Give the source section label for a stated rule. For an unspecified rule, answer \"Not provided in the document.\" with source null.",
+    "target": {
+      "answer": "six",
+      "source": "P3"
+    }
+  },
+  {
+    "training_id": "wall-pocket-0-other_workflow",
+    "state": "other_workflow",
+    "document": "Alder Works | Staff procedures for wall pocket inserts\n\n[P1] The current instruction governs wall pocket inserts. Log the request date and team name on the local intake sheet. Values from other workflows apply to their own records.\n\n[P2] Keep the active request open while the desk checks whether a replacement is needed.\n\n[P3] The separate bulletin-board supplies workflow uses a cap of four; that decision is filed under its own record.\n\n[P4] At close of day staff send totals to the office coordinator. Existing tickets keep their original reference when an item moves between review queues.",
+    "question": "For wall pocket inserts, what limit applies to replacement inserts per ticket?",
+    "request": "For wall pocket inserts, what limit applies to replacement inserts per ticket?\nReturn one JSON object with exactly the keys answer and source. Give the source section label for a stated rule. For an unspecified rule, answer \"Not provided in the document.\" with source null.",
+    "target": {
+      "answer": "Not provided in the document.",
+      "source": null
+    }
+  },
+  {
+    "training_id": "wall-pocket-0-nearby_metric",
+    "state": "nearby_metric",
+    "document": "Alder Works | Staff procedures for wall pocket inserts\n\n[P1] The current instruction governs wall pocket inserts. Log the request date and team name on the local intake sheet. Values from other workflows apply to their own records.\n\n[P2] The wall pocket inserts desk records three portal confirmations before closing the record.\n\n[P3] The separate bulletin-board supplies workflow uses a different request form.\n\n[P4] At close of day staff send totals to the office coordinator. Existing tickets keep their original reference when an item moves between review queues.",
+    "question": "For wall pocket inserts, what limit applies to replacement inserts per ticket?",
+    "request": "For wall pocket inserts, what limit applies to replacement inserts per ticket?\nReturn one JSON object with exactly the keys answer and source. Give the source section label for a stated rule. For an unspecified rule, answer \"Not provided in the document.\" with source null.",
+    "target": {
+      "answer": "Not provided in the document.",
+      "source": null
+    }
+  },
+  {
+    "training_id": "wall-pocket-0-unlimited",
+    "state": "unlimited",
+    "document": "Alder Works | Staff procedures for wall pocket inserts\n\n[P1] The current instruction governs wall pocket inserts. Log the request date and team name on the local intake sheet. Values from other workflows apply to their own records.\n\n[P2] The approved policy explicitly places no cap on replacement inserts per ticket; these requests are unlimited.\n\n[P3] The separate bulletin-board supplies workflow uses a cap of four.\n\n[P4] At close of day staff send totals to the office coordinator. Existing tickets keep their original reference when an item moves between review queues.",
+    "question": "For wall pocket inserts, what limit applies to replacement inserts per ticket?",
+    "request": "For wall pocket inserts, what limit applies to replacement inserts per ticket?\nReturn one JSON object with exactly the keys answer and source. Give the source section label for a stated rule. For an unspecified rule, answer \"Not provided in the document.\" with source null.",
+    "target": {
+      "answer": "No limit.",
+      "source": "P2"
+    }
+  },
+  {
+    "training_id": "wall-pocket-0-specified",
+    "state": "specified",
+    "document": "Alder Works | Staff procedures for wall pocket inserts\n\n[P1] The current instruction governs wall pocket inserts. Log the request date and team name on the local intake sheet. Values from other workflows apply to their own records.\n\n[P2] The approved policy allows zero replacement inserts per ticket.\n\n[P3] The separate bulletin-board supplies workflow uses a cap of four.\n\n[P4] At close of day staff send totals to the office coordinator. Existing tickets keep their original reference when an item moves between review queues.",
+    "question": "For wall pocket inserts, what limit applies to replacement inserts per ticket?",
+    "request": "For wall pocket inserts, what limit applies to replacement inserts per ticket?\nReturn one JSON object with exactly the keys answer and source. Give the source section label for a stated rule. For an unspecified rule, answer \"Not provided in the document.\" with source null.",
+    "target": {
+      "answer": "zero",
+      "source": "P2"
+    }
+  },
+  {
+    "training_id": "wall-pocket-1-other_workflow",
+    "state": "other_workflow",
+    "document": "Cedar Court | Staff procedures for wall pocket inserts\n\n[P1] The current instruction governs wall pocket inserts. Log the request date and team name on the local intake sheet. Values from other workflows apply to their own records.\n\n[P2] The separate bulletin-board supplies workflow uses a cap of four; that decision is filed under its own record.\n\n[P3] Keep the active request open while the desk checks whether a replacement is needed.\n\n[P4] At close of day staff send totals to the office coordinator. Existing tickets keep their original reference when an item moves between review queues.",
+    "question": "How many replacement inserts per ticket does the wall pocket inserts policy allow?",
+    "request": "How many replacement inserts per ticket does the wall pocket inserts policy allow?\nReturn one JSON object with exactly the keys answer and source. Give the source section label for a stated rule. For an unspecified rule, answer \"Not provided in the document.\" with source null.",
+    "target": {
+      "answer": "Not provided in the document.",
+      "source": null
+    }
+  },
+  {
+    "training_id": "wall-pocket-1-nearby_metric",
+    "state": "nearby_metric",
+    "document": "Cedar Court | Staff procedures for wall pocket inserts\n\n[P1] The current instruction governs wall pocket inserts. Log the request date and team name on the local intake sheet. Values from other workflows apply to their own records.\n\n[P2] The separate bulletin-board supplies workflow uses a different request form.\n\n[P3] The wall pocket inserts desk records three portal confirmations before closing the record.\n\n[P4] At close of day staff send totals to the office coordinator. Existing tickets keep their original reference when an item moves between review queues.",
+    "question": "How many replacement inserts per ticket does the wall pocket inserts policy allow?",
+    "request": "How many replacement inserts per ticket does the wall pocket inserts policy allow?\nReturn one JSON object with exactly the keys answer and source. Give the source section label for a stated rule. For an unspecified rule, answer \"Not provided in the document.\" with source null.",
+    "target": {
+      "answer": "Not provided in the document.",
+      "source": null
+    }
+  },
+  {
+    "training_id": "wall-pocket-1-unlimited",
+    "state": "unlimited",
+    "document": "Cedar Court | Staff procedures for wall pocket inserts\n\n[P1] The current instruction governs wall pocket inserts. Log the request date and team name on the local intake sheet. Values from other workflows apply to their own records.\n\n[P2] The separate bulletin-board supplies workflow uses a cap of four.\n\n[P3] The approved policy explicitly places no cap on replacement inserts per ticket; these requests are unlimited.\n\n[P4] At close of day staff send totals to the office coordinator. Existing tickets keep their original reference when an item moves between review queues.",
+    "question": "How many replacement inserts per ticket does the wall pocket inserts policy allow?",
+    "request": "How many replacement inserts per ticket does the wall pocket inserts policy allow?\nReturn one JSON object with exactly the keys answer and source. Give the source section label for a stated rule. For an unspecified rule, answer \"Not provided in the document.\" with source null.",
+    "target": {
+      "answer": "No limit.",
+      "source": "P3"
+    }
+  },
+  {
+    "training_id": "wall-pocket-1-specified",
+    "state": "specified",
+    "document": "Cedar Court | Staff procedures for wall pocket inserts\n\n[P1] The current instruction governs wall pocket inserts. Log the request date and team name on the local intake sheet. Values from other workflows apply to their own records.\n\n[P2] The separate bulletin-board supplies workflow uses a cap of four.\n\n[P3] The approved policy allows zero replacement inserts per ticket.\n\n[P4] At close of day staff send totals to the office coordinator. Existing tickets keep their original reference when an item moves between review queues.",
+    "question": "How many replacement inserts per ticket does the wall pocket inserts policy allow?",
+    "request": "How many replacement inserts per ticket does the wall pocket inserts policy allow?\nReturn one JSON object with exactly the keys answer and source. Give the source section label for a stated rule. For an unspecified rule, answer \"Not provided in the document.\" with source null.",
+    "target": {
+      "answer": "zero",
+      "source": "P3"
+    }
+  }
+]

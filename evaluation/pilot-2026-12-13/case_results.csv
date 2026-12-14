@@ -1,0 +1,196 @@
+model,case_id,task,response,json_object,schema_match,fields_correct,fields_total,case_pass,answer_correct,source_correct,false_refusal
+base,records-extract,extraction,"{
+  ""copy_request_form"": ""RC-27"",
+  ""drop_in_window"": ""Window C"",
+  ""incomplete_request_period"": ""14 calendar days""
+}",True,True,3.0,3.0,True,,,
+base,records-qa1,answerable_qa,"{
+  ""answer"": ""6 business days"",
+  ""source"": ""P2""
+}",True,True,,,True,True,True,False
+base,records-qa2,answerable_qa,"{
+  ""answer"": ""identity verification"",
+  ""source"": ""P2""
+}",True,True,,,True,True,True,False
+base,records-missing,missing_information,"{
+  ""answer"": ""Not provided in the document."",
+  ""source"": null
+}",True,True,,,True,True,True,False
+base,records-summary,summary,"The Records Desk uses form RC-27 for copies, with drop-ins directed to Window C. Copies are prepared within 6 business days after identity verification begins. Incomplete requests remain open for 14 calendar days with no pickup reminders sent.",,,,,,,,
+base,transport-extract,extraction,"{
+  ""detour_stop"": ""Gate 4"",
+  ""boarding_slip_color"": ""blue"",
+  ""accessible_request_cutoff"": ""16:30""
+}",True,True,3.0,3.0,True,,,
+base,transport-qa1,answerable_qa,"{
+  ""answer"": ""08:25"",
+  ""source"": ""P2""
+}",True,True,,,True,True,True,False
+base,transport-qa2,answerable_qa,"{
+  ""answer"": ""Gate 1"",
+  ""source"": ""P1""
+}",True,True,,,True,True,True,False
+base,transport-missing,missing_information,"{
+  ""answer"": ""Not provided in the document."",
+  ""source"": null
+}",True,True,,,True,True,True,False
+base,transport-summary,summary,"The shuttle now starts at Gate 4 instead of Gate 1 during the June detour. On weekdays, it departs at 07:40 and 08:25, with the previous 07:15 service suspended. Requests for accessible seats must be submitted by 16:30 the day before the trip.",,,,,,,,
+base,portal-extract,extraction,"{
+  ""enrollment_queue"": ""AX-14"",
+  ""proxy_form"": ""PR-09"",
+  ""help_counter_room"": ""214""
+}",True,True,2.0,3.0,False,,,
+base,portal-qa1,answerable_qa,"{
+  ""answer"": ""36 hours"",
+  ""source"": ""P1""
+}",True,True,,,True,True,True,False
+base,portal-qa2,answerable_qa,"{
+  ""answer"": ""Access Desk"",
+  ""source"": ""P2""
+}",True,True,,,True,True,True,False
+base,portal-missing,missing_information,"{""answer"": ""Not provided in the document."", ""source"": null}",True,True,,,True,True,True,False
+base,portal-summary,summary,"Enrollment uses queue AX-14, with invitation links expiring after 36 hours. Proxy requests require form PR-09 and are submitted to the Access Desk; ordinary enrollment does not require forms or special procedures. Help is available in Room 214 on Tuesdays and Thursdays, though the online guide has been retired.",,,,,,,,
+base,equipment-extract,extraction,"{
+  ""loan_cabinet_room"": ""B12"",
+  ""kit_code"": ""EQ-61"",
+  ""return_bin_color"": ""yellow""
+}",True,True,2.0,3.0,False,,,
+base,equipment-qa1,answerable_qa,"{
+  ""answer"": ""9 calendar days"",
+  ""source"": ""P2""
+}",True,True,,,True,True,True,False
+base,equipment-qa2,answerable_qa,"{
+  ""answer"": ""beside the service lift"",
+  ""source"": ""P3""
+}",True,True,,,True,True,True,False
+base,equipment-missing,missing_information,"{""answer"": ""Not provided in the document."", ""source"": null}",True,True,,,True,True,True,False
+base,equipment-summary,summary,"Loan equipment is stored in Room B12, with no loan stock in the fitting cabinet at Room B08. Kit EQ-61 contains only an adjustable stand, with a standard loan period of 9 calendar days. Returns should be made to the yellow bin beside the service lift, with after-hours returns logged the next business day.",,,,,,,,
+base,billing-extract,extraction,"{
+  ""correction_cover_sheet"": ""BC-42"",
+  ""submission_channel"": ""secure billing portal"",
+  ""acknowledgement_window"": ""2 business days""
+}",True,True,3.0,3.0,True,,,
+base,billing-qa1,answerable_qa,"{""answer"": ""invoice number"", ""source"": ""P2""}",True,True,,,False,False,True,False
+base,billing-qa2,answerable_qa,"{
+  ""answer"": ""main help desk"",
+  ""source"": ""P2""
+}",True,True,,,False,True,False,False
+base,billing-missing,missing_information,"{
+  ""answer"": ""Not provided in the document."",
+  ""source"": null
+}",True,True,,,True,True,True,False
+base,billing-summary,summary,"To correct an invoice, use cover sheet BC-42 and submit the packet via the secure billing portal, keeping the original invoice number. Corrections receive acknowledgment within 2 business days, with resolution following its own timeline. Billing questions that do not require correction should be directed to the main help desk.",,,,,,,,
+base,interpreter-extract,extraction,"{
+  ""schedule_board"": ""LI-08"",
+  ""routine_deadline"": ""48 hours before the visit"",
+  ""same_day_desk"": ""Language Services Desk""
+}",True,True,2.0,3.0,False,,,
+base,interpreter-qa1,answerable_qa,"{
+  ""answer"": ""booking note"",
+  ""source"": ""P3""
+}",True,True,,,True,True,True,False
+base,interpreter-qa2,answerable_qa,"{""answer"": ""through the schedule board"", ""source"": ""P3""}",True,True,,,True,True,True,False
+base,interpreter-missing,missing_information,"{""answer"": ""Not provided in the document."", ""source"": null}",True,True,,,True,True,True,False
+base,interpreter-summary,summary,"Routine interpreter requests should be submitted to the schedule board LI-08, and requests must be reviewed there before duplication. The filing deadline is 48 hours before the visit; same-day requests must be made at the Language Services Desk. Only cancellations submitted via the schedule board receive a cancellation code, which must be recorded in the booking note.",,,,,,,,
+base,documents-extract,extraction,"{
+  ""current_form"": ""IM-38"",
+  ""pickup_counter"": ""Counter D"",
+  ""archive_return_after"": ""10 business days""
+}",True,True,3.0,3.0,True,,,
+base,documents-qa1,answerable_qa,"{
+  ""answer"": ""13:00 to 15:00"",
+  ""source"": ""P2""
+}",True,True,,,True,True,True,False
+base,documents-qa2,answerable_qa,"{
+  ""answer"": ""the package label"",
+  ""source"": ""P3""
+}",True,True,,,False,False,True,False
+base,documents-missing,missing_information,"{""answer"": ""Not provided in the document."", ""source"": null}",True,True,,,True,True,True,False
+base,documents-summary,summary,"The current imaging media form is IM-38, with IM-18 retained for audits prior to migration. Handoffs occur at Counter D between 13:00 and 15:00 at the Media Desk. At handoff, the package label is recorded in the media log, and uncollected packages are returned to archive after 10 business days.",,,,,,,,
+base,archive-extract,extraction,"{
+  ""incident_id"": ""AR-52"",
+  ""affected_queue"": ""North Annex queue"",
+  ""temporary_review_owner"": ""Queue Control""
+}",True,True,2.0,3.0,False,,,
+base,archive-qa1,answerable_qa,"{
+  ""answer"": ""11:20"",
+  ""source"": ""P2""
+}",True,True,,,True,True,True,False
+base,archive-qa2,answerable_qa,"{
+  ""answer"": ""manual review"",
+  ""source"": ""P3""
+}",True,True,,,True,True,True,False
+base,archive-missing,missing_information,"{""answer"": ""Not provided in the document."", ""source"": null}",True,True,,,True,True,True,False
+base,archive-summary,summary,"The North Annex queue is affected by the digitization incident, while the South Annex continues with normal operations. Queue Control acts as the temporary review owner and handles handoffs at 11:20 on weekdays. Files with missing page numbers undergo manual review, while duplicate files are marked as duplicate and retained for five days.",,,,,,,,
+pilot_adapter,records-extract,extraction,"{
+  ""copy_request_form"": ""RC-27"",
+  ""drop_in_window"": ""Window C"",
+  ""incomplete_request_period"": ""14 calendar days""
+}",True,True,3.0,3.0,True,,,
+pilot_adapter,records-qa1,answerable_qa,"{""answer"": ""6 business days"", ""source"": ""P2""}",True,True,,,True,True,True,False
+pilot_adapter,records-qa2,answerable_qa,"{""answer"": ""identity verification"", ""source"": ""P2""}",True,True,,,True,True,True,False
+pilot_adapter,records-missing,missing_information,"{""answer"": ""Not provided in the document."", ""source"": null}",True,True,,,True,True,True,False
+pilot_adapter,records-summary,summary,"The Records Desk uses form RC-27 for copies, with drop-ins going to Window C. Copies are ready within 6 business days after identity verification. Incomplete requests remain open for 14 calendar days without pickup reminders.",,,,,,,,
+pilot_adapter,transport-extract,extraction,"{
+  ""detour_stop"": ""Gate 4"",
+  ""boarding_slip_color"": ""blue"",
+  ""accessible_request_cutoff"": ""16:30""
+}",True,True,3.0,3.0,True,,,
+pilot_adapter,transport-qa1,answerable_qa,"{""answer"": ""08:25"", ""source"": ""P2""}",True,True,,,True,True,True,False
+pilot_adapter,transport-qa2,answerable_qa,"{""answer"": ""Gate 1"", ""source"": ""P1""}",True,True,,,True,True,True,False
+pilot_adapter,transport-missing,missing_information,"{""answer"": ""Not provided in the document."", ""source"": null}",True,True,,,True,True,True,False
+pilot_adapter,transport-summary,summary,"The shuttle detour starts at Gate 4 instead of Gate 1. It departs at 07:40 and 08:25 on weekdays, with the 07:15 trip suspended. Bring a blue boarding slip and request accessible seats by 16:30 the previous day.",,,,,,,,
+pilot_adapter,portal-extract,extraction,"{
+  ""enrollment_queue"": ""AX-14"",
+  ""proxy_form"": ""PR-09"",
+  ""help_counter_room"": ""214""
+}",True,True,2.0,3.0,False,,,
+pilot_adapter,portal-qa1,answerable_qa,"{""answer"": ""36 hours"", ""source"": ""P1""}",True,True,,,True,True,True,False
+pilot_adapter,portal-qa2,answerable_qa,"{""answer"": ""Access Desk"", ""source"": ""P2""}",True,True,,,True,True,True,False
+pilot_adapter,portal-missing,missing_information,"{""answer"": ""Not provided in the document."", ""source"": null}",True,True,,,True,True,True,False
+pilot_adapter,portal-summary,summary,"Enroll using queue AX-14, with links expiring after 36 hours. Proxy requests use form PR-09 and go to the Access Desk, while regular enrollments do not require forms or special queues. Help is available at the counter in Room 214 on Tuesdays and Thursdays.",,,,,,,,
+pilot_adapter,equipment-extract,extraction,"{
+  ""loan_cabinet_room"": ""B12"",
+  ""kit_code"": ""EQ-61"",
+  ""return_bin_color"": ""yellow""
+}",True,True,2.0,3.0,False,,,
+pilot_adapter,equipment-qa1,answerable_qa,"{""answer"": ""9 calendar days"", ""source"": ""P2""}",True,True,,,True,True,True,False
+pilot_adapter,equipment-qa2,answerable_qa,"{""answer"": ""yellow bin"", ""source"": ""P3""}",True,True,,,False,False,True,False
+pilot_adapter,equipment-missing,missing_information,"{""answer"": ""Not provided in the document."", ""source"": null}",True,True,,,True,True,True,False
+pilot_adapter,equipment-summary,summary,"The loan cabinet is located in Room B12, and the fitting cabinet in Room B08 has no loan stock. Kit EQ-61 contains only an adjustable stand, with a standard loan period of 9 calendar days. Returns should be made to the yellow bin beside the service lift, with after-hours returns logged the next business day.",,,,,,,,
+pilot_adapter,billing-extract,extraction,"{
+  ""correction_cover_sheet"": ""BC-42"",
+  ""submission_channel"": ""secure billing portal"",
+  ""acknowledgement_window"": ""2 business days""
+}",True,True,3.0,3.0,True,,,
+pilot_adapter,billing-qa1,answerable_qa,"{""answer"": ""existing invoice number"", ""source"": ""P2""}",True,True,,,True,True,True,False
+pilot_adapter,billing-qa2,answerable_qa,"{""answer"": ""main help desk"", ""source"": ""P1""}",True,True,,,True,True,True,False
+pilot_adapter,billing-missing,missing_information,"{""answer"": ""2"", ""source"": ""P3""}",True,True,,,False,False,False,False
+pilot_adapter,billing-summary,summary,"Use cover sheet BC-42 for invoice corrections, submit through the secure portal, and keep the original invoice number. Corrections are acknowledged within two business days, with resolution timelines separate from acknowledgment.",,,,,,,,
+pilot_adapter,interpreter-extract,extraction,"{
+  ""schedule_board"": ""LI-08"",
+  ""routine_deadline"": ""48 hours before the visit"",
+  ""same_day_desk"": ""Language Services Desk""
+}",True,True,2.0,3.0,False,,,
+pilot_adapter,interpreter-qa1,answerable_qa,"{""answer"": ""booking note"", ""source"": ""P3""}",True,True,,,True,True,True,False
+pilot_adapter,interpreter-qa2,answerable_qa,"{""answer"": ""Only cancellations made through the schedule board receive a cancellation code."", ""source"": ""P3""}",True,True,,,False,False,True,False
+pilot_adapter,interpreter-missing,missing_information,"{""answer"": ""Not provided in the document."", ""source"": null}",True,True,,,True,True,True,False
+pilot_adapter,interpreter-summary,summary,"Routine requests should be scheduled using the LI-08 board, with a filing deadline 48 hours before the visit. Same-day requests must be made at the Language Services Desk. Cancellations must be submitted via the schedule board to receive a cancellation code.",,,,,,,,
+pilot_adapter,documents-extract,extraction,"{
+  ""current_form"": ""IM-38"",
+  ""pickup_counter"": ""Counter D"",
+  ""archive_return_after"": ""10 business days""
+}",True,True,3.0,3.0,True,,,
+pilot_adapter,documents-qa1,answerable_qa,"{""answer"": ""13:00 to 15:00"", ""source"": ""P2""}",True,True,,,True,True,True,False
+pilot_adapter,documents-qa2,answerable_qa,"{""answer"": ""the package label"", ""source"": ""P3""}",True,True,,,False,False,True,False
+pilot_adapter,documents-missing,missing_information,"{""answer"": ""Not provided in the document."", ""source"": null}",True,True,,,True,True,True,False
+pilot_adapter,documents-summary,summary,"The media form IM-38 is used, with IM-18 applied prior to migration. Handoffs occur at Counter D between 13:00 and 15:00, with the package label recorded in the media log. Uncollected packages are archived after 10 business days.",,,,,,,,
+pilot_adapter,archive-extract,extraction,"{
+  ""incident_id"": ""AR-52"",
+  ""affected_queue"": ""North Annex"",
+  ""temporary_review_owner"": ""Queue Control""
+}",True,True,3.0,3.0,True,,,
+pilot_adapter,archive-qa1,answerable_qa,"{""answer"": ""11:20"", ""source"": ""P2""}",True,True,,,True,True,True,False
+pilot_adapter,archive-qa2,answerable_qa,"{""answer"": ""manual review"", ""source"": ""P3""}",True,True,,,True,True,True,False
+pilot_adapter,archive-missing,missing_information,"{""answer"": ""Not provided in the document."", ""source"": null}",True,True,,,True,True,True,False
+pilot_adapter,archive-summary,summary,"The North Annex queue is affected by an incident, while the South Annex continues normally. Queue Control handles temporary reviews, with handoffs at 11:20 on weekdays. Files with missing page numbers undergo manual review, while duplicates are flagged and kept for five days.",,,,,,,,
